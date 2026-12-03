@@ -1,0 +1,20 @@
+{
+  "card_id": "W1",
+  "kind": "w1-apparatus",
+  "tier": "format-only",
+  "seed": 20261203,
+  "precision": "FP64 checked, integer grid checked int32 intermediates",
+  "deadline": "2026-12-03T06:43:28+00:00",
+  "inputs": [
+    "../w0-wavelet/card.md",
+    "../w0-wavelet/sizing.json",
+    "../w1-apparatus/grant.json",
+    "../w1-apparatus/mathio.py",
+    "../w1-apparatus/fixtures.py"
+  ],
+  "argv": [
+    "python3",
+    "-IB",
+    "../w1-apparatus/fixtures.py"
+  ]
+}

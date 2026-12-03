@@ -1,0 +1,15 @@
+{
+  "start_epoch": 1796279608,
+  "host": "study-host",
+  "ram_MiB": 128,
+  "minutes": 25,
+  "threads": 1,
+  "peak_MiB": 4,
+  "retained_MiB": 2,
+  "network_bytes": 0,
+  "max_prescore_repairs": 1,
+  "clarifications": [
+    "odd tail passes unchanged in both directions and perturbation",
+    "reject FP32 overflow without clipping; allow FP64 extrema inversion when FP32 unrepresentable"
+  ]
+}

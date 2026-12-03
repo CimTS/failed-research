@@ -1,0 +1,12 @@
+{
+  "scope": "Fixed little-endian in-memory fixtures only. No on-disk GGUF directory statement.",
+  "reference": "ggml-common.h:89-90,324-338 and ggml-quants.c:889-896,1539-1561. Authored from pinned C; no compiled C execution.",
+  "header_bytes": 16, "index_bytes": 128, "block_bytes": 144, "scale_offsets": [0,2,4,16],
+  "packed_scales_hex": "4182c3c4c5864708001122ff",
+  "scales":[1,2,3,4,16,33,50,63], "mins":[5,6,7,8,48,33,18,15],
+  "payload_patterns_hex":["f0e1d2c3b4a5968778695a4b3c2d1e0f","e412","ab","78"],
+  "expected_nibble_rows":["ascending_mod16","descending_mod16",[4,2],[14,1],[11],[10],[8],[7]],
+  "half_cases":[["003c0038",1,0.5],["00000080",0,0],["ff7bfffb",65504,-65504],["01000100",5.960464477539063e-8,5.960464477539063e-8]],
+  "absolute_tolerance":0,
+  "negative_control":{"case":0,"byte_offsets":[2,143],"mask":1,"expectation":"reject each one-bit mutation independently with the exact full-block comparator"}
+}

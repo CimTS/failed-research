@@ -1,0 +1,12 @@
+{
+  "host": "study-host",
+  "ram_MiB": 128,
+  "start_epoch": 1796275509,
+  "time_seconds": 1200,
+  "threads": 1,
+  "network_bytes": 0,
+  "new_disk_MiB": 4,
+  "retain_MiB": 2,
+  "decision_max_bytes": 280166,
+  "seed": 20261202
+}

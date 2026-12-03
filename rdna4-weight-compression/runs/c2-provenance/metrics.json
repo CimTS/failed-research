@@ -1,0 +1,8 @@
+{
+  "repo": "ggml-org/llama.cpp",
+  "commit": "0b1bad14ff204627636aeb1de22ddcd5acb859d4",
+  "embedded_commit": "0b1bad14f",
+  "embedded_version": "0.19.0",
+  "binary_sha256": "3e9d33d6f2a3df69c23556b2b4f219bdc33902b03a45f3f3e65f275ed9381b2e",
+  "build_id": "ae854fee6571778e50df4760a25b72f368882fbb"
+}

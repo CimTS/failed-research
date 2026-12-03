@@ -1,0 +1,18 @@
+{
+  "python_version": "3.12.15 (main, Oct  9 2026, 15:22:32) [Clang 22.1.3 ]",
+  "torch_version": "2.14.1+cu130",
+  "implementation_sha256": {
+    "torch/__init__.py": "bd4a10ff16357ed78f45aaf4b46ce5b771fdc0e8549402206e324d0eb792c672",
+    "transformers/models/qwen3_5/modeling_qwen3_5.py": "b4b17fe08d8d54da34a0fce78639666279ae7fd0a9e4ec06fce6602774707ca3",
+    "transformers/modeling_utils.py": "553412f58334f65abba617f3b344828698dbf63615e109159fd03dafd3422d38",
+    "safetensors/__init__.py": "92c988289b8c225a92f25e487ad5d7a1eb7e326eec0fedfc6b75e6f04d85e32f"
+  },
+  "note": "Public extract of the original offline preflight package identities.",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "5.20.2",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "accelerate": null
+  }
+}

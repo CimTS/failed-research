@@ -1,0 +1,18 @@
+{
+  "work_status": "DONE",
+  "elapsed_seconds": 1035.7236289978027,
+  "elapsed_cap_seconds": 7200,
+  "network_response_body_bytes": 55576308230,
+  "asset_body_bytes": 55575835084,
+  "redirect_body_bytes": 473146,
+  "transfer_cap_bytes": 64424509440,
+  "logical_snapshot_bytes": 55575951612,
+  "peak_disk_upper_bound_including_records_bytes": 55577264128,
+  "disk_cap_bytes": 68719476736,
+  "read_only_snapshot": "/path/to/models/Qwen3.8-27B/37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "verified_files": 23,
+  "files_fetched": 21,
+  "files_reused": 2,
+  "simultaneous_transfers_max": 1,
+  "http_response_count": 846
+}

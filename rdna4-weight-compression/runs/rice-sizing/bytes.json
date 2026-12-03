@@ -1,0 +1,19 @@
+{
+  "input_blocks": [
+    1024,
+    1024
+  ],
+  "native_bytes": 294912,
+  "prior_Huffman_file_bytes": 297824,
+  "group_count": 16384,
+  "sample_splits_costed": 49152,
+  "header_bytes": 16,
+  "offset_bytes": 8200,
+  "copied_metadata_bytes": 32768,
+  "selector_bytes": 4096,
+  "all_raw_max_record_bytes": 146,
+  "all_raw_max_file_bytes_pooled": 307224,
+  "max_file_bytes_at_5pct": 280166,
+  "min_required_savings_bytes": 14746,
+  "max_group_payload_and_padding_bytes_at_threshold": 235086
+}

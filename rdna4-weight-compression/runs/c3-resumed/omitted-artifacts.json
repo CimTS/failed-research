@@ -1,0 +1,38 @@
+{
+  "Q4_K-logits.pt": {
+    "bytes": 5961285,
+    "sha256": "f7e869bef26c5852cf54fd6a85ac701f3ee9593f39381836c8fa0b880f8a63df"
+  },
+  "Q4_K.native": {
+    "bytes": 17694720,
+    "sha256": "90a529549941d053b94bdeada656a08688f9750318c684e485e39056a90647fa"
+  },
+  "Q5_K-logits.pt": {
+    "bytes": 5961285,
+    "sha256": "65a6315c94d6cf93ccd04f3fb958f193c96771f862fb840841d2d1eb4344d87e"
+  },
+  "Q5_K.native": {
+    "bytes": 21626880,
+    "sha256": "4b46049772799c7cf4cffafd2dc604a192e27e99253e4922aefcb202e5a906e6"
+  },
+  "logits.pt": {
+    "bytes": 5961186,
+    "sha256": "faa7055bfc33cc8572c9fa24cbb30ad88ea783c7698742f90438b1d783edb9cc"
+  },
+  "projection.pt": {
+    "bytes": 63038,
+    "sha256": "8ba37fe39649da8a06cfd0b00285587f0cc1bebb12fedc59d5d7d5b9d571bb7d"
+  },
+  "reference-logits.pt": {
+    "bytes": 5961320,
+    "sha256": "69039b96effbd3b998575b5a0d1505ca2d0f2881b0117f1c1067f2b76587e9ee"
+  },
+  "residual.pt": {
+    "bytes": 2274864,
+    "sha256": "eaf6d38751f3e008acbec7d7856d731ea89a7c233c2563e931a428723d2e8f28"
+  },
+  "x.pt": {
+    "bytes": 2729279,
+    "sha256": "2a90bb29aec46301a4c405a06a4964b5e4c7de060222dbaa8f035a89eb6c61e0"
+  }
+}

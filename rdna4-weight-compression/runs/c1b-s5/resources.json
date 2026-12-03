@@ -1,0 +1,62 @@
+{
+  "closed_utc": "2026-12-03T03:49:04.894791+00:00",
+  "opening_allowances": "../c1b-directory/carry.json",
+  "seconds_by_card": {
+    "S1": 0,
+    "S2-C": 158.556127,
+    "S5": 94.338664
+  },
+  "continuation_wall_seconds": 252.894791,
+  "cumulative_wall_seconds": 754.3015780000001,
+  "unused_card_seconds": {
+    "S1": 715.424408,
+    "S2-C": 1760.0762189999998,
+    "S5": 370.1977949999999
+  },
+  "unused_total_seconds": 2845.6984219999995,
+  "verified_206_ranges": 60,
+  "transfer_bytes_by_bucket": {
+    "pinned_source_and_identity": 0,
+    "GGUF_directory": 10996621,
+    "GGUF_samples_and_retry": 313344
+  },
+  "cumulative_transfer_bytes": 11885563,
+  "remaining_transfer_by_bucket": {
+    "pinned_source_and_identity": 2570130,
+    "GGUF_directory": 14169203,
+    "GGUF_samples_and_retry": 4929536
+  },
+  "total_unused_transfer_bytes": 21668869,
+  "pilot_and_scoring_launches": 2,
+  "cumulative_launches_charged": 5,
+  "unchanged_S1_or_directory_fixtures_rerun": 0,
+  "repair_launches": 0,
+  "unspent_launch_slots": 1,
+  "outer_and_nested_calls": [
+    7,
+    7
+  ],
+  "cumulative_outer_and_nested_calls": [
+    24,
+    26
+  ],
+  "unused_outer_and_nested_calls": [
+    6,
+    4
+  ],
+  "wrapped_child_CPU_seconds": 1.26578,
+  "largest_logged_individual_RSS_KiB": 38464,
+  "simultaneous_peak_tree_RSS": null,
+  "interactive_tokens_or_billing": null,
+  "paid_external_API_USD": 0,
+  "model_executions": 0,
+  "builds": 0,
+  "installs": 0,
+  "disk_convention": "final file sizes and allocated st_blocks; historical peak unmeasured",
+  "remaining_execution_authority": false,
+  "retained_file_bytes": 12430893,
+  "retained_allocated_bytes": 12722176,
+  "new_logical_bytes": 11740158,
+  "remaining_retained_bytes": 29220864,
+  "remaining_new_disk_bytes_conservative": 87941120
+}

@@ -1,0 +1,8 @@
+{
+  "start_epoch": 1796273084.723619,
+  "deadline_epoch": 1796276495.051616,
+  "remaining_seconds_at_resume": 3410.327997,
+  "design": "../c3-sizing/config.json",
+  "remaining_reference_batches": 1,
+  "remaining_suffix_replays": 3
+}

@@ -1,0 +1,27 @@
+{
+  "card_id": "CPU-R1",
+  "kind": "matched serialized storage screen",
+  "tier": "27B-weights-only",
+  "seed": 20261202,
+  "deadline": "2026-12-03T05:32:38.469192+00:00",
+  "precision": "integer codes and exact native bytes",
+  "inputs": [
+    "../r1-fixtures/rc01.py",
+    "../r1-fixtures/audit.py",
+    "../r1-fixtures/fixtures.py",
+    "../r1-fixtures/protocol.md",
+    "../r1-fixtures/grant.json",
+    "screen.py",
+    "freeze.json",
+    "../r1-fixtures/metrics.json",
+    "../c1b-screen/metrics.json",
+    "../c1b-directory/sample.json",
+    "../c1b-screen/0.native",
+    "../c1b-screen/1.native"
+  ],
+  "argv": [
+    "python3",
+    "-IB",
+    "screen.py"
+  ]
+}

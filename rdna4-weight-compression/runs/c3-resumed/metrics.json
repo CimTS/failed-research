@@ -1,0 +1,134 @@
+{
+  "work_status": "DONE",
+  "research_outcome": "INCONCLUSIVE",
+  "prompts": [
+    "Write a Python expression that returns the last two elements of a list named items.",
+    "A function computes sum(xs) / len(xs). Which input must its caller guard against?",
+    "For a sorted array, describe the stopping condition of binary search in one sentence.",
+    "Return a JSON object with keys city and days for a three-day forecast in Denver.",
+    "Given tools read_file(path) and list_dir(path), choose one call to inspect the entries of the folder logs.",
+    "A calendar tool requires a date in YYYY-MM-DD format. Which argument value represents 2 December 2026?"
+  ],
+  "counter": {
+    "reference": 1,
+    "suffix": [
+      "reference",
+      "Q4_K",
+      "Q5_K"
+    ]
+  },
+  "outcomes": {
+    "reference": {
+      "KL": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "projection_sse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "projection_energy": [
+        16289.190054822262,
+        13877.633606875701,
+        19144.809531344104,
+        13427.201253048652,
+        14217.944645557509,
+        15078.679601890937
+      ],
+      "projection_relative_squared_error": 0.0,
+      "max_logit_difference": 0.0
+    },
+    "Q4_K": {
+      "KL": [
+        0.00041462315986421586,
+        0.0011261728774632062,
+        1.0354284671877274e-05,
+        8.19180527074097e-06,
+        0.0010514769988003783,
+        4.089315186015659e-06
+      ],
+      "projection_sse": [
+        57.85798072334728,
+        50.31389649331322,
+        77.43224455165824,
+        51.5668914301487,
+        59.05159954425835,
+        55.43850192203536
+      ],
+      "projection_energy": [
+        16289.190054822262,
+        13877.633606875701,
+        19144.809531344104,
+        13427.201253048652,
+        14217.944645557509,
+        15078.679601890937
+      ],
+      "projection_relative_squared_error": 0.003820930754914003,
+      "max_logit_difference": 0.189453125
+    },
+    "Q5_K": {
+      "KL": [
+        0.00037597667508751446,
+        9.721012259141612e-07,
+        8.146219757767712e-05,
+        2.3544866423702134e-07,
+        9.807018376195269e-06,
+        0.0017484534494615206
+      ],
+      "projection_sse": [
+        14.42175027848522,
+        12.76368517406081,
+        19.33211820172255,
+        12.694813829964971,
+        14.879635679780083,
+        14.077921773193808
+      ],
+      "projection_energy": [
+        16289.190054822262,
+        13877.633606875701,
+        19144.809531344104,
+        13427.201253048652,
+        14217.944645557509,
+        15078.679601890937
+      ],
+      "projection_relative_squared_error": 0.000957999516586284,
+      "max_logit_difference": 0.125
+    }
+  },
+  "Q4_mean": 0.00043581807354273904,
+  "Q5_mean": 0.00036948448173217645,
+  "gain_nats": 6.633359181056262e-05,
+  "paired_gains": [
+    3.86464847767014e-05,
+    0.0011252007762372921,
+    -7.110791290579985e-05,
+    7.956356606503949e-06,
+    0.001041669980424183,
+    -0.001744364134275505
+  ],
+  "relative_reduction": 0.1522047749680063,
+  "positive_pairs": 4,
+  "control_floor": 0.0,
+  "near_zero": false,
+  "advance": false,
+  "peak_RSS_bytes": 4114374656,
+  "native_bytes": {
+    "Q4_K": {
+      "bytes": 17694720,
+      "sha256": "90a529549941d053b94bdeada656a08688f9750318c684e485e39056a90647fa"
+    },
+    "Q5_K": {
+      "bytes": 21626880,
+      "sha256": "4b46049772799c7cf4cffafd2dc604a192e27e99253e4922aefcb202e5a906e6"
+    }
+  },
+  "additional_bytes": 3932160
+}

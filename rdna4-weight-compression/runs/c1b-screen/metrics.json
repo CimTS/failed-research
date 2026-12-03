@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "phase": "screen",
+  "tensors": [
+    {
+      "blocks": 1024,
+      "verified": 1024,
+      "header_bytes": 8,
+      "table_bytes": 16,
+      "offset_bytes": 4100,
+      "metadata_bytes": 16384,
+      "coded_index_bytes": 128507,
+      "baseline_index_bytes": 131072,
+      "zero_pad_bits_in_index_bytes": 3598,
+      "baseline_bytes": 147456,
+      "coded_bytes": 149015,
+      "total_saving": -0.01057264539930558,
+      "index_saving": 0.01956939697265625,
+      "negative_controls": [
+        {
+          "block": 811,
+          "offset": 2,
+          "xor": 1,
+          "accepted": false
+        },
+        {
+          "block": 811,
+          "offset": 143,
+          "xor": 1,
+          "accepted": false
+        }
+      ],
+      "name": "blk.3.ffn_gate.weight",
+      "widths": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      "baseline_sha256": "1e915165cf69822a01341f468c7d1df1eed7f08c1e8de4aa0c4b316dfb5e3eff",
+      "candidate_sha256": "ec3c1e900496b20391808e89f26ca1174a4f8b757a757516e94293054dd8975e"
+    },
+    {
+      "blocks": 1024,
+      "verified": 1024,
+      "header_bytes": 8,
+      "table_bytes": 16,
+      "offset_bytes": 4100,
+      "metadata_bytes": 16384,
+      "coded_index_bytes": 128301,
+      "baseline_index_bytes": 131072,
+      "zero_pad_bits_in_index_bytes": 3589,
+      "baseline_bytes": 147456,
+      "coded_bytes": 148809,
+      "total_saving": -0.00917561848958326,
+      "index_saving": 0.02114105224609375,
+      "negative_controls": [
+        {
+          "block": 811,
+          "offset": 2,
+          "xor": 1,
+          "accepted": false
+        },
+        {
+          "block": 811,
+          "offset": 143,
+          "xor": 1,
+          "accepted": false
+        }
+      ],
+      "name": "blk.26.ffn_up.weight",
+      "widths": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      "baseline_sha256": "b1c0a364d9ca97168cda25dbddaea09d8fa95677f5652e5428cf389b846e5166",
+      "candidate_sha256": "d719e074f6574257b1dc973c8674d472646ff70e525952d1671c4c6ae1d79110"
+    }
+  ],
+  "seconds": 3.2950137829902815,
+  "peak_rss_KiB": 27044,
+  "pooled": {
+    "blocks": 2048,
+    "verified": 2048,
+    "baseline_bytes": 294912,
+    "coded_bytes": 297824,
+    "baseline_index_bytes": 262144,
+    "coded_index_bytes": 256808,
+    "header_bytes": 16,
+    "table_bytes": 32,
+    "offset_bytes": 8200,
+    "metadata_bytes": 32768,
+    "zero_pad_bits_in_index_bytes": 7187,
+    "total_saving": -0.00987413194444442,
+    "index_saving": 0.020355224609375
+  },
+  "threshold_met": false,
+  "bytes_received": 294912
+}

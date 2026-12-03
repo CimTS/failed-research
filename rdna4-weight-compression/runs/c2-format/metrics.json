@@ -1,0 +1,37 @@
+{
+  "valid": true,
+  "results": {
+    "Q4_K": {
+      "block_size": 144,
+      "values_per_block": 256,
+      "abi_id": 12,
+      "known_answer_values": 256,
+      "guard_bytes_ok": true,
+      "encoded_fixture_sha256": "30999ecaf14422238daa0a60aa7ab1f2c42f7882b5d251563b06213e01aacd77",
+      "zero_exact": true,
+      "stride_fixture_D": 0.002386375265914513
+    },
+    "Q5_K": {
+      "block_size": 176,
+      "values_per_block": 256,
+      "abi_id": 13,
+      "known_answer_values": 256,
+      "guard_bytes_ok": true,
+      "encoded_fixture_sha256": "14ba496ad5f4f4934ec22b1a8074e43f20f167ab1162dda091856645f72e877d",
+      "zero_exact": true,
+      "stride_fixture_D": 0.0006234162119619831
+    },
+    "Q6_K": {
+      "block_size": 210,
+      "values_per_block": 256,
+      "abi_id": 14,
+      "known_answer_values": 256,
+      "guard_bytes_ok": true,
+      "encoded_fixture_sha256": "0deb72bd554b663e721e8501fa953061834fc06ca8279cd1435b5d02693c5d8e",
+      "zero_exact": true,
+      "stride_fixture_D": 8.335439128481582e-05
+    }
+  },
+  "BF16_and_offset_case": "passed",
+  "precision": "decoded native observations matched independent fixture values exactly"
+}

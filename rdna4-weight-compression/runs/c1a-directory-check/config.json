@@ -1,0 +1,33 @@
+{
+  "card_id": "S2-C",
+  "kind": "known-answer directory verification",
+  "deadline": "2026-12-03T03:39:41+00:00",
+  "precision": "exact byte offsets; fixed LE v3 fixture",
+  "expected": [
+    [
+      90,
+      96,
+      96,
+      192
+    ],
+    [
+      123,
+      128,
+      128,
+      256
+    ]
+  ],
+  "inputs": [
+    "check.py",
+    "../../scripts/c1a_gguf.py",
+    "../c1a-source/gguf.h",
+    "../c1a-source/gguf.cpp",
+    "../c1a-source/ggml.h"
+  ],
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "check.py"
+  ]
+}

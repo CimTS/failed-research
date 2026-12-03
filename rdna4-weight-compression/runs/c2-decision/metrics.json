@@ -1,0 +1,388 @@
+{
+  "work_status": "DONE",
+  "research_outcome": "POSITIVE",
+  "outcome_scope": "eligibility for a future measured sensitivity check only",
+  "role_aggregates": {
+    "blk.3.ffn_gate.weight": {
+      "all": {
+        "rows": 8,
+        "weights": 8192,
+        "formats": {
+          "Q4_K": {
+            "sse": 0.005202642974367344,
+            "energy": 0.9676416239485214,
+            "bytes": 4608,
+            "D": 0.005376621721932174,
+            "bytes_per_weight": 0.5625
+          },
+          "Q5_K": {
+            "sse": 0.0013210905435429021,
+            "energy": 0.9676416239485214,
+            "bytes": 5632,
+            "D": 0.0013652684122372812,
+            "bytes_per_weight": 0.6875
+          },
+          "Q6_K": {
+            "sse": 0.0003222600136659759,
+            "energy": 0.9676416239485214,
+            "bytes": 6720,
+            "D": 0.0003330365351078781,
+            "bytes_per_weight": 0.8203125
+          }
+        },
+        "upgrades": {
+          "Q4_K to Q5_K": {
+            "delta_normalized_error": 0.004011353309694893,
+            "additional_bytes": 1024,
+            "gain_per_byte": 3.9173372164989186e-06
+          },
+          "Q5_K to Q6_K": {
+            "delta_normalized_error": 0.0010322318771294032,
+            "additional_bytes": 1088,
+            "gain_per_byte": 9.487425341262897e-07
+          }
+        }
+      },
+      "even": {
+        "rows": 4,
+        "weights": 4096,
+        "formats": {
+          "Q4_K": {
+            "sse": 0.002677514965597816,
+            "energy": 0.4789270842593452,
+            "bytes": 2304,
+            "D": 0.0055906526350218,
+            "bytes_per_weight": 0.5625
+          },
+          "Q5_K": {
+            "sse": 0.000683669541958587,
+            "energy": 0.4789270842593452,
+            "bytes": 2816,
+            "D": 0.001427502357725025,
+            "bytes_per_weight": 0.6875
+          },
+          "Q6_K": {
+            "sse": 0.00016135890852658763,
+            "energy": 0.4789270842593452,
+            "bytes": 3360,
+            "D": 0.00033691748458145184,
+            "bytes_per_weight": 0.8203125
+          }
+        },
+        "upgrades": {
+          "Q4_K to Q5_K": {
+            "delta_normalized_error": 0.004163150277296775,
+            "additional_bytes": 512,
+            "gain_per_byte": 8.131152885345264e-06
+          },
+          "Q5_K to Q6_K": {
+            "delta_normalized_error": 0.001090584873143573,
+            "additional_bytes": 544,
+            "gain_per_byte": 2.004751605043333e-06
+          }
+        }
+      },
+      "odd": {
+        "rows": 4,
+        "weights": 4096,
+        "formats": {
+          "Q4_K": {
+            "sse": 0.0025251280087695283,
+            "energy": 0.48871453968917616,
+            "bytes": 2304,
+            "D": 0.005166877192513071,
+            "bytes_per_weight": 0.5625
+          },
+          "Q5_K": {
+            "sse": 0.0006374210015843151,
+            "energy": 0.48871453968917616,
+            "bytes": 2816,
+            "D": 0.0013042808220719538,
+            "bytes_per_weight": 0.6875
+          },
+          "Q6_K": {
+            "sse": 0.00016090110513938827,
+            "energy": 0.48871453968917616,
+            "bytes": 3360,
+            "D": 0.0003292333091659639,
+            "bytes_per_weight": 0.8203125
+          }
+        },
+        "upgrades": {
+          "Q4_K to Q5_K": {
+            "delta_normalized_error": 0.0038625963704411173,
+            "additional_bytes": 512,
+            "gain_per_byte": 7.544133536017807e-06
+          },
+          "Q5_K to Q6_K": {
+            "delta_normalized_error": 0.00097504751290599,
+            "additional_bytes": 544,
+            "gain_per_byte": 1.7923667516654227e-06
+          }
+        }
+      }
+    },
+    "blk.32.ssm_out.weight": {
+      "all": {
+        "rows": 8,
+        "weights": 8192,
+        "formats": {
+          "Q4_K": {
+            "sse": 0.009417056562901538,
+            "energy": 1.835263132250907,
+            "bytes": 4608,
+            "D": 0.0051311751418183504,
+            "bytes_per_weight": 0.5625
+          },
+          "Q5_K": {
+            "sse": 0.002465204565526735,
+            "energy": 1.835263132250907,
+            "bytes": 5632,
+            "D": 0.0013432431144100954,
+            "bytes_per_weight": 0.6875
+          },
+          "Q6_K": {
+            "sse": 0.0006153926595816039,
+            "energy": 1.835263132250907,
+            "bytes": 6720,
+            "D": 0.0003353157641361429,
+            "bytes_per_weight": 0.8203125
+          }
+        },
+        "upgrades": {
+          "Q4_K to Q5_K": {
+            "delta_normalized_error": 0.0037879320274082553,
+            "additional_bytes": 1024,
+            "gain_per_byte": 3.6991523705158743e-06
+          },
+          "Q5_K to Q6_K": {
+            "delta_normalized_error": 0.0010079273502739525,
+            "additional_bytes": 1088,
+            "gain_per_byte": 9.264038145900298e-07
+          }
+        }
+      },
+      "even": {
+        "rows": 4,
+        "weights": 4096,
+        "formats": {
+          "Q4_K": {
+            "sse": 0.004720255944569873,
+            "energy": 0.9134077548257307,
+            "bytes": 2304,
+            "D": 0.00516774235781527,
+            "bytes_per_weight": 0.5625
+          },
+          "Q5_K": {
+            "sse": 0.0012546586246498515,
+            "energy": 0.9134077548257307,
+            "bytes": 2816,
+            "D": 0.0013736018968759775,
+            "bytes_per_weight": 0.6875
+          },
+          "Q6_K": {
+            "sse": 0.0003199610166758071,
+            "energy": 0.9134077548257307,
+            "bytes": 3360,
+            "D": 0.0003502937379121032,
+            "bytes_per_weight": 0.8203125
+          }
+        },
+        "upgrades": {
+          "Q4_K to Q5_K": {
+            "delta_normalized_error": 0.0037941404609392925,
+            "additional_bytes": 512,
+            "gain_per_byte": 7.410430587772056e-06
+          },
+          "Q5_K to Q6_K": {
+            "delta_normalized_error": 0.0010233081589638743,
+            "additional_bytes": 544,
+            "gain_per_byte": 1.8810811745659455e-06
+          }
+        }
+      },
+      "odd": {
+        "rows": 4,
+        "weights": 4096,
+        "formats": {
+          "Q4_K": {
+            "sse": 0.004696800618331665,
+            "energy": 0.9218553774251763,
+            "bytes": 2304,
+            "D": 0.005094943017472269,
+            "bytes_per_weight": 0.5625
+          },
+          "Q5_K": {
+            "sse": 0.0012105459408768837,
+            "energy": 0.9218553774251763,
+            "bytes": 2816,
+            "D": 0.001313162531261732,
+            "bytes_per_weight": 0.6875
+          },
+          "Q6_K": {
+            "sse": 0.0002954316429057968,
+            "energy": 0.9218553774251763,
+            "bytes": 3360,
+            "D": 0.0003204750442861911,
+            "bytes_per_weight": 0.8203125
+          }
+        },
+        "upgrades": {
+          "Q4_K to Q5_K": {
+            "delta_normalized_error": 0.0037817804862105365,
+            "additional_bytes": 512,
+            "gain_per_byte": 7.386290012129954e-06
+          },
+          "Q5_K to Q6_K": {
+            "delta_normalized_error": 0.000992687486975541,
+            "additional_bytes": 544,
+            "gain_per_byte": 1.8247931745873914e-06
+          }
+        }
+      }
+    },
+    "blk.63.attn_output.weight": {
+      "all": {
+        "rows": 8,
+        "weights": 8192,
+        "formats": {
+          "Q4_K": {
+            "sse": 0.01481468902268085,
+            "energy": 2.5731621378463307,
+            "bytes": 4608,
+            "D": 0.005757386526400686,
+            "bytes_per_weight": 0.5625
+          },
+          "Q5_K": {
+            "sse": 0.003730766406754793,
+            "energy": 2.5731621378463307,
+            "bytes": 5632,
+            "D": 0.0014498761472828707,
+            "bytes_per_weight": 0.6875
+          },
+          "Q6_K": {
+            "sse": 0.0009263982642505053,
+            "energy": 2.5731621378463307,
+            "bytes": 6720,
+            "D": 0.00036002327666218357,
+            "bytes_per_weight": 0.8203125
+          }
+        },
+        "upgrades": {
+          "Q4_K to Q5_K": {
+            "delta_normalized_error": 0.004307510379117815,
+            "additional_bytes": 1024,
+            "gain_per_byte": 4.206553104607241e-06
+          },
+          "Q5_K to Q6_K": {
+            "delta_normalized_error": 0.0010898528706206872,
+            "additional_bytes": 1088,
+            "gain_per_byte": 1.0017030060851905e-06
+          }
+        }
+      },
+      "even": {
+        "rows": 4,
+        "weights": 4096,
+        "formats": {
+          "Q4_K": {
+            "sse": 0.0077804516321349215,
+            "energy": 1.3667698008716036,
+            "bytes": 2304,
+            "D": 0.005692583803924586,
+            "bytes_per_weight": 0.5625
+          },
+          "Q5_K": {
+            "sse": 0.0019361468025087536,
+            "energy": 1.3667698008716036,
+            "bytes": 2816,
+            "D": 0.0014165858810123344,
+            "bytes_per_weight": 0.6875
+          },
+          "Q6_K": {
+            "sse": 0.000497785210646251,
+            "energy": 1.3667698008716036,
+            "bytes": 3360,
+            "D": 0.0003642055965304531,
+            "bytes_per_weight": 0.8203125
+          }
+        },
+        "upgrades": {
+          "Q4_K to Q5_K": {
+            "delta_normalized_error": 0.004275997922912252,
+            "additional_bytes": 512,
+            "gain_per_byte": 8.351558443187992e-06
+          },
+          "Q5_K to Q6_K": {
+            "delta_normalized_error": 0.0010523802844818813,
+            "additional_bytes": 544,
+            "gain_per_byte": 1.9345225817681644e-06
+          }
+        }
+      },
+      "odd": {
+        "rows": 4,
+        "weights": 4096,
+        "formats": {
+          "Q4_K": {
+            "sse": 0.007034237390545928,
+            "energy": 1.206392336974727,
+            "bytes": 2304,
+            "D": 0.005830804104894849,
+            "bytes_per_weight": 0.5625
+          },
+          "Q5_K": {
+            "sse": 0.0017946196042460394,
+            "energy": 1.206392336974727,
+            "bytes": 2816,
+            "D": 0.001487592012351812,
+            "bytes_per_weight": 0.6875
+          },
+          "Q6_K": {
+            "sse": 0.0004286130536042543,
+            "energy": 1.206392336974727,
+            "bytes": 3360,
+            "D": 0.00035528496034638974,
+            "bytes_per_weight": 0.8203125
+          }
+        },
+        "upgrades": {
+          "Q4_K to Q5_K": {
+            "delta_normalized_error": 0.0043432120925430365,
+            "additional_bytes": 512,
+            "gain_per_byte": 8.482836118248118e-06
+          },
+          "Q5_K to Q6_K": {
+            "delta_normalized_error": 0.0011323070520054225,
+            "additional_bytes": 544,
+            "gain_per_byte": 2.0814467867746737e-06
+          }
+        }
+      }
+    }
+  },
+  "decisions": {
+    "Q4_K to Q5_K": {
+      "unique_leader": {
+        "even": "blk.63.attn_output.weight",
+        "odd": "blk.63.attn_output.weight",
+        "all": "blk.63.attn_output.weight"
+      },
+      "eligible_for_later_sensitivity_measurement": "blk.63.attn_output.weight"
+    },
+    "Q5_K to Q6_K": {
+      "unique_leader": {
+        "even": "blk.3.ffn_gate.weight",
+        "odd": "blk.63.attn_output.weight",
+        "all": "blk.63.attn_output.weight"
+      },
+      "eligible_for_later_sensitivity_measurement": null
+    }
+  },
+  "reference_bytes": 49152,
+  "encoded_bytes": 50880,
+  "rows": 24,
+  "distinct_blocks": 96,
+  "sample_values": 24576,
+  "model_evaluations": 0
+}

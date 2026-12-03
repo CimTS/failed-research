@@ -1,0 +1,17 @@
+{
+  "start": "2026-12-03T03:54:45+00:00",
+  "deadline": "2026-12-03T04:24:45+00:00",
+  "sample_and_caps": {
+    "../c2-sizing/config.json": "c3593b9a3be2d66f2b24bdf155e0a8f1b2bd8d6f26faf774b468b62c7710dae1",
+    "../c2-sizing/windows.json": "5bb1aa566a295b5c474c41a98c42df246274af74b39bc28803a2724a5e56cd97",
+    "../c2-sizing/metrics.json": "ca9c1882455ba9546bd77efba8b437c8501379d74c6f2abff02708cd205f5c7a",
+    "../s1-format/fixture.json": "aa1326176cc9843caa3d64a027275cc76eceaf34540b434fa297c7fbe8914121",
+    "../c1b-directory/remote.py": "3b27809501547a8f5b789d71f6583e2e4702fac14fef1235915c1578fd466976",
+    "../c1b-s5/resources.json": "f2c24f5bd703b2d16ac90dcd955965ce7b2730bdcaf968fa94d1a57985b00370"
+  },
+  "prior_ledger_bytes": 5155,
+  "prior_ledger_sha256": "e16c9b9f207cb42a4012958fbfb33604c7b447d288c69ddfaff4d9fc2ba4dafb",
+  "advancement": "For each adjacent upgrade separately rank roles by (D_low-D_high)/(native_bytes_high-native_bytes_low), using pooled SSE and BF16 energy in each subset. Nominate for a later sensitivity measurement only a unique common winner on even and odd row strata with positive overall marginal gain. Exact ties or reversals give no nominee. Preserve negative gains. No change after pilot.",
+  "source_reference": "Unweighted quantization of each complete 256-element block, using the exact same BF16 bytes and order. Original BF16 values are exact in FP64.",
+  "pilot": "stratum 0 for all roles; append strata 1..7 after valid pilot. No pilot repeats, no format tuning."
+}

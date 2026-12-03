@@ -1,0 +1,41 @@
+{
+  "closed_utc": "2026-12-03T03:59:35.452558+00:00",
+  "start": "2026-12-03T03:54:45+00:00",
+  "continuous_active_wall_seconds": 290.452558,
+  "cumulative_active_wall_seconds": 1044.754136,
+  "remaining_C2_seconds": 1509.547442,
+  "bodies_by_bucket_bytes": {
+    "identity_index_config": 135954,
+    "shard_prefixes_headers": 59304,
+    "BF16_payload_and_retry": 49152,
+    "implementation_reference": 98921
+  },
+  "C2_transfer_bytes": 343331,
+  "cumulative_transfer_bytes": 12228894,
+  "C2_remaining_transfer_bytes": 3195613,
+  "scientific_launches": 3,
+  "scientific_repair_launches": 0,
+  "unused_launch_slots": 1,
+  "outer_and_nested_tool_calls": [
+    9,
+    9
+  ],
+  "cumulative_outer_and_nested_calls": [
+    33,
+    35
+  ],
+  "cpu_threads": 1,
+  "worker_address_space_limit_bytes": 268435456,
+  "largest_logged_process_RSS_KiB": 31252,
+  "wrapped_child_CPU_seconds": 0.542415,
+  "process_tree_peak_RSS": null,
+  "interactive_tokens_and_billing": null,
+  "external_paid_API_USD": 0,
+  "builds": 0,
+  "installs": 0,
+  "model_execution": 0,
+  "remaining_authority": false,
+  "disk_note": "Conservative current footprint charges all files in new run dirs, new scripts and full sizes of shared records. Continuous disk high-water unmeasured; no large temporary build or weight files.",
+  "charged_retained_bytes": 978944,
+  "retained_headroom": 5312512
+}

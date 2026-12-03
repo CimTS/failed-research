@@ -1,0 +1,30 @@
+{
+  "seed": 20261202,
+  "tokens_sha256": "0fc8c76b6d24d1918e8cb00e49be812fbd0b1aeaa05298f2689066ef3d56cc8d",
+  "plan_sha256": "fcc10971fa9cbf542e1c5cdb34efd847bdc54022948d43187c74ded095ad87ae",
+  "source_sha256": "b4b17fe08d8d54da34a0fce78639666279ae7fd0a9e4ec06fce6602774707ca3",
+  "cut": "after gated attention input, before o_proj; same residual, norm/FFN/residual, final norm and LM head. Last layer. No omitted attention or cache update downstream.",
+  "arithmetic": "reference and variants share float32 F.linear then cast to observed BF16; eager attention, no cache, explicit left padding masks/positions; torch chunk gated delta CPU fallback internal FP32, initial state None",
+  "activation_shape": "same real batch geometry for each suffix to preserve reduction shapes; score final real position only",
+  "modules": "official Qwen3_5ForCausalLM/Qwen3_5TextModel with exact native parameters; only language keys and untied head used",
+  "backbone_types": [
+    "BF16"
+  ],
+  "engine_files": {
+    "Q4_K": {
+      "bytes": 17694720,
+      "sha256": "90a529549941d053b94bdeada656a08688f9750318c684e485e39056a90647fa"
+    },
+    "Q5_K": {
+      "bytes": 21626880,
+      "sha256": "4b46049772799c7cf4cffafd2dc604a192e27e99253e4922aefcb202e5a906e6"
+    }
+  },
+  "source_ordered_fp32_sha256": "78a011b9d64ee774d7bdc43a71c6a1322a2dcb3c56dc2127355e6e5fc10ffabb",
+  "torch": "2.14.1+cu130",
+  "num_threads": 4,
+  "launches": {
+    "reference": 0,
+    "suffix": []
+  }
+}

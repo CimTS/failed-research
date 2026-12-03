@@ -1,0 +1,27 @@
+{
+  "card_id": "S2-C",
+  "kind": "publisher variant identity and directory selection",
+  "deadline": "2026-12-03T04:16:50.632346+00:00",
+  "precision": "GGUF v3 directory bytes only",
+  "repo": "unsloth/Qwen3.8-27B-GGUF",
+  "revision": "4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+  "filename": "Qwen3.8-27B-UD-Q4_K_M.gguf",
+  "size": 16564259744,
+  "publisher_sha256": "1bce504dfecd84153666928a41d8a66706f0158d3a317bc5196b72819d7dc529",
+  "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_M.gguf",
+  "inputs": [
+    "carry.json",
+    "../c1a-identity/response.json",
+    "../../scripts/c1a_gguf.py",
+    "remote.py",
+    "directory.py",
+    "setup.py",
+    "../s0-inventory-01/config.json"
+  ],
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "directory.py"
+  ]
+}

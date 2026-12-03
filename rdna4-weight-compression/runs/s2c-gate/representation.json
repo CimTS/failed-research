@@ -1,0 +1,16 @@
+{
+  "status":"prospective frozen serialization v1; no sample observed",
+  "baseline":"Two ordered arrays of original 144-byte Q4_K blocks. Caller supplies tensor and sampled ordinal to both methods; stock offset = 144 * ordinal.",
+  "index_payload":"Original 128 qs bytes per block, traversed in byte order, low nibble then high nibble.",
+  "codebook":"One table per tensor. Count 16 symbols on the first 64 disjoint native training blocks, add one to every count. Huffman nodes selected by ascending (weight, smallest contained symbol). Assign canonical codes by ascending (length,symbol).",
+  "candidate_file_per_tensor":[
+    "8-byte header: literal HC01 then unsigned 32-bit little-endian block count N",
+    "16 unsigned one-byte canonical lengths in symbol order 0..15",
+    "N+1 unsigned 32-bit little-endian offsets from start of record area, first zero, terminal equal to exact record-area length",
+    "N records each starting at its byte offset: copy untouched 16-byte Q4_K metadata then encode 256 nibbles, most significant code bit first. Finish each record with 0..7 zero bits up to a byte boundary. Decoder stops after 256 symbols, validates byte boundary/pad and record extent."
+  ],
+  "granularity":"One independently decodable native block using tensor table and two offsets. Byte-aligned only. No escape, fallback, dictionary, interblock state, global header, tail alignment, footer or implicit external codec state.",
+  "measurement":"Write both stock arrays and both complete candidate files. Use actual file lengths. Sum individually recorded index-stream byte lengths inclusive of each block's pad bits. Verify per-file size equals header + table + all offsets + all original metadata + padded index streams. A difference invalidates accounting. Filesystem allocation, original GGUF envelope, common sample mapping and run provenance are outside both representations; this is a sampled replacement payload calculation.",
+  "screen":"Score four nonoverlapping windows of 256 blocks per tensor. With B native blocks use starts 64 + floor(i*(B-64-256)/3), i=0..3, check disjointness. Equal block weights. Read every stored record in seeded shuffled order (20261202) and compare all 144 reconstructed bytes to original, reject one-bit mutations in metadata and payload. Report index savings and pooled total saving 1 - sum(candidate lengths)/sum(stock lengths). Nominate only a wider storage/access-cost screen at >=0.05 total saving with complete exact checks. Invalid or missing input = blocked.",
+  "actual_serialized_byte_counts":null
+}

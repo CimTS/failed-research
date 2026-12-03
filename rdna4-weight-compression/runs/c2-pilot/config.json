@@ -1,0 +1,23 @@
+{
+  "card_id": "C2-A",
+  "kind": "native weights-only pilot",
+  "tier": "27B-weights-only",
+  "deadline": "2026-12-03T04:24:45+00:00",
+  "precision": "exact BF16->FP32; original BF16->FP64 by independent ldexp; FP64 math.fsum",
+  "inputs": [
+    "../../scripts/c2_measure.py",
+    "../c2-format/native.py",
+    "../c2-format/metrics.json",
+    "../c2-gates/input-pins.json",
+    "../c2-gates/freeze.json",
+    "../c2-sizing/windows.json",
+    "../c1b-directory/remote.py"
+  ],
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "../../scripts/c2_measure.py"
+  ],
+  "phase": "pilot"
+}

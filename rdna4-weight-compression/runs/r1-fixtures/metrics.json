@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "mapping_pairs": 256,
+  "all_modes": true,
+  "exact_constant_and_raw_wire_bits": true,
+  "nibble_order_and_reset": true,
+  "tie_controls": 2,
+  "malformed_controls": 5,
+  "fixture_repairs": 0
+}

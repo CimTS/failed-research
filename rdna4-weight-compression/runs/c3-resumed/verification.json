@@ -1,0 +1,56 @@
+{
+  "all_capture_and_native_digests_pass": true,
+  "original_logits_exact": true,
+  "max_abs_independent_KL_difference": 2.5619914176266967e-14,
+  "wins": 4,
+  "rows": [
+    {
+      "prompt": "Write a Python expression that returns the last two elements of a list named items.",
+      "Q4_K_KL_nats": 0.00041462315986421586,
+      "Q4_K_projection_relative_squared_error": 0.003551924959351737,
+      "Q5_K_KL_nats": 0.00037597667508751446,
+      "Q5_K_projection_relative_squared_error": 0.0008853571129041985,
+      "paired_gain_nats": 3.86464847767014e-05
+    },
+    {
+      "prompt": "A function computes sum(xs) / len(xs). Which input must its caller guard against?",
+      "Q4_K_KL_nats": 0.0011261728774632062,
+      "Q4_K_projection_relative_squared_error": 0.003625538612605041,
+      "Q5_K_KL_nats": 9.721012259141612e-07,
+      "Q5_K_projection_relative_squared_error": 0.0009197306641484625,
+      "paired_gain_nats": 0.0011252007762372921
+    },
+    {
+      "prompt": "For a sorted array, describe the stopping condition of binary search in one sentence.",
+      "Q4_K_KL_nats": 1.0354284671877274e-05,
+      "Q4_K_projection_relative_squared_error": 0.004044555492959346,
+      "Q5_K_KL_nats": 8.146219757767712e-05,
+      "Q5_K_projection_relative_squared_error": 0.0010097837834360161,
+      "paired_gain_nats": -7.110791290579985e-05
+    },
+    {
+      "prompt": "Return a JSON object with keys city and days for a three-day forecast in Denver.",
+      "Q4_K_KL_nats": 8.19180527074097e-06,
+      "Q4_K_projection_relative_squared_error": 0.00384047952051366,
+      "Q5_K_KL_nats": 2.3544866423702134e-07,
+      "Q5_K_projection_relative_squared_error": 0.0009454549455779258,
+      "paired_gain_nats": 7.956356606503949e-06
+    },
+    {
+      "prompt": "Given tools read_file(path) and list_dir(path), choose one call to inspect the entries of the folder logs.",
+      "Q4_K_KL_nats": 0.0010514769988003783,
+      "Q4_K_projection_relative_squared_error": 0.004153314773433825,
+      "Q5_K_KL_nats": 9.807018376195269e-06,
+      "Q5_K_projection_relative_squared_error": 0.001046539148288872,
+      "paired_gain_nats": 0.001041669980424183
+    },
+    {
+      "prompt": "A calendar tool requires a date in YYYY-MM-DD format. Which argument value represents 2 December 2026?",
+      "Q4_K_KL_nats": 4.089315186015659e-06,
+      "Q4_K_projection_relative_squared_error": 0.003676615153695759,
+      "Q5_K_KL_nats": 0.0017484534494615206,
+      "Q5_K_projection_relative_squared_error": 0.0009336309375144738,
+      "paired_gain_nats": -0.001744364134275505
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-03T05:27:38.469310+00:00",
+  "sha256": {
+    "../r1-fixtures/rc01.py": "cc9a1555aba29328122c8fa222095ece0a858ae03792279e97559f47b449bf17",
+    "../r1-fixtures/audit.py": "99c16adefe1684f2a9c63a408a3eb78b86cb4266f28a7b21da3be29bf285ee18",
+    "../r1-fixtures/fixtures.py": "c85745b351e720220cd1ea15c836ac8711f5a5d891df7a5a345c04ca0fd608a3",
+    "../r1-fixtures/protocol.md": "cec0325d793f7cd628d7e7e5b599b398565bf0182aa3218c224d9540bf96ddf0",
+    "../r1-fixtures/grant.json": "e35d9de5f2516b18067a22725f27e24543917d83f67d934c241001dcabfc1cff",
+    "screen.py": "18e9e5eebb212125f474f96ffbeb9e96d0d36df155c9d5aa43062d0373ad6943",
+    "../r1-fixtures/metrics.json": "d95b1d6c290dcdb0275029a5296372370d1b18691ac10d08b4afdd9ffe3e1e3b",
+    "../c1b-screen/metrics.json": "a06e53e536205d02717bf6679ea8be5666b62bc49d62512edc47f9768f97717f",
+    "../c1b-directory/sample.json": "ee569c36257c341c526dea7fe22d77f5e60b521a3c6d76b883b12dbf8aa5cdde",
+    "config.json": "567d35c9e3128ea998b63331f3a708b2f7eac80af808951c61dcbd0f3dce721d",
+    "../r1-fixtures/runner.py": "a55862cf2eb84db39ac335438e67d6aedb7cb80038885f4795f0da77d3f64fee"
+  }
+}

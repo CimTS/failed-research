@@ -1,0 +1,287 @@
+{
+  "blk.3.ffn_gate.weight": {
+    "tensor": "model.language_model.layers.3.mlp.gate_proj.weight",
+    "dtype": "BF16",
+    "shape": [
+      17408,
+      5120
+    ],
+    "shard": "model-00001-of-00018.safetensors",
+    "shard_pin": {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B/resolve/37561816e66b5b9153b1b64c10968c18c1e6f4a0/model-00001-of-00018.safetensors",
+      "deadline": "2026-12-03T04:24:45+00:00",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "size": 3966730552,
+      "publisher_sha256": "ba0ce20aae489ad196733da5064bcdf159a1fe84f53336648196e1ebb7751b1c"
+    },
+    "origin": 45400,
+    "offsets": [
+      2477907264,
+      2656165184
+    ],
+    "windows": [
+      {
+        "row": 1088,
+        "column": 0,
+        "weights": 1024,
+        "range": [
+          2489093784,
+          2489095832
+        ]
+      },
+      {
+        "row": 3264,
+        "column": 2816,
+        "weights": 1024,
+        "range": [
+          2511381656,
+          2511383704
+        ]
+      },
+      {
+        "row": 5440,
+        "column": 1024,
+        "weights": 1024,
+        "range": [
+          2533660312,
+          2533662360
+        ]
+      },
+      {
+        "row": 7616,
+        "column": 4096,
+        "weights": 1024,
+        "range": [
+          2555948696,
+          2555950744
+        ]
+      },
+      {
+        "row": 9792,
+        "column": 2304,
+        "weights": 1024,
+        "range": [
+          2578227352,
+          2578229400
+        ]
+      },
+      {
+        "row": 11968,
+        "column": 512,
+        "weights": 1024,
+        "range": [
+          2600506008,
+          2600508056
+        ]
+      },
+      {
+        "row": 14144,
+        "column": 3328,
+        "weights": 1024,
+        "range": [
+          2622793880,
+          2622795928
+        ]
+      },
+      {
+        "row": 16320,
+        "column": 1536,
+        "weights": 1024,
+        "range": [
+          2645072536,
+          2645074584
+        ]
+      }
+    ]
+  },
+  "blk.32.ssm_out.weight": {
+    "tensor": "model.language_model.layers.32.linear_attn.out_proj.weight",
+    "dtype": "BF16",
+    "shape": [
+      5120,
+      6144
+    ],
+    "shard": "model-00010-of-00018.safetensors",
+    "shard_pin": {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B/resolve/37561816e66b5b9153b1b64c10968c18c1e6f4a0/model-00010-of-00018.safetensors",
+      "deadline": "2026-12-03T04:24:45+00:00",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "size": 3979553696,
+      "publisher_sha256": "163490a76f3bea3a40855b7efc04ce6d27afaf1a34f0bbde495b9491f76457c9"
+    },
+    "origin": 9952,
+    "offsets": [
+      168847808,
+      231762368
+    ],
+    "windows": [
+      {
+        "row": 320,
+        "column": 0,
+        "weights": 1024,
+        "range": [
+          172789920,
+          172791968
+        ]
+      },
+      {
+        "row": 960,
+        "column": 3584,
+        "weights": 1024,
+        "range": [
+          180661408,
+          180663456
+        ]
+      },
+      {
+        "row": 1600,
+        "column": 1280,
+        "weights": 1024,
+        "range": [
+          188521120,
+          188523168
+        ]
+      },
+      {
+        "row": 2240,
+        "column": 5120,
+        "weights": 1024,
+        "range": [
+          196393120,
+          196395168
+        ]
+      },
+      {
+        "row": 2880,
+        "column": 2816,
+        "weights": 1024,
+        "range": [
+          204252832,
+          204254880
+        ]
+      },
+      {
+        "row": 3520,
+        "column": 512,
+        "weights": 1024,
+        "range": [
+          212112544,
+          212114592
+        ]
+      },
+      {
+        "row": 4160,
+        "column": 4352,
+        "weights": 1024,
+        "range": [
+          219984544,
+          219986592
+        ]
+      },
+      {
+        "row": 4800,
+        "column": 2048,
+        "weights": 1024,
+        "range": [
+          227844256,
+          227846304
+        ]
+      }
+    ]
+  },
+  "blk.63.attn_output.weight": {
+    "tensor": "model.language_model.layers.63.self_attn.o_proj.weight",
+    "dtype": "BF16",
+    "shape": [
+      5120,
+      6144
+    ],
+    "shard": "model-00017-of-00018.safetensors",
+    "shard_pin": {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B/resolve/37561816e66b5b9153b1b64c10968c18c1e6f4a0/model-00017-of-00018.safetensors",
+      "deadline": "2026-12-03T04:24:45+00:00",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "size": 2108759344,
+      "publisher_sha256": "beb51f01056142ac4984bd800507b0dd0fd18de57f8e9ef6ea41d1a3598983a8"
+    },
+    "origin": 3952,
+    "offsets": [
+      1909525440,
+      1972440000
+    ],
+    "windows": [
+      {
+        "row": 320,
+        "column": 0,
+        "weights": 1024,
+        "range": [
+          1913461552,
+          1913463600
+        ]
+      },
+      {
+        "row": 960,
+        "column": 3584,
+        "weights": 1024,
+        "range": [
+          1921333040,
+          1921335088
+        ]
+      },
+      {
+        "row": 1600,
+        "column": 1280,
+        "weights": 1024,
+        "range": [
+          1929192752,
+          1929194800
+        ]
+      },
+      {
+        "row": 2240,
+        "column": 5120,
+        "weights": 1024,
+        "range": [
+          1937064752,
+          1937066800
+        ]
+      },
+      {
+        "row": 2880,
+        "column": 2816,
+        "weights": 1024,
+        "range": [
+          1944924464,
+          1944926512
+        ]
+      },
+      {
+        "row": 3520,
+        "column": 512,
+        "weights": 1024,
+        "range": [
+          1952784176,
+          1952786224
+        ]
+      },
+      {
+        "row": 4160,
+        "column": 4352,
+        "weights": 1024,
+        "range": [
+          1960656176,
+          1960658224
+        ]
+      },
+      {
+        "row": 4800,
+        "column": 2048,
+        "weights": 1024,
+        "range": [
+          1968515888,
+          1968517936
+        ]
+      }
+    ]
+  }
+}

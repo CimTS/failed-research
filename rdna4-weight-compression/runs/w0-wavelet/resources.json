@@ -1,0 +1,16 @@
+{
+  "first_observed_workspace_epoch": 1796277438,
+  "closed_utc": "2026-12-03T06:01:35.849711+00:00",
+  "observed_wall_seconds": 257.85,
+  "active_limit_seconds": 1200,
+  "external_source_lookups": 5,
+  "lookup_cap": 5,
+  "outer_tool_calls_including_closure": 10,
+  "nested_tool_invocations_including_closure": 11,
+  "tool_accounting": "orchestration overhead only; external search queries and page opens counted individually",
+  "scientific_runs": 0,
+  "model_weight_payload_bytes_read_or_downloaded": 0,
+  "new_dependencies": 0,
+  "model_or_GPU_executions": 0,
+  "all_scientific_resource_numbers_in_card_are_prospective": true
+}

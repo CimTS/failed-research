@@ -1,0 +1,32 @@
+{
+  "start": "2026-12-03T03:44:52+00:00",
+  "original_resource_ledger": "../c1a-s5/resources.json",
+  "body_remaining": {
+    "pinned_source_and_identity": 2570130,
+    "GGUF_directory": 25165824,
+    "GGUF_samples_and_retry": 5242880
+  },
+  "remaining_seconds": 3098.5932129999997,
+  "remaining_card_seconds": {
+    "S1": 715.424408,
+    "S2-C": 1918.6323459999999,
+    "S5": 464.5364589999999
+  },
+  "remaining_launches": 3,
+  "remaining_nested_and_outer": [
+    11,
+    13
+  ],
+  "retained_headroom": 41058304,
+  "disk_headroom": 99778560,
+  "prior_hashes": {
+    "../s2c-gate/representation.json": "51a54263a339246fd7df3d280604cb5a4e4822b9f2f088f8e3adfe888e62b846",
+    "../s5-decision/decision.md": "290a54e4a66c8b14855e81ee97abde9a9111341d7653c6fe74955a07ec52d448",
+    "../c1a-s5/addendum.md": "f695b42c43525216d94bb97e9e366b7f400bd3ad75922f46e1bcf8a175c68018",
+    "../../results.jsonl": "ba84f26655c0dbec8e58cd8c31fb171f4148eaaff2772af3601f15219357bb5f",
+    "../c1a-directory-check/metrics.json": "a247128f07ac3289ade80c28a83b222dd54f8f802d290c41ae5edd253ffc6812",
+    "../s1-numeric/metrics.json": "fab62bafc683a43b5f808d77733b96611d0e743999c53df31dc3c2d9d10c7b0e",
+    "../s1-format/metrics.json": "f40c10462d7788d64142d2ed43af21cf82db0c76042d1516112a3de36cccc5ed"
+  },
+  "prior_ledger_length": 3336
+}

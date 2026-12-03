@@ -1,0 +1,25 @@
+{
+  "card_id": "S2-C",
+  "kind": "measured screen",
+  "tier": "27B-weights-only",
+  "phase": "screen",
+  "seed": 20261202,
+  "precision": "native Q4_K byte-exact; canonical integer Huffman",
+  "deadline": "2026-12-03T04:16:50.632346+00:00",
+  "inputs": [
+    "../c1b-directory/sample.json",
+    "../c1b-directory/metrics.json",
+    "../c1b-directory/config.json",
+    "../c1b-directory/remote.py",
+    "../c1b-directory/codec.py",
+    "../c1b-directory/experiment.py",
+    "../s2c-gate/representation.json",
+    "../c1b-pilot/metrics.json"
+  ],
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "../c1b-directory/experiment.py"
+  ]
+}

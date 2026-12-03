@@ -1,0 +1,2027 @@
+[
+  {
+    "role": "blk.3.ffn_gate.weight",
+    "stratum": 2,
+    "row": 5440,
+    "column": 1024,
+    "source_sha256": "af84594b887d94cfc1ea38c2242d97951d16711e89f246d7f82250891d7e35fd",
+    "native": {
+      "order": "native",
+      "linear_low_fraction": 0.5179614979096447,
+      "exponent_per_tile": [
+        -19,
+        -20
+      ],
+      "reference_energy": 0.10853322899390605,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -0.0006257964066897545,
+            0.017047557285686417,
+            0.02244235389508085
+          ],
+          "abs_p50_p95_p99": [
+            0.006765074948180622,
+            0.02132023620032681,
+            0.02477290603033925
+          ],
+          "minimum": -0.031807720808989595,
+          "maximum": 0.03642566670663123,
+          "rms": 0.010478403558653208,
+          "peak_over_rms": 3.476261102441547,
+          "energy": 0.05621603386265405
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -336,
+            9360,
+            15584
+          ],
+          "abs_p50_p95_p99": [
+            3512,
+            12576,
+            16768
+          ],
+          "minimum": -23232,
+          "maximum": 27008,
+          "rms": 5970.744203673703,
+          "peak_over_rms": 4.523389225648356,
+          "energy": 18252690609.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 2,
+          "signed_p50_p95_p99": [
+            0.00043158372875155485,
+            0.015472276675743241,
+            0.020888652471575255
+          ],
+          "abs_p50_p95_p99": [
+            0.006862181287149722,
+            0.019097579997256302,
+            0.02589502372509329
+          ],
+          "minimum": -0.03435406480862377,
+          "maximum": 0.029779277283857285,
+          "rms": 0.010108512340632845,
+          "peak_over_rms": 3.398528255293501,
+          "energy": 0.052317195131251985
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 2,
+          "signed_p50_p95_p99": [
+            -592,
+            21248,
+            32328
+          ],
+          "abs_p50_p95_p99": [
+            7024,
+            25440,
+            33280
+          ],
+          "minimum": -44160,
+          "maximum": 50944,
+          "rms": 11944.649523377742,
+          "peak_over_rms": 4.265005842180115,
+          "energy": 73049421945.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 3.979765704593933e-33,
+        "FP32_inverse": 7.50218781694205e-17,
+        "grid_conversion": 1.7053025658242404e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.7053025658242404e-12,
+        "only_FP32_low": 3.98172765750472e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.5204601606143657e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.6668638181007126e-32,
+        "FP32_inverse": 6.912341857407822e-16,
+        "grid_conversion": 1.5712262333225064e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.5712262333225064e-11,
+        "only_FP32_low": 3.6686715160094307e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.2436703424828845e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    },
+    "shuffled": {
+      "order": "shuffled",
+      "linear_low_fraction": 0.5050623902228283,
+      "exponent_per_tile": [
+        -19,
+        -20
+      ],
+      "reference_energy": 0.10853322899390605,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -0.00015105430506304418,
+            0.01674544867556033,
+            0.02408237206433676
+          ],
+          "abs_p50_p95_p99": [
+            0.0065169143041484785,
+            0.02170866155620321,
+            0.02485922277608956
+          ],
+          "minimum": -0.029002426572104487,
+          "maximum": 0.02563607348784236,
+          "rms": 0.0103471059561833,
+          "peak_over_rms": 2.8029505733217124,
+          "energy": 0.05481605205426376
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -80,
+            9612,
+            14752
+          ],
+          "abs_p50_p95_p99": [
+            3346,
+            12960,
+            16896
+          ],
+          "minimum": -20640,
+          "maximum": 18432,
+          "rms": 6020.996127322652,
+          "peak_over_rms": 3.428004197899719,
+          "energy": 18561225915.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -0.00017937698726236498,
+            0.016678013717942898,
+            0.02274446250520694
+          ],
+          "abs_p50_p95_p99": [
+            0.006684152999039706,
+            0.020154960132697613,
+            0.026326607453844846
+          ],
+          "minimum": -0.04514365802741264,
+          "maximum": 0.029692960538106973,
+          "rms": 0.010242868797863167,
+          "peak_over_rms": 4.407325615342291,
+          "energy": 0.05371717693964228
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            204,
+            20416,
+            33472
+          ],
+          "abs_p50_p95_p99": [
+            6880,
+            25920,
+            35648
+          ],
+          "minimum": -44032,
+          "maximum": 43520,
+          "rms": 11843.333982221946,
+          "peak_over_rms": 3.7178720169587827,
+          "energy": 71815454625.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 4.1163473574886845e-33,
+        "FP32_inverse": 7.219633519070324e-17,
+        "grid_conversion": 1.7053025658242404e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.7053025658242404e-12,
+        "only_FP32_low": 3.3729068653667045e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.8467266551721447e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.7927069853600416e-32,
+        "FP32_inverse": 6.652002880588482e-16,
+        "grid_conversion": 1.5712262333225064e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.5712262333225064e-11,
+        "only_FP32_low": 3.1077181584232486e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.5442847235182984e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    }
+  },
+  {
+    "role": "blk.3.ffn_gate.weight",
+    "stratum": 5,
+    "row": 11968,
+    "column": 512,
+    "source_sha256": "1102f69a7786a8d16aad23eb6419204fc8e4f3df6f72e2b5d7d903e191770dd3",
+    "native": {
+      "order": "native",
+      "linear_low_fraction": 0.5241167601833406,
+      "exponent_per_tile": [
+        -19,
+        -19
+      ],
+      "reference_energy": 0.13360428524405066,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            0.0007336923388776433,
+            0.019788113963258788,
+            0.028262327912253186
+          ],
+          "abs_p50_p95_p99": [
+            0.007930351015809821,
+            0.022873937623832406,
+            0.030426652876984615
+          ],
+          "minimum": -0.033663530842621275,
+          "maximum": 0.03616671646938029,
+          "rms": 0.011694704090614546,
+          "peak_over_rms": 3.092572175332379,
+          "energy": 0.07002424512872273
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            272,
+            7336,
+            10477
+          ],
+          "abs_p50_p95_p99": [
+            2940,
+            8480,
+            11280
+          ],
+          "minimum": -12480,
+          "maximum": 13408,
+          "rms": 4335.547865151027,
+          "peak_over_rms": 3.0925733994942157,
+          "energy": 9624051349.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -0.0004531629151891326,
+            0.019529163726007857,
+            0.027750833758724978
+          ],
+          "abs_p50_p95_p99": [
+            0.007380081761651588,
+            0.021946032607016563,
+            0.030275598571921573
+          ],
+          "minimum": -0.03521723226612688,
+          "maximum": 0.03185087918186475,
+          "rms": 0.011143597527291167,
+          "peak_over_rms": 3.1603108583092943,
+          "energy": 0.0635800401153279
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            324,
+            12496,
+            18408
+          ],
+          "abs_p50_p95_p99": [
+            5472,
+            16272,
+            22448
+          ],
+          "minimum": -23616,
+          "maximum": 26112,
+          "rms": 8262.480017350079,
+          "peak_over_rms": 3.1603102149921534,
+          "energy": 34953510931.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 4.824342841022585e-33,
+        "FP32_inverse": 9.533243036821068e-17,
+        "grid_conversion": 3.8973269056441495e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 3.8973269056441495e-12,
+        "only_FP32_low": 4.973585996291243e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 4.5596570432776124e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.610919239760995e-32,
+        "FP32_inverse": 7.135432085435732e-16,
+        "grid_conversion": 2.917067292059553e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 2.917067292059553e-11,
+        "only_FP32_low": 3.722624605345669e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.412807482146724e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    },
+    "shuffled": {
+      "order": "shuffled",
+      "linear_low_fraction": 0.4671403731035718,
+      "exponent_per_tile": [
+        -19,
+        -19
+      ],
+      "reference_energy": 0.13360428524405066,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -4.3158372875155485e-05,
+            0.019334951048069655,
+            0.026326607453844846
+          ],
+          "abs_p50_p95_p99": [
+            0.007585084032808577,
+            0.02149286969182743,
+            0.026326607453844846
+          ],
+          "minimum": -0.02649924094534547,
+          "maximum": 0.03651198345238154,
+          "rms": 0.011040758619445276,
+          "peak_over_rms": 3.3070176344654136,
+          "energy": 0.062411955657141846
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -16,
+            7168,
+            9760
+          ],
+          "abs_p50_p95_p99": [
+            2812,
+            7968,
+            9760
+          ],
+          "minimum": -9824,
+          "maximum": 13536,
+          "rms": 4093.1164330819647,
+          "peak_over_rms": 3.307015625208564,
+          "energy": 8577844293.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -0.00017263349150062194,
+            0.019291792675194503,
+            0.02563607348784236
+          ],
+          "abs_p50_p95_p99": [
+            0.008329565964905009,
+            0.022701304132331786,
+            0.029477168673731197
+          ],
+          "minimum": -0.03116034521586226,
+          "maximum": 0.041086770977148024,
+          "rms": 0.011791841193148389,
+          "peak_over_rms": 3.484338900444263,
+          "energy": 0.07119232958690878
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            96,
+            14608,
+            19264
+          ],
+          "abs_p50_p95_p99": [
+            6176,
+            16832,
+            21856
+          ],
+          "minimum": -30464,
+          "maximum": 23104,
+          "rms": 8743.121540473081,
+          "peak_over_rms": 3.484339072604454,
+          "energy": 39138393227.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 4.8415445592873755e-33,
+        "FP32_inverse": 8.268443427690092e-17,
+        "grid_conversion": 3.8973269056441495e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 3.8973269056441495e-12,
+        "only_FP32_low": 3.702978158683744e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 4.565465269600233e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.6237943644124e-32,
+        "FP32_inverse": 6.188756155976877e-16,
+        "grid_conversion": 2.917067292059553e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 2.917067292059553e-11,
+        "only_FP32_low": 2.7716013389238474e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.4171548174975407e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    }
+  },
+  {
+    "role": "blk.3.ffn_gate.weight",
+    "stratum": 7,
+    "row": 16320,
+    "column": 1536,
+    "source_sha256": "ac1fe703d3c6b488fe62bcbfaf469eea46efc409387bf55341483ff16bf38b6b",
+    "native": {
+      "order": "native",
+      "linear_low_fraction": 0.47343548895602405,
+      "exponent_per_tile": [
+        -19,
+        -19
+      ],
+      "reference_energy": 0.11147920039344178,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            0.0004990186863689852,
+            0.016572815184059706,
+            0.025722390233592667
+          ],
+          "abs_p50_p95_p99": [
+            0.006667968609211522,
+            0.019939168268321834,
+            0.027276091657098267
+          ],
+          "minimum": -0.030815078232861014,
+          "maximum": 0.03038349450410946,
+          "rms": 0.010152952324891268,
+          "peak_over_rms": 3.0350854851661113,
+          "energy": 0.05277820974669569
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            185,
+            6144,
+            9536
+          ],
+          "abs_p50_p95_p99": [
+            2472,
+            7392,
+            10112
+          ],
+          "minimum": -11424,
+          "maximum": 11264,
+          "rms": 3763.978224980187,
+          "peak_over_rms": 3.035086633653449,
+          "energy": 7253776424.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 3,
+          "signed_p50_p95_p99": [
+            0.0006150068134709657,
+            0.017910724743189527,
+            0.022140245284954764
+          ],
+          "abs_p50_p95_p99": [
+            0.006862181287149722,
+            0.020888652471575255,
+            0.028311892606101997
+          ],
+          "minimum": -0.03530354901187718,
+          "maximum": 0.031807720808989595,
+          "rms": 0.01070749141288126,
+          "peak_over_rms": 3.2970887064552326,
+          "energy": 0.058700990646746075
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 3,
+          "signed_p50_p95_p99": [
+            -464,
+            13248,
+            17984
+          ],
+          "abs_p50_p95_p99": [
+            5088,
+            15488,
+            20992
+          ],
+          "minimum": -23584,
+          "maximum": 26176,
+          "rms": 7939.125354996213,
+          "peak_over_rms": 3.2970886375445683,
+          "energy": 32271212238.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 4.161136061682561e-33,
+        "FP32_inverse": 7.433785283100262e-17,
+        "grid_conversion": 6.290357124072443e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 6.290357124072443e-12,
+        "only_FP32_low": 3.4039927249616924e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 4.029792556598076e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.732656896530231e-32,
+        "FP32_inverse": 6.668315934151233e-16,
+        "grid_conversion": 5.6426284920164347e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 5.6426284920164347e-11,
+        "only_FP32_low": 3.0534778801319304e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.6148380526374363e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    },
+    "shuffled": {
+      "order": "shuffled",
+      "linear_low_fraction": 0.48785116852707056,
+      "exponent_per_tile": [
+        -19,
+        -19
+      ],
+      "reference_energy": 0.11147920039344178,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.0006473755931273322,
+            0.01635702331968393,
+            0.026153973962344222
+          ],
+          "abs_p50_p95_p99": [
+            0.007153500304057022,
+            0.020198118505572765,
+            0.0267581911825964
+          ],
+          "minimum": -0.029779277283857285,
+          "maximum": 0.0338361643341219,
+          "rms": 0.010306367322179788,
+          "peak_over_rms": 3.2830349701688664,
+          "energy": 0.054385258178404026
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            240,
+            6064,
+            9696
+          ],
+          "abs_p50_p95_p99": [
+            2652,
+            7488,
+            9920
+          ],
+          "minimum": -11040,
+          "maximum": 12544,
+          "rms": 3820.8539107667902,
+          "peak_over_rms": 3.283035754037139,
+          "energy": 7474649399.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -0.000755271525315221,
+            0.01713387403143673,
+            0.024686589284588938
+          ],
+          "abs_p50_p95_p99": [
+            0.006700337388867889,
+            0.021277077827451654,
+            0.0267581911825964
+          ],
+          "minimum": -0.03314563036811941,
+          "maximum": 0.03185087918186475,
+          "rms": 0.010559905581431378,
+          "peak_over_rms": 3.1388188192139665,
+          "energy": 0.05709394221503774
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            560,
+            13960,
+            17728
+          ],
+          "abs_p50_p95_p99": [
+            4968,
+            15776,
+            19840
+          ],
+          "minimum": -23616,
+          "maximum": 24576,
+          "rms": 7829.697541651913,
+          "peak_over_rms": 3.1388185647353812,
+          "energy": 31387731760.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 4.318288292148425e-33,
+        "FP32_inverse": 7.106604149393666e-17,
+        "grid_conversion": 6.290357124072443e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 6.290357124072443e-12,
+        "only_FP32_low": 3.115301042765091e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.9913031059240757e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.873626898029371e-32,
+        "FP32_inverse": 6.37482519098849e-16,
+        "grid_conversion": 5.6426284920164347e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 5.6426284920164347e-11,
+        "only_FP32_low": 2.794513265048824e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.58031192530771e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    }
+  },
+  {
+    "role": "blk.32.ssm_out.weight",
+    "stratum": 2,
+    "row": 1600,
+    "column": 1280,
+    "source_sha256": "b6cfb25424eee16d230100aa37a9dc752167d1cec73b8fa08c783ba09c5c7109",
+    "native": {
+      "order": "native",
+      "linear_low_fraction": 0.5145639860568715,
+      "exponent_per_tile": [
+        -18,
+        -18
+      ],
+      "reference_energy": 0.34577285406534486,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.0007768507117527988,
+            0.028657159589103243,
+            0.04790579389142259
+          ],
+          "abs_p50_p95_p99": [
+            0.01204118603216838,
+            0.037720417892885896,
+            0.0550700837886984
+          ],
+          "minimum": -0.05973118805921519,
+          "maximum": 0.07466398507401899,
+          "rms": 0.018641470174580517,
+          "peak_over_rms": 4.005262695204732,
+          "energy": 0.17792225805812475
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            144,
+            5312,
+            8880
+          ],
+          "abs_p50_p95_p99": [
+            2232,
+            6992,
+            10208
+          ],
+          "minimum": -11072,
+          "maximum": 13840,
+          "rms": 3455.4512266399447,
+          "peak_over_rms": 4.005265620101926,
+          "energy": 6113353308.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 2,
+          "signed_p50_p95_p99": [
+            0.0006042172202521767,
+            0.02762135864009951,
+            0.045057341281662326
+          ],
+          "abs_p50_p95_p99": [
+            0.01031485111716216,
+            0.037202517418384026,
+            0.05049529626393192
+          ],
+          "minimum": -0.06145752297422141,
+          "maximum": 0.058522753618710836,
+          "rms": 0.018106164566981095,
+          "peak_over_rms": 3.3942872189672384,
+          "energy": 0.16785059600722005
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 2,
+          "signed_p50_p95_p99": [
+            -234,
+            11200,
+            17088
+          ],
+          "abs_p50_p95_p99": [
+            3824,
+            13792,
+            18720
+          ],
+          "minimum": -21696,
+          "maximum": 22784,
+          "rms": 6712.454208118947,
+          "peak_over_rms": 3.3942875874582445,
+          "energy": 23069205246.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 1.355844802333881e-32,
+        "FP32_inverse": 2.2122956803820965e-16,
+        "grid_conversion": 3.559819106158102e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 3.559819106158102e-11,
+        "only_FP32_low": 1.1654617335666228e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 1.0468339466760398e-16,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.9212008299461554e-32,
+        "FP32_inverse": 6.398118459478639e-16,
+        "grid_conversion": 1.0295253269030079e-10,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.0295253269030079e-10,
+        "only_FP32_low": 3.370599281765397e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.027519177309989e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    },
+    "shuffled": {
+      "order": "shuffled",
+      "linear_low_fraction": 0.503470130433986,
+      "exponent_per_tile": [
+        -18,
+        -18
+      ],
+      "reference_energy": 0.34577285406534486,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.00021579186437577742,
+            0.03176456243611444,
+            0.04313679368871791
+          ],
+          "abs_p50_p95_p99": [
+            0.011436968811916203,
+            0.03737515090988465,
+            0.04976160392505427
+          ],
+          "minimum": -0.05161741395868596,
+          "maximum": 0.06853549612574691,
+          "rms": 0.018439422777749404,
+          "peak_over_rms": 3.716791840601852,
+          "energy": 0.17408630393681077
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            40,
+            5888,
+            7996
+          ],
+          "abs_p50_p95_p99": [
+            2120,
+            6928,
+            9224
+          ],
+          "minimum": -9568,
+          "maximum": 12704,
+          "rms": 3418.0035262516553,
+          "peak_over_rms": 3.7167896119556696,
+          "energy": 5981567030.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            4.3158372875155485e-05,
+            0.029002426572104487,
+            0.04574787524766481
+          ],
+          "abs_p50_p95_p99": [
+            0.011339862472947104,
+            0.03836779348601323,
+            0.05472481680569716
+          ],
+          "minimum": -0.06210489856734874,
+          "maximum": 0.05800485314420897,
+          "rms": 0.018311889395138697,
+          "peak_over_rms": 3.391506863504532,
+          "energy": 0.17168655012853404
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -16,
+            11776,
+            18592
+          ],
+          "abs_p50_p95_p99": [
+            4204,
+            14224,
+            20288
+          ],
+          "minimum": -21504,
+          "maximum": 23024,
+          "rms": 6788.720500016461,
+          "peak_over_rms": 3.391508016855926,
+          "energy": 23596403726.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 1.339525106612503e-32,
+        "FP32_inverse": 2.208776680569642e-16,
+        "grid_conversion": 3.559819106158102e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 3.559819106158102e-11,
+        "only_FP32_low": 1.1718747105691352e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 1.036901971891805e-16,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.8740030944110984e-32,
+        "FP32_inverse": 6.387941258547216e-16,
+        "grid_conversion": 1.0295253269030079e-10,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.0295253269030079e-10,
+        "only_FP32_low": 3.3891460731838477e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 2.998795190833139e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    }
+  },
+  {
+    "role": "blk.32.ssm_out.weight",
+    "stratum": 5,
+    "row": 3520,
+    "column": 512,
+    "source_sha256": "a5aad1476ae90e3d37dc7c401867336260dbdbcb01eef7b3480068dda1ef2bd1",
+    "native": {
+      "order": "native",
+      "linear_low_fraction": 0.5421194492878074,
+      "exponent_per_tile": [
+        -19,
+        -19
+      ],
+      "reference_energy": 0.10977448790016275,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -0.0004531629151891326,
+            0.017522299387313128,
+            0.02301420233567666
+          ],
+          "abs_p50_p95_p99": [
+            0.007454260215030761,
+            0.020759177352949788,
+            0.0290887433178548
+          ],
+          "minimum": -0.034440381554374074,
+          "maximum": 0.03392248107987221,
+          "rms": 0.010781103706098688,
+          "peak_over_rms": 3.1945135204377757,
+          "energy": 0.059510884926287304
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -168,
+            6496,
+            8532
+          ],
+          "abs_p50_p95_p99": [
+            2763,
+            7696,
+            10784
+          ],
+          "minimum": -12768,
+          "maximum": 12576,
+          "rms": 3996.8514774034165,
+          "peak_over_rms": 3.194514500272305,
+          "energy": 8179108727.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            0.00043158372875155485,
+            0.016788607048435482,
+            0.0212339194545765
+          ],
+          "abs_p50_p95_p99": [
+            0.006624810236336367,
+            0.01996074745475941,
+            0.02369394670846036
+          ],
+          "minimum": -0.03185087918186475,
+          "maximum": 0.027448725148598887,
+          "rms": 0.009908133000638943,
+          "peak_over_rms": 3.214619664452505,
+          "energy": 0.050263602973875436
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -352,
+            12648,
+            16576
+          ],
+          "abs_p50_p95_p99": [
+            4912,
+            14800,
+            17568
+          ],
+          "minimum": -20352,
+          "maximum": 23616,
+          "rms": 7346.435767655037,
+          "peak_over_rms": 3.214620088829575,
+          "energy": 27632700666.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 4.304082029614164e-33,
+        "FP32_inverse": 6.894055470750065e-17,
+        "grid_conversion": 7.739586749266891e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 7.739586749266891e-12,
+        "only_FP32_low": 3.7420407291372126e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.152014741181787e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.920839998387077e-32,
+        "FP32_inverse": 6.280198252457385e-16,
+        "grid_conversion": 7.050442135795577e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 7.050442135795577e-11,
+        "only_FP32_low": 3.4088437128857375e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 2.871354539178965e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    },
+    "shuffled": {
+      "order": "shuffled",
+      "linear_low_fraction": 0.5090997254187068,
+      "exponent_per_tile": [
+        -19,
+        -19
+      ],
+      "reference_energy": 0.10977448790016275,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -0.0009710633896909984,
+            0.014846480269053487,
+            0.021751819929078365
+          ],
+          "abs_p50_p95_p99": [
+            0.006743495761743045,
+            0.020867073285137677,
+            0.02874347633485355
+          ],
+          "minimum": -0.033965639452747366,
+          "maximum": 0.03789305138438651,
+          "rms": 0.010447615013420827,
+          "peak_over_rms": 3.626957093624693,
+          "energy": 0.05588616164795201
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -360,
+            5504,
+            8064
+          ],
+          "abs_p50_p95_p99": [
+            2500,
+            7736,
+            10656
+          ],
+          "minimum": -12592,
+          "maximum": 14048,
+          "rms": 3873.218787441606,
+          "peak_over_rms": 3.6269575180077,
+          "energy": 7680933773.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -4.3158372875155485e-05,
+            0.016615973556934862,
+            0.025075014640465337
+          ],
+          "abs_p50_p95_p99": [
+            0.006862181287149722,
+            0.020284435251323077,
+            0.02945558948729362
+          ],
+          "minimum": -0.03349089735112066,
+          "maximum": 0.029865594029607596,
+          "rms": 0.010259173320075506,
+          "peak_over_rms": 3.2644830442219464,
+          "energy": 0.05388832625221073
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            0,
+            12672,
+            20512
+          ],
+          "abs_p50_p95_p99": [
+            5088,
+            15040,
+            21840
+          ],
+          "minimum": -22144,
+          "maximum": 24832,
+          "rms": 7606.71586828253,
+          "peak_over_rms": 3.2644837049246394,
+          "energy": 29625408666.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 4.0645760385609174e-33,
+        "FP32_inverse": 7.209852043485437e-17,
+        "grid_conversion": 7.739586749266891e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 7.739586749266891e-12,
+        "only_FP32_low": 3.7301188089296154e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.479733237053331e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.7026599862233486e-32,
+        "FP32_inverse": 6.567875816503579e-16,
+        "grid_conversion": 7.050442135795577e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 7.050442135795577e-11,
+        "only_FP32_low": 3.3979833386442834e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.169892480134423e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    }
+  },
+  {
+    "role": "blk.32.ssm_out.weight",
+    "stratum": 7,
+    "row": 4800,
+    "column": 2048,
+    "source_sha256": "c81b6d2119c7e30aaf12a89834a3f483dca5419ef190bb51eb118a6466631ebc",
+    "native": {
+      "order": "native",
+      "linear_low_fraction": 0.5208922485510467,
+      "exponent_per_tile": [
+        -19,
+        -19
+      ],
+      "reference_energy": 0.2626840971376261,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 2,
+          "signed_p50_p95_p99": [
+            -0.0011221176947540427,
+            0.027017141419847332,
+            0.03573513274062874
+          ],
+          "abs_p50_p95_p99": [
+            0.010811172405226449,
+            0.03202351267336537,
+            0.040568870502646154
+          ],
+          "minimum": -0.04462575755291077,
+          "maximum": 0.05299848189069094,
+          "rms": 0.016347669822522417,
+          "peak_over_rms": 3.2419594025366343,
+          "energy": 0.13683011001661957
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 2,
+          "signed_p50_p95_p99": [
+            -416,
+            10016,
+            13248
+          ],
+          "abs_p50_p95_p99": [
+            4008,
+            11872,
+            15040
+          ],
+          "minimum": -16544,
+          "maximum": 19648,
+          "rms": 6060.530378502363,
+          "peak_over_rms": 3.2419604841342746,
+          "energy": 18805774576.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.00021579186437577742,
+            0.026930824674097024,
+            0.03668461694388216
+          ],
+          "abs_p50_p95_p99": [
+            0.011156439388227692,
+            0.03116034521586226,
+            0.041518354705899575
+          ],
+          "minimum": -0.06232069043172452,
+          "maximum": 0.04358995660390704,
+          "rms": 0.015678283343393044,
+          "peak_over_rms": 3.9749690107486777,
+          "energy": 0.12585398712100646
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -256,
+            17824,
+            26944
+          ],
+          "abs_p50_p95_p99": [
+            8272,
+            23104,
+            30784
+          ],
+          "minimum": -32320,
+          "maximum": 46208,
+          "rms": 11624.743345873141,
+          "peak_over_rms": 3.974969478909325,
+          "energy": 69188944823.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 9.964126092729899e-33,
+        "FP32_inverse": 1.8110114491159666e-16,
+        "grid_conversion": 6.284750497798086e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 6.284750497798086e-12,
+        "only_FP32_low": 9.598387127955097e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 8.511727354293461e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.7931973047875334e-32,
+        "FP32_inverse": 6.894256138266098e-16,
+        "grid_conversion": 2.392512742979399e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 2.392512742979399e-11,
+        "only_FP32_low": 3.653965821511565e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.240290313362204e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    },
+    "shuffled": {
+      "order": "shuffled",
+      "linear_low_fraction": 0.5318431632616227,
+      "exponent_per_tile": [
+        -19,
+        -19
+      ],
+      "reference_energy": 0.2626840971376261,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -0.00036684616943882163,
+            0.027966625623100753,
+            0.036339349960880916
+          ],
+          "abs_p50_p95_p99": [
+            0.010735645252694926,
+            0.03288668013086848,
+            0.04358995660390704
+          ],
+          "minimum": -0.05386164934819405,
+          "maximum": 0.047560526908421344,
+          "rms": 0.016518617642784537,
+          "peak_over_rms": 3.2606632414983734,
+          "energy": 0.1397067411601984
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -136,
+            10368,
+            13472
+          ],
+          "abs_p50_p95_p99": [
+            3980,
+            12192,
+            16160
+          ],
+          "minimum": -19968,
+          "maximum": 17632,
+          "rms": 6123.908711775205,
+          "peak_over_rms": 3.2606625832950495,
+          "energy": 19201156050.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.0009926425761285762,
+            0.025269227318403538,
+            0.03456985667299954
+          ],
+          "abs_p50_p95_p99": [
+            0.010633144117116432,
+            0.030254019385483995,
+            0.04177730494315051
+          ],
+          "minimum": -0.05714168568670586,
+          "maximum": 0.05869538711021146,
+          "rms": 0.015498069182753487,
+          "peak_over_rms": 3.7872709444043955,
+          "energy": 0.12297735597742762
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -756,
+            17664,
+            25152
+          ],
+          "abs_p50_p95_p99": [
+            7884,
+            22432,
+            30976
+          ],
+          "minimum": -43520,
+          "maximum": 42368,
+          "rms": 11491.12364798845,
+          "peak_over_rms": 3.7872710566140575,
+          "energy": 67607512419.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 1.0416970586225363e-32,
+        "FP32_inverse": 1.5862888892111404e-16,
+        "grid_conversion": 6.284750497798086e-12,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 6.284750497798086e-12,
+        "only_FP32_low": 7.631488395494294e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 8.231400491142015e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.9655885909102745e-32,
+        "FP32_inverse": 6.03877016727072e-16,
+        "grid_conversion": 2.392512742979399e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 2.392512742979399e-11,
+        "only_FP32_low": 2.905196195221512e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.1335739699649193e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    }
+  },
+  {
+    "role": "blk.63.attn_output.weight",
+    "stratum": 2,
+    "row": 1600,
+    "column": 1280,
+    "source_sha256": "047a1863407f3702e54342ae28c35995f59fe8eb1e58b906ab9cd087e2cbca4c",
+    "native": {
+      "order": "native",
+      "linear_low_fraction": 0.49215435525817514,
+      "exponent_per_tile": [
+        -18,
+        -18
+      ],
+      "reference_energy": 0.30723754980733986,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.0008200090846279542,
+            0.029908752402482752,
+            0.04264047240065362
+          ],
+          "abs_p50_p95_p99": [
+            0.01177953839661275,
+            0.03448353992724923,
+            0.04471207429866108
+          ],
+          "minimum": -0.04781947714567228,
+          "maximum": 0.06646389422773945,
+          "rms": 0.017185130418278124,
+          "peak_over_rms": 3.867523411812364,
+          "energy": 0.15120829823653278
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            152,
+            5544,
+            7904
+          ],
+          "abs_p50_p95_p99": [
+            2183,
+            6392,
+            8288
+          ],
+          "minimum": -8864,
+          "maximum": 12320,
+          "rms": 3185.5005662253266,
+          "peak_over_rms": 3.867524033938139,
+          "energy": 5195475895.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            -0.0009956771492213605,
+            0.026875190834062642,
+            0.03737515090988465
+          ],
+          "abs_p50_p95_p99": [
+            0.011026964269602226,
+            0.03400879782562252,
+            0.05098082795877742
+          ],
+          "minimum": -0.06663652771924007,
+          "maximum": 0.06715442819374193,
+          "rms": 0.01745693650026351,
+          "peak_over_rms": 3.846862145183849,
+          "energy": 0.15602925157080702
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 1,
+          "signed_p50_p95_p99": [
+            352,
+            10288,
+            16528
+          ],
+          "abs_p50_p95_p99": [
+            4088,
+            12608,
+            18900
+          ],
+          "minimum": -24896,
+          "maximum": 24704,
+          "rms": 6471.76584921235,
+          "peak_over_rms": 3.846863526904327,
+          "energy": 21444481642.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 1.2165296027590836e-32,
+        "FP32_inverse": 1.9941191350750314e-16,
+        "grid_conversion": 4.781952611665474e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 4.781952611665474e-11,
+        "only_FP32_low": 9.443000511713533e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 1.0498190836667097e-16,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.9595733123178973e-32,
+        "FP32_inverse": 6.490479878925894e-16,
+        "grid_conversion": 1.5564349522589617e-10,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.5564349522589617e-10,
+        "only_FP32_low": 3.0735177121530154e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.416962166001591e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    },
+    "shuffled": {
+      "order": "shuffled",
+      "linear_low_fraction": 0.5163186156921941,
+      "exponent_per_tile": [
+        -18,
+        -18
+      ],
+      "reference_energy": 0.30723754980733986,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.0004100045423139771,
+            0.029477168673731197,
+            0.04212257192615175
+          ],
+          "abs_p50_p95_p99": [
+            0.010444326235787628,
+            0.03513091552037657,
+            0.05049529626393192
+          ],
+          "minimum": -0.06180278995722265,
+          "maximum": 0.05912697083896301,
+          "rms": 0.01760196113924898,
+          "peak_over_rms": 3.511130917078004,
+          "energy": 0.15863246640518722
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            76,
+            5464,
+            7808
+          ],
+          "abs_p50_p95_p99": [
+            1936,
+            6512,
+            9360
+          ],
+          "minimum": -11456,
+          "maximum": 10960,
+          "rms": 3262.768715286624,
+          "peak_over_rms": 3.5111284309938062,
+          "energy": 5450577761.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.0003884253558763994,
+            0.03020007141939005,
+            0.046783676196668546
+          ],
+          "abs_p50_p95_p99": [
+            0.010465905422225205,
+            0.03530354901187718,
+            0.04833737762017414
+          ],
+          "minimum": -0.051444780467185335,
+          "maximum": 0.055760617754700884,
+          "rms": 0.017036557854209555,
+          "peak_over_rms": 3.2729978809025098,
+          "energy": 0.1486050834021526
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -152,
+            9440,
+            16736
+          ],
+          "abs_p50_p95_p99": [
+            3880,
+            13088,
+            17920
+          ],
+          "minimum": -20672,
+          "maximum": 19072,
+          "rms": 6315.923306599261,
+          "peak_over_rms": 3.2729973111612414,
+          "energy": 20424134254.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 1.237777758575474e-32,
+        "FP32_inverse": 1.9757598751797935e-16,
+        "grid_conversion": 4.781952611665474e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 4.781952611665474e-11,
+        "only_FP32_low": 1.0280099342202473e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 9.477499422823434e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 4.028732032759831e-32,
+        "FP32_inverse": 6.430723967232318e-16,
+        "grid_conversion": 1.5564349522589617e-10,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.5564349522589617e-10,
+        "only_FP32_low": 3.3459775176077394e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.0847464539300327e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    }
+  },
+  {
+    "role": "blk.63.attn_output.weight",
+    "stratum": 5,
+    "row": 3520,
+    "column": 512,
+    "source_sha256": "98bb74fadd0f54210278eaee2a890e252d62a51e561b44f5a0481eeea8c984f6",
+    "native": {
+      "order": "native",
+      "linear_low_fraction": 0.5072269493460616,
+      "exponent_per_tile": [
+        -19,
+        -18
+      ],
+      "reference_energy": 0.38199481147330516,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -0.0008631674575031097,
+            0.03282194257155575,
+            0.04574787524766481
+          ],
+          "abs_p50_p95_p99": [
+            0.012688561625295712,
+            0.03987833653664367,
+            0.051185830229934406
+          ],
+          "minimum": -0.055415350771699644,
+          "maximum": 0.058522753618710836,
+          "rms": 0.019453372884446173,
+          "peak_over_rms": 3.0083602451018843,
+          "energy": 0.19375806288962846
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -224,
+            8848,
+            13760
+          ],
+          "abs_p50_p95_p99": [
+            3216,
+            11360,
+            16576
+          ],
+          "minimum": -20544,
+          "maximum": 18160,
+          "rms": 5493.176536124726,
+          "peak_over_rms": 3.739912574244917,
+          "energy": 15449594090.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.0015537014235055976,
+            0.031505612198863504,
+            0.04156151307877473
+          ],
+          "abs_p50_p95_p99": [
+            0.012213819523669003,
+            0.037720417892885896,
+            0.047560526908421344
+          ],
+          "minimum": -0.0770808539550277,
+          "maximum": 0.06352912487222888,
+          "rms": 0.019174198798841465,
+          "peak_over_rms": 4.020029976933641,
+          "energy": 0.18823674858367664
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -768,
+            18112,
+            25536
+          ],
+          "abs_p50_p95_p99": [
+            6504,
+            23360,
+            29760
+          ],
+          "minimum": -33024,
+          "maximum": 32064,
+          "rms": 10701.276428046009,
+          "peak_over_rms": 3.0859870055735015,
+          "energy": 58632866401.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 1.4672841110509614e-32,
+        "FP32_inverse": 2.3872019473123497e-16,
+        "grid_conversion": 1.1823431123048067e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.1823431123048067e-11,
+        "only_FP32_low": 1.164954320720402e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 1.2222476262648386e-16,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.841110054327267e-32,
+        "FP32_inverse": 6.249304638733749e-16,
+        "grid_conversion": 3.095181077838886e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 3.095181077838886e-11,
+        "only_FP32_low": 3.049660062730491e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.1996445751469393e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    },
+    "shuffled": {
+      "order": "shuffled",
+      "linear_low_fraction": 0.48980006525842407,
+      "exponent_per_tile": [
+        -19,
+        -18
+      ],
+      "reference_energy": 0.38199481147330516,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -0.0002589502372509329,
+            0.0336419516561837,
+            0.04255415565490331
+          ],
+          "abs_p50_p95_p99": [
+            0.01242961138804478,
+            0.03875621884188962,
+            0.04781947714567228
+          ],
+          "minimum": -0.05036582114530645,
+          "maximum": 0.057228002432456175,
+          "rms": 0.019116270658337646,
+          "peak_over_rms": 2.9936802766231985,
+          "energy": 0.18710108358800423
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -96,
+            8176,
+            13952
+          ],
+          "abs_p50_p95_p99": [
+            3092,
+            11998,
+            15488
+          ],
+          "minimum": -17728,
+          "maximum": 19776,
+          "rms": 5410.07779338419,
+          "peak_over_rms": 3.6554003020406536,
+          "energy": 14985698166.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 2,
+          "signed_p50_p95_p99": [
+            -0.00017263349150062194,
+            0.031289820334487725,
+            0.041173087722898336
+          ],
+          "abs_p50_p95_p99": [
+            0.012882774303233912,
+            0.03728883416413434,
+            0.054983767042948085
+          ],
+          "minimum": -0.06978708893912641,
+          "maximum": 0.054983767042948085,
+          "rms": 0.01951030015853109,
+          "peak_over_rms": 3.576935688947423,
+          "energy": 0.19489372788530088
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 2,
+          "signed_p50_p95_p99": [
+            32,
+            17440,
+            27648
+          ],
+          "abs_p50_p95_p99": [
+            6704,
+            22976,
+            29376
+          ],
+          "minimum": -33504,
+          "maximum": 34272,
+          "rms": 10869.29317656871,
+          "peak_over_rms": 3.153102915089389,
+          "energy": 60488465489.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 1.3444051381195745e-32,
+        "FP32_inverse": 2.5479846737614257e-16,
+        "grid_conversion": 1.1823431123048067e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.1823431123048067e-11,
+        "only_FP32_low": 1.256466622032472e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 1.2915180516191083e-16,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.519432981129706e-32,
+        "FP32_inverse": 6.67020754531763e-16,
+        "grid_conversion": 3.095181077838886e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 3.095181077838886e-11,
+        "only_FP32_low": 3.2892243148184157e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.380983230211657e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    }
+  },
+  {
+    "role": "blk.63.attn_output.weight",
+    "stratum": 7,
+    "row": 4800,
+    "column": 2048,
+    "source_sha256": "4684f34b117e26b605aeec5e2546717d878eb9db71afd1d959626469deaac8ef",
+    "native": {
+      "order": "native",
+      "linear_low_fraction": 0.5304305211614344,
+      "exponent_per_tile": [
+        -18,
+        -19
+      ],
+      "reference_energy": 0.2700744468829189,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            0.0006473755931273322,
+            0.027707675385849822,
+            0.04010491799423824
+          ],
+          "abs_p50_p95_p99": [
+            0.011377626049212865,
+            0.03254141314786724,
+            0.044668915925785924
+          ],
+          "minimum": -0.05567430100895057,
+          "maximum": 0.06836286263424629,
+          "rms": 0.016727114123464334,
+          "peak_over_rms": 4.086949017604224,
+          "energy": 0.14325572961249278
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            120,
+            8000,
+            12672
+          ],
+          "abs_p50_p95_p99": [
+            2720,
+            10040,
+            14624
+          ],
+          "minimum": -20640,
+          "maximum": 24832,
+          "rms": 4930.877325707046,
+          "peak_over_rms": 5.036020642926723,
+          "energy": 12448538215.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            1.0789593218788871e-05,
+            0.0267581911825964,
+            0.03608039972362999
+          ],
+          "abs_p50_p95_p99": [
+            0.010509063795100361,
+            0.031937195927615056,
+            0.04136730040083653
+          ],
+          "minimum": -0.05774590290695804,
+          "maximum": 0.04445312406141015,
+          "rms": 0.01573825934367587,
+          "peak_over_rms": 3.6691416532135217,
+          "energy": 0.12681871727042604
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -32,
+            15600,
+            23680
+          ],
+          "abs_p50_p95_p99": [
+            5256,
+            17664,
+            24864
+          ],
+          "minimum": -31616,
+          "maximum": 29888,
+          "rms": 8939.843124890742,
+          "peak_over_rms": 3.5365273817806946,
+          "energy": 40919447090.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 9.743053857873602e-33,
+        "FP32_inverse": 1.7824641335168652e-16,
+        "grid_conversion": 1.3588741243353297e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.3588741243353297e-11,
+        "only_FP32_low": 8.652317259542365e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 9.172324076329804e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.6075437607384436e-32,
+        "FP32_inverse": 6.599899228117604e-16,
+        "grid_conversion": 5.0314798012876096e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 5.0314798012876096e-11,
+        "only_FP32_low": 3.203678600253977e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 3.3962206281241175e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    },
+    "shuffled": {
+      "order": "shuffled",
+      "linear_low_fraction": 0.5189628946346454,
+      "exponent_per_tile": [
+        -18,
+        -19
+      ],
+      "reference_energy": 0.2700744468829189,
+      "bands": {
+        "linear_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            8.631674575031097e-05,
+            0.027966625623100753,
+            0.045855771179852706
+          ],
+          "abs_p50_p95_p99": [
+            0.01041195745613126,
+            0.03385774352055948,
+            0.04617945897641637
+          ],
+          "minimum": -0.04920054507767725,
+          "maximum": 0.047560526908421344,
+          "rms": 0.01654531046198934,
+          "peak_over_rms": 2.973685213747363,
+          "energy": 0.14015861672121033
+        },
+        "integer_grid_units_low": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            16,
+            7784,
+            12112
+          ],
+          "abs_p50_p95_p99": [
+            2824,
+            9696,
+            14688
+          ],
+          "minimum": -18240,
+          "maximum": 17280,
+          "rms": 4694.192609790581,
+          "peak_over_rms": 3.885652233774389,
+          "energy": 11282147460.0
+        },
+        "linear_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            2.6973983046972178e-05,
+            0.025193700165872013,
+            0.04011570758745702
+          ],
+          "abs_p50_p95_p99": [
+            0.009991163320598495,
+            0.030815078232861014,
+            0.04423733219703437
+          ],
+          "minimum": -0.04997739578943005,
+          "maximum": 0.059040654093212706,
+          "rms": 0.015929276687426424,
+          "peak_over_rms": 3.7064240424560966,
+          "energy": 0.1299158301617085
+        },
+        "integer_grid_units_detail": {
+          "n": 512,
+          "zeros": 0,
+          "signed_p50_p95_p99": [
+            -157,
+            15960,
+            25728
+          ],
+          "abs_p50_p95_p99": [
+            5116,
+            18592,
+            29812
+          ],
+          "minimum": -43776,
+          "maximum": 37056,
+          "rms": 9435.75156899942,
+          "peak_over_rms": 4.639376066642465,
+          "energy": 45585104728.0
+        }
+      },
+      "original_coordinate_sse": {
+        "FP64_inverse": 1.007358838514517e-32,
+        "FP32_inverse": 1.5813979869313156e-16,
+        "grid_conversion": 1.3588741243353297e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 1.3588741243353297e-11,
+        "only_FP32_low": 8.102855442393804e-17,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 7.711124428545882e-17,
+        "only_integer_detail_vs_grid": 0.0
+      },
+      "normalized": {
+        "FP64_inverse": 3.729930210506814e-32,
+        "FP32_inverse": 5.855415072336978e-16,
+        "grid_conversion": 5.0314798012876096e-11,
+        "integer_coefficient_path_vs_grid": 0.0,
+        "integer_total": 5.0314798012876096e-11,
+        "only_FP32_low": 3.000230320162984e-16,
+        "only_integer_low_vs_grid": 0.0,
+        "only_FP32_detail": 2.8551847527762464e-16,
+        "only_integer_detail_vs_grid": 0.0
+      }
+    }
+  }
+]

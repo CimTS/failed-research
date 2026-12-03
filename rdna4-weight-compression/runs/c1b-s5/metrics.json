@@ -1,0 +1,77 @@
+{
+  "work_status": "DONE",
+  "research_outcome": "NEGATIVE",
+  "scope": "27B-weights-only",
+  "decision": "Shelve this tested Huffman representation on the sampled publisher variant.",
+  "rows": [
+    {
+      "intended": "blk.0.ffn_gate.weight",
+      "selected": "blk.3.ffn_gate.weight",
+      "original_type": 23,
+      "native_type": 12,
+      "shape": [
+        5120,
+        17408
+      ],
+      "blocks": 1024,
+      "native": 147456,
+      "huffman": 149015,
+      "total_saving_pct": -1.057264539930558
+    },
+    {
+      "intended": "blk.32.ffn_up.weight",
+      "selected": "blk.26.ffn_up.weight",
+      "original_type": 23,
+      "native_type": 12,
+      "shape": [
+        5120,
+        17408
+      ],
+      "blocks": 1024,
+      "native": 147456,
+      "huffman": 148809,
+      "total_saving_pct": -0.9175618489583259
+    }
+  ],
+  "pooled": {
+    "blocks": 2048,
+    "verified": 2048,
+    "baseline_bytes": 294912,
+    "coded_bytes": 297824,
+    "baseline_index_bytes": 262144,
+    "coded_index_bytes": 256808,
+    "header_bytes": 16,
+    "table_bytes": 32,
+    "offset_bytes": 8200,
+    "metadata_bytes": 32768,
+    "zero_pad_bits_in_index_bytes": 7187,
+    "total_saving": -0.00987413194444442,
+    "index_saving": 0.020355224609375
+  },
+  "growth_bytes": 2912,
+  "indexed_format_overhead_bytes": 8248,
+  "index_saving_bytes": 5336,
+  "rejected_mutations": 4,
+  "transfer_bytes": {
+    "directory": 10996621,
+    "pilot": 18432,
+    "screen": 294912
+  },
+  "request_counts": {
+    "directory": {
+      "206": 50,
+      "redirects": 50
+    },
+    "pilot": {
+      "206": 2,
+      "redirects": 2
+    },
+    "screen": {
+      "206": 8,
+      "redirects": 8
+    }
+  },
+  "cumulative_transfer": 11885563,
+  "gpu_resident_memory": null,
+  "inference_timing": null
+}

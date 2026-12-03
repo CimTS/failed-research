@@ -1,0 +1,69 @@
+{
+  "valid": true,
+  "cases": [
+    {
+      "case": 0,
+      "values": 256,
+      "value_mismatches": 0,
+      "checks": {
+        "scale_fields": true,
+        "half_values": true,
+        "nibble_order": true,
+        "restored_block": true,
+        "output_exact": true
+      }
+    },
+    {
+      "case": 1,
+      "values": 256,
+      "value_mismatches": 0,
+      "checks": {
+        "scale_fields": true,
+        "half_values": true,
+        "nibble_order": true,
+        "restored_block": true,
+        "output_exact": true
+      }
+    },
+    {
+      "case": 2,
+      "values": 256,
+      "value_mismatches": 0,
+      "checks": {
+        "scale_fields": true,
+        "half_values": true,
+        "nibble_order": true,
+        "restored_block": true,
+        "output_exact": true
+      }
+    },
+    {
+      "case": 3,
+      "values": 256,
+      "value_mismatches": 0,
+      "checks": {
+        "scale_fields": true,
+        "half_values": true,
+        "nibble_order": true,
+        "restored_block": true,
+        "output_exact": true
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "offset": 2,
+      "mask": 1,
+      "before": 0,
+      "after": 1,
+      "accepted": false
+    },
+    {
+      "offset": 143,
+      "mask": 1,
+      "before": 120,
+      "after": 121,
+      "accepted": false
+    }
+  ]
+}

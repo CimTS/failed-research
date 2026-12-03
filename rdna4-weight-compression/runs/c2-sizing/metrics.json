@@ -1,0 +1,59 @@
+{
+  "evidence_kind": "calculated proposal, no measurements of new weights",
+  "catalog": {
+    "blk.3.ffn_gate.weight": {
+      "shape": [
+        5120,
+        17408
+      ],
+      "type": 12,
+      "offset": 2529847936
+    },
+    "blk.32.ssm_out.weight": {
+      "shape": [
+        6144,
+        5120
+      ],
+      "type": 13,
+      "offset": 8927629184
+    },
+    "blk.63.attn_output.weight": {
+      "shape": [
+        6144,
+        5120
+      ],
+      "type": 13,
+      "offset": 15924278272
+    }
+  },
+  "distinct_blocks": 96,
+  "weight_values": 24576,
+  "paired_format_cells": 9,
+  "BF16_payload_bytes": 49152,
+  "payload_206_requests_before_retries": 24,
+  "pilot_BF16_bytes": 6144,
+  "expanded_additional_BF16_bytes": 43008,
+  "native_payload_bytes_by_format": {
+    "Q4_K": 13824,
+    "Q5_K": 16896,
+    "Q6_K": 20160
+  },
+  "total_encoded_bytes": 50880,
+  "maximum_planned_response_bytes": 3538944,
+  "limits": {
+    "wall_seconds": 1800,
+    "response_bytes": 3538944,
+    "retained_bytes": 6291456,
+    "new_disk_bytes": 8388608
+  },
+  "cumulative_if_fully_used": {
+    "wall_seconds": 2554.301578,
+    "response_bytes": 15424507,
+    "charged_launches": 9,
+    "tool_calls": {
+      "outer": 36,
+      "nested": 38
+    }
+  },
+  "transfer_remaining_after_full_allocation": 18129925
+}

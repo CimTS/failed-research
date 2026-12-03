@@ -1,0 +1,25 @@
+{
+  "work_status": "DONE",
+  "active_wall_seconds_upper": 209.15810465812683,
+  "wall_cap_seconds": 1200,
+  "accounting": "Continuous wall since before first inventory through closure plus 3 seconds. Disk upper bound includes all run files, complete shared ledgers, and 128 KiB headroom for bookkeeping and metadata.",
+  "peak_and_retained_disk_bytes_upper": 569344,
+  "peak_disk_cap_bytes": 4194304,
+  "retention_cap_bytes": 2097152,
+  "executed_fixture_gates": 1,
+  "pre_score_repairs": 0,
+  "executed_scored_launches": 1,
+  "files_encoded": 2,
+  "post_score_reencodes": 0,
+  "worker_total_cpu_seconds": 0.730666,
+  "worker_peak_RSS_KiB": 19060,
+  "hard_address_space_cap_bytes": 134217728,
+  "CPU_affinity": [
+    0
+  ],
+  "network_bytes": 0,
+  "network_isolation": "bwrap --unshare-net",
+  "invocation": "In each run directory: bwrap --unshare-net --ro-bind / / --bind \"$PWD\" \"$PWD\" --dev /dev --proc /proc -- python3 -IB ../r1-fixtures/runner.py",
+  "freeze": "freeze.json",
+  "closed_utc": "2026-12-03T05:28:35.158119+00:00"
+}

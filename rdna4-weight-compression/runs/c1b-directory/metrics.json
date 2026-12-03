@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "directory": {
+    "directory_end": 10996621,
+    "data_base": 10996640,
+    "alignment": 32,
+    "tensor_count": 866,
+    "kv_count": 50,
+    "targets": {
+      "blk.3.ffn_gate.weight": {
+        "shape": [
+          5120,
+          17408
+        ],
+        "type": 12,
+        "offset": 2529847936,
+        "blocks": 348160,
+        "absolute": 2540844576,
+        "bytes": 50135040
+      },
+      "blk.26.ffn_up.weight": {
+        "shape": [
+          5120,
+          17408
+        ],
+        "type": 12,
+        "offset": 7560898048,
+        "blocks": 348160,
+        "absolute": 7571894688,
+        "bytes": 50135040
+      }
+    }
+  },
+  "selections": [
+    {
+      "intended": "blk.0.ffn_gate.weight",
+      "intended_info": {
+        "shape": [
+          5120,
+          17408
+        ],
+        "type": 23,
+        "offset": 1863168000
+      },
+      "selected": "blk.3.ffn_gate.weight",
+      "selected_info": {
+        "shape": [
+          5120,
+          17408
+        ],
+        "type": 12,
+        "offset": 2529847936
+      },
+      "substituted": true,
+      "eligible_layers": [
+        3,
+        10,
+        20,
+        21,
+        37,
+        40,
+        42,
+        43,
+        51,
+        54
+      ]
+    },
+    {
+      "intended": "blk.32.ffn_up.weight",
+      "intended_info": {
+        "shape": [
+          5120,
+          17408
+        ],
+        "type": 23,
+        "offset": 8879571968
+      },
+      "selected": "blk.26.ffn_up.weight",
+      "selected_info": {
+        "shape": [
+          5120,
+          17408
+        ],
+        "type": 12,
+        "offset": 7560898048
+      },
+      "substituted": true,
+      "eligible_layers": [
+        3,
+        4,
+        7,
+        24,
+        26,
+        49,
+        51
+      ]
+    }
+  ],
+  "weight_bytes_before_freeze": 0,
+  "directory_bytes_consumed": 10996621
+}

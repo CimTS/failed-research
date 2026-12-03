@@ -1,0 +1,42 @@
+{
+  "kind": "calculated planning quantities",
+  "tensor_key": "model.language_model.layers.63.self_attn.o_proj.weight",
+  "pytorch_out_in": [
+    5120,
+    6144
+  ],
+  "ggml_ne0_ne1": [
+    6144,
+    5120
+  ],
+  "weights": 31457280,
+  "native_blocks": 122880,
+  "native_bytes": {
+    "Q4_K": 17694720,
+    "Q5_K": 21626880
+  },
+  "additional_bytes": 3932160,
+  "additional_MiB": 3.75,
+  "additional_bits_per_weight": 1.0,
+  "same_32_byte_aligned_GGUF_delta": 3932160,
+  "original_BF16_bytes": 62914560,
+  "C2_existing_original_bytes_for_this_tensor": 16384,
+  "original_bytes_outside_saved_windows": 62898176,
+  "source_shard": "model-00017-of-00018.safetensors",
+  "source_half_open_absolute_range": [
+    1909529392,
+    1972443952
+  ],
+  "full_official_shard_set_bytes": 55563006776,
+  "full_official_shard_set_GiB": 51.7470825240016,
+  "reference_capture_selected_position_bytes": {
+    "projection_input_BF16": 73728,
+    "pre_attention_residual_BF16": 61440,
+    "reference_logits_FP32": 5959680
+  },
+  "max_input_tokens_including_padding": 576,
+  "projection_formats_S5_only": [
+    "Q4_K",
+    "Q5_K"
+  ]
+}

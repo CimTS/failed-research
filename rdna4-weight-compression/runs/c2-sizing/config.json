@@ -1,0 +1,16 @@
+{
+ "grant":"CPU-C2","state":"PROPOSED_ONLY","cards":["C2-A weights-only sampled reconstruction","C2 decision table and close"],"advance_mode":"through_tranche",
+ "host":"study-host","threads":1,"ram_MiB":256,"wall_minutes":30,"new_disk_MiB":8,"retained_MiB":6,"builds":0,"installs":0,"model_executions":0,"paid_API_USD":0,"external_metered_API_tokens":0,
+ "calls":{"outer":12,"nested":12},"launches":{"format_gate":1,"pilot":1,"expansion":1,"shared_repair":1},
+ "official_repo":"Qwen/Qwen3.8-27B","revision":"37561816e66b5b9153b1b64c10968c18c1e6f4a0","metadata":["pinned repository identity with file sizes and digests","config.json","model.safetensors.index.json"],
+ "weight_files":"Only the 1 to 3 exact shards named by the pinned index for the three specified language-layer keys. Save resolved keys, filenames, sizes and publisher digests before any weight payload. No shard fallback.",
+ "local_library":"/path/to/ggml-runtime/libggml-base.so.0.19.0","library_sha256":"3e9d33d6f2a3df69c23556b2b4f219bdc33902b03a45f3f3e65f275ed9381b2e",
+ "directory_sha256_source":"../c1b-directory/manifest.json","layout_reference_commit":"ee4671584cbb7da8a281e7ee846c61083fb63f58",
+ "optional_reference_access":"Only official ggml/llama.cpp license, declarations and quantizer definitions at the identified implementation revision, if needed for provenance or ABI. No code downloads for execution.",
+ "response_KiB":{"identity_index_config":1024,"shard_prefixes_headers":2048,"BF16_payload_and_retry":128,"implementation_reference":256},
+ "roles":[["blk.3.ffn_gate.weight","layers.3.mlp.gate_proj.weight"],["blk.32.ssm_out.weight","layers.32.linear_attn.out_proj.weight"],["blk.63.attn_output.weight","layers.63.self_attn.o_proj.weight"]],
+ "reference_type":"BF16 in official C-order [out,in] 2D tensor","rows_per_tensor":8,"blocks_per_row":4,"weights_per_block":256,"bytes_per_BF16":2,
+ "formats":{"Q4_K":{"fp16":4,"scales":12,"codes":128},"Q5_K":{"fp16":4,"scales":12,"high":32,"low":128},"Q6_K":{"fp16":2,"scales":16,"high":64,"low":128}},
+ "formula":"For stratum j=0..7: row=(2*j+1)*R//16, first_block=((5*j)%8)*(C//256-4)//7; 4 complete adjacent native blocks inside row. Pilot is j=0 for all roles; reuse results.",
+ "tier":"27B-weights-only","calibration":"none; same deterministic unweighted reference encoder settings","selection_or_holdout":false
+}

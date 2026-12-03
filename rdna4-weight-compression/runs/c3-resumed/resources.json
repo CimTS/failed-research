@@ -1,0 +1,28 @@
+{
+  "work_status": "DONE",
+  "research_outcome": "INCONCLUSIVE",
+  "clock": "active wall; prior preflight plus continuous time from staging completion through closure, plus five seconds closure allowance",
+  "prior_active_seconds": 189.67200300000013,
+  "continuation_active_seconds_upper_bound": 454.82463812828064,
+  "cumulative_active_seconds_upper_bound": 644.4966411282808,
+  "cumulative_limit_seconds": 3600,
+  "staging_excluded": true,
+  "peak_model_worker_RSS_bytes": 4114374656,
+  "memory_cap_bytes": 60129542144,
+  "admission_working_set_estimate_bytes": 13627352512,
+  "admission_available_bytes": 55487168512,
+  "max_threads": 4,
+  "total_reference_batches": 1,
+  "total_suffix_replays": 3,
+  "execution_network_bytes": 0,
+  "retained_and_peak_disk_upper_bound_bytes": 69521408,
+  "disk_bound_basis": "allocated or logical size, whichever is greater, across all C3 study runs excluding separate staging, plus complete shared ledgers and 1 MiB for record writes and metadata; captures and native files created in place",
+  "retention_cap": 100663296,
+  "peak_disk_cap": 201326592,
+  "orchestration_overhead_this_grant_through_close": {
+    "outer_calls_recorded": 41,
+    "nested_calls_lower_bound": 27,
+    "note": "Includes acquisition and run monitoring. Internal repeated polling increases nested count; no hard call gate."
+  },
+  "closed_utc": "2026-12-03T04:52:14.548257+00:00"
+}

@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "phase": "pilot",
+  "tensors": [
+    {
+      "blocks": 64,
+      "verified": 64,
+      "header_bytes": 8,
+      "table_bytes": 16,
+      "offset_bytes": 260,
+      "metadata_bytes": 1024,
+      "coded_index_bytes": 8033,
+      "baseline_index_bytes": 8192,
+      "zero_pad_bits_in_index_bytes": 244,
+      "baseline_bytes": 9216,
+      "coded_bytes": 9341,
+      "total_saving": -0.01356336805555558,
+      "index_saving": 0.0194091796875,
+      "negative_controls": [
+        {
+          "block": 52,
+          "offset": 2,
+          "xor": 1,
+          "accepted": false
+        },
+        {
+          "block": 52,
+          "offset": 143,
+          "xor": 1,
+          "accepted": false
+        }
+      ],
+      "name": "blk.3.ffn_gate.weight",
+      "widths": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      "baseline_sha256": "a81ba65c03b7b46a3ca927b9a9e1e3e7c6967bc2a18615b241ee802465b54ad5",
+      "candidate_sha256": "8a6ba4c0c933acfd360bca0c7c02a9bc95b6c52d7f81751fc758ba55003d4d8a"
+    },
+    {
+      "blocks": 64,
+      "verified": 64,
+      "header_bytes": 8,
+      "table_bytes": 16,
+      "offset_bytes": 260,
+      "metadata_bytes": 1024,
+      "coded_index_bytes": 8043,
+      "baseline_index_bytes": 8192,
+      "zero_pad_bits_in_index_bytes": 214,
+      "baseline_bytes": 9216,
+      "coded_bytes": 9351,
+      "total_saving": -0.0146484375,
+      "index_saving": 0.0181884765625,
+      "negative_controls": [
+        {
+          "block": 52,
+          "offset": 2,
+          "xor": 1,
+          "accepted": false
+        },
+        {
+          "block": 52,
+          "offset": 143,
+          "xor": 1,
+          "accepted": false
+        }
+      ],
+      "name": "blk.26.ffn_up.weight",
+      "widths": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      "baseline_sha256": "9910b34d95c12472a895a7fa3d892bb961fe113e12ceb9c53df53130168432ad",
+      "candidate_sha256": "189ab00960471a660c37a95b2f5e352d7ea275c8cb63bde881461c21cf1285e4"
+    }
+  ],
+  "seconds": 0.7417649809940485,
+  "peak_rss_KiB": 26712,
+  "projected_screen_s": 11.868239695904776,
+  "remaining_S2_seconds": 1768.3076734542847,
+  "expand": true,
+  "bytes_received": 18432
+}

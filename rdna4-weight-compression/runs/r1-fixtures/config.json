@@ -1,0 +1,20 @@
+{
+  "card_id": "CPU-R1",
+  "kind": "synthetic fixtures",
+  "tier": "format-only",
+  "seed": 20261202,
+  "deadline": "2026-12-03T05:37:09+00:00",
+  "precision": "integer codes and exact native bytes",
+  "inputs": [
+    "../r1-fixtures/rc01.py",
+    "../r1-fixtures/audit.py",
+    "../r1-fixtures/fixtures.py",
+    "../r1-fixtures/protocol.md",
+    "../r1-fixtures/grant.json"
+  ],
+  "argv": [
+    "python3",
+    "-IB",
+    "fixtures.py"
+  ]
+}

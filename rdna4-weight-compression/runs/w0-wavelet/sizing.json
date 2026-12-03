@@ -1,0 +1,154 @@
+{
+  "basis": "metadata/stat sizing only",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "sample": [
+    {
+      "role": "blk.3.ffn_gate.weight",
+      "stratum": 0,
+      "row": 1088,
+      "column": 0,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-pilot/r0-s0.bf16",
+      "expected_sha256": "c5be97068f179fcf9d82abd96d4c07c3152bbb97746efd28cf28a411b9e26a68"
+    },
+    {
+      "role": "blk.3.ffn_gate.weight",
+      "stratum": 2,
+      "row": 5440,
+      "column": 1024,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-expansion/r0-s2.bf16",
+      "expected_sha256": "af84594b887d94cfc1ea38c2242d97951d16711e89f246d7f82250891d7e35fd"
+    },
+    {
+      "role": "blk.3.ffn_gate.weight",
+      "stratum": 5,
+      "row": 11968,
+      "column": 512,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-expansion/r0-s5.bf16",
+      "expected_sha256": "1102f69a7786a8d16aad23eb6419204fc8e4f3df6f72e2b5d7d903e191770dd3"
+    },
+    {
+      "role": "blk.3.ffn_gate.weight",
+      "stratum": 7,
+      "row": 16320,
+      "column": 1536,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-expansion/r0-s7.bf16",
+      "expected_sha256": "ac1fe703d3c6b488fe62bcbfaf469eea46efc409387bf55341483ff16bf38b6b"
+    },
+    {
+      "role": "blk.32.ssm_out.weight",
+      "stratum": 0,
+      "row": 320,
+      "column": 0,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-pilot/r1-s0.bf16",
+      "expected_sha256": "26b93fc1e5b0bece46ade5f538bf041774ec29e509be54e8b8a8e26cc6b98291"
+    },
+    {
+      "role": "blk.32.ssm_out.weight",
+      "stratum": 2,
+      "row": 1600,
+      "column": 1280,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-expansion/r1-s2.bf16",
+      "expected_sha256": "b6cfb25424eee16d230100aa37a9dc752167d1cec73b8fa08c783ba09c5c7109"
+    },
+    {
+      "role": "blk.32.ssm_out.weight",
+      "stratum": 5,
+      "row": 3520,
+      "column": 512,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-expansion/r1-s5.bf16",
+      "expected_sha256": "a5aad1476ae90e3d37dc7c401867336260dbdbcb01eef7b3480068dda1ef2bd1"
+    },
+    {
+      "role": "blk.32.ssm_out.weight",
+      "stratum": 7,
+      "row": 4800,
+      "column": 2048,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-expansion/r1-s7.bf16",
+      "expected_sha256": "c81b6d2119c7e30aaf12a89834a3f483dca5419ef190bb51eb118a6466631ebc"
+    },
+    {
+      "role": "blk.63.attn_output.weight",
+      "stratum": 0,
+      "row": 320,
+      "column": 0,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-pilot/r2-s0.bf16",
+      "expected_sha256": "0967876b057eee0e3e5d94d9f0b9c93ab339e48fb19f291b4050228d1e27ed8f"
+    },
+    {
+      "role": "blk.63.attn_output.weight",
+      "stratum": 2,
+      "row": 1600,
+      "column": 1280,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-expansion/r2-s2.bf16",
+      "expected_sha256": "047a1863407f3702e54342ae28c35995f59fe8eb1e58b906ab9cd087e2cbca4c"
+    },
+    {
+      "role": "blk.63.attn_output.weight",
+      "stratum": 5,
+      "row": 3520,
+      "column": 512,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-expansion/r2-s5.bf16",
+      "expected_sha256": "98bb74fadd0f54210278eaee2a890e252d62a51e561b44f5a0481eeea8c984f6"
+    },
+    {
+      "role": "blk.63.attn_output.weight",
+      "stratum": 7,
+      "row": 4800,
+      "column": 2048,
+      "weights": 1024,
+      "bytes": 2048,
+      "path": "c2-expansion/r2-s7.bf16",
+      "expected_sha256": "4684f34b117e26b605aeec5e2546717d878eb9db71afd1d959626469deaac8ef"
+    }
+  ],
+  "sample_values": 12288,
+  "sample_bytes": 24576,
+  "pilot_bytes": 6144,
+  "tiles": 24,
+  "integer_int16_input_limits": [
+    -32768,
+    32767
+  ],
+  "detail_integer_limits": [
+    -65535,
+    65535
+  ],
+  "W2_diagnostic_format_bytes": {
+    "BF16_reference": 24624,
+    "Haar_two_FP32_bands": 49200,
+    "integer_fixed_point": 24672,
+    "packed_integer_lifting": 25440
+  },
+  "potential_W3_native_block_bytes": {
+    "Q4_K": 144,
+    "Q5_K": 176,
+    "Q6_K": 210
+  },
+  "uniform_Q5_tile_payload": 352,
+  "selective_Q4_Q6_tile_payload": 354,
+  "uniform_pad_per_tile": 2,
+  "matched_W3_bytes_per_arm": 8640,
+  "derivation": "W2 uses three 16-byte headers and fixed-stride tiles; integer tiles store one int16 exponent each. W3 would include a 4-byte descriptor for every tile in all four arms."
+}

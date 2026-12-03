@@ -1,0 +1,27 @@
+{
+  "work_status": "DONE",
+  "fixture_status": "PASS",
+  "integer_pairs_exhaustive": 256,
+  "int16_extreme_pairs": 4,
+  "linear_fixture_vectors": 38,
+  "maximum_relative_errors": {
+    "inverse_norm": 2.6481175048357064e-16,
+    "energy": 2.900174431673878e-16,
+    "dot_explicit": 3.7546876991615966e-16,
+    "dot_transformed": 3.7546876991615966e-16,
+    "decimal_forward": 1.7943913813528857e-16
+  },
+  "tolerance": 1e-12,
+  "perturbation_cases_linear": 9,
+  "integer_perturbation_oracle": "all signs, floor parities and odd tail passed",
+  "rejected_corruptions": [
+    "low",
+    "detail",
+    "band order"
+  ],
+  "fp32_overflow_rejections": 2,
+  "nonfinite_store_and_read_rejected": true,
+  "checked_integer_overflow": true,
+  "odd_tail_identity_and_perturbation": true,
+  "wire_fixture": "passed"
+}
