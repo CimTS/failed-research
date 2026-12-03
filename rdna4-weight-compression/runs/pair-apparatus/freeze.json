@@ -1,0 +1,22 @@
+{
+  "pair-apparatus/design.py": "8be646658b44bb54f891bc84aaf59917f2aae239beb2c8f09229f67f52ca60f9",
+  "pair-apparatus/plan.json": "f50c5582ba3fbbb6ff76278df8bfe815735b076b818420252109b43f02ba9942",
+  "pair-apparatus/common.py": "643033d0944f5c3b0cf03c8fa31ca7b72aaf5a056a5afb8c0d3935c8fd957147",
+  "pair-apparatus/fixtures.py": "02df47f25b7e98493225f72521f6239db5ac3af4c7fa6ef6241bfc39fcc713a3",
+  "pair-apparatus/calibrate.py": "136233e4c8e5ca8d035991be588806b3351e07793de83aa1f016af34aaa21bb5",
+  "pair-apparatus/evaluate.py": "ff9d274bac283d6106e648c4f85f0310685c332fa5bf69bbdf88505f21d4293c",
+  "pair-apparatus/runner.py": "e1ae64483a33f0c5de4c380796b07824dc5e298c6794ca97d260d0b2687efafb",
+  "pair-apparatus/metrics.json": "7e0355d13211c58e5b6363179088ed9fdde46df743c76c434dcb844404972f4b",
+  "pair-apparatus/launch.sh": "ede58484b4193a12f3e53a150e856b9141873de99c03b0785c736261e4316335",
+  "pair-cal/config.json": "fd702b4d8c9d7495215db9d4a01458968f4ee791a37239ac44bc3e16cd5ec9c8",
+  "pair-eval/config.json": "40c28245c3e6326c308ae8fb1a9d4f3b144eef9f0aaa6cb2db966b7f5fd7dbf8",
+  "c2-format/native.py": "998a9d63801a273a9d75f15bb85512c7ac4c9d2d2bda2103b1c8754a06e3f367",
+  "c2-format/metrics.json": "2455ecb9af0417739a7041edb2d3746d569859a55df4c08bddd02565e66fc2dd",
+  "w1-apparatus/mathio.py": "2d9b3b2456065b76f62fb130b6a9f2cc1bbda67920dfeec5ffe1b67eb576f52f",
+  "w1-apparatus/metrics.json": "423c579fcc7ec320361b7ea7390d58431e773875153f3cd2c3c9efbc8eeadd77",
+  "c2-gates/input-pins.json": "8e4eae03c4ef7d411412e50883b861a9024fd7f73a4978063898f6992091baea",
+  "c2-provenance/metrics.json": "21a8a26c5d673dfa5efc79ca2475e1093b173fa1f88ee40012fae9a3844e27fd",
+  "c3-resume/checkpoint.json": "b2f57a1ad84344e04927b8138e9d945cd6f4c37dc0139490117322960c2e643e",
+  "c3-staging/state.json": "ef13f5412a89f38b7ca48255866e432bc5538a5c615f38b680a19182ca14fe2e",
+  "c2-sizing/config.json": "c3593b9a3be2d66f2b24bdf155e0a8f1b2bd8d6f26faf774b468b62c7710dae1"
+}

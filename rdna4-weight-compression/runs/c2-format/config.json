@@ -1,0 +1,22 @@
+{
+  "card_id": "C2-A",
+  "kind": "native instrument known answers",
+  "tier": "format-only",
+  "deadline": "2026-12-03T04:24:45+00:00",
+  "precision": "FP32 native, exact fixture checks and FP64 sums",
+  "inputs": [
+    "native.py",
+    "check.py",
+    "../c2-provenance/metrics.json",
+    "../c2-provenance/ggml-quants.h",
+    "../c2-provenance/ggml-common-prefix.h",
+    "../c2-provenance/ggml-prefix.h",
+    "../s1-format/fixture.json"
+  ],
+  "argv": [
+    "python3",
+    "-I",
+    "-B",
+    "check.py"
+  ]
+}

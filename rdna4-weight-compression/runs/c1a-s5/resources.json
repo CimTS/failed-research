@@ -1,0 +1,70 @@
+{
+  "close_utc": "2026-12-03T03:33:21.577552+00:00",
+  "original_resources": "../s5-decision/resources.json",
+  "opening_allowances": "../c1a-source/carry.json",
+  "opening_allowance_method": "original cap minus recorded CPU-C1 use; disk headroom conservatively charges all allocated project files including S0",
+  "source_gate_elapsed_seconds_upper_bound": 130.17813,
+  "continuation_elapsed_seconds": 220.577552,
+  "continuation_seconds_by_card": {
+    "S1": 0,
+    "S2-C": 130.333643,
+    "S5": 90.243909
+  },
+  "cumulative_wall_seconds": 501.406787,
+  "unused_wall_seconds": 3098.5932129999997,
+  "unused_card_seconds": {
+    "S1": 715.424408,
+    "S2-C": 1918.6323459999999,
+    "S5": 464.5364589999999
+  },
+  "continuation_response_body_bytes": 204740,
+  "cumulative_response_body_bytes": 575598,
+  "remaining_body_bytes_by_bucket": {
+    "pinned_source_and_identity": 2570130,
+    "GGUF_directory": 25165824,
+    "GGUF_samples_and_retry": 5242880
+  },
+  "total_unused_body_bytes": 32978834,
+  "HTTP_range_requests": 0,
+  "model_body_bytes": 0,
+  "model_executions": 0,
+  "installs": 0,
+  "builds": 0,
+  "continuation_outer_and_nested_calls": [
+    9,
+    9
+  ],
+  "cumulative_outer_and_nested_calls": [
+    17,
+    19
+  ],
+  "remaining_outer_and_nested_calls": [
+    13,
+    11
+  ],
+  "max_threads": 1,
+  "worker_address_space_cap_bytes": 536870912,
+  "largest_new_logged_individual_process_RSS_KiB": 27060,
+  "simultaneous_tree_RSS_peak": null,
+  "wrapped_child_cpu_s": 0.094856,
+  "scientific_budget_accounting": {
+    "prior_scientific_launches": 2,
+    "new_directory_verification_charged": 1,
+    "total_charged": 3,
+    "pilot": 0,
+    "screen": 0,
+    "actual_repairs": 0,
+    "unused_launch_slots": 3
+  },
+  "paid_API_spend_USD": 0,
+  "interactive_tokens_cost": null,
+  "model_calls": null,
+  "disk_peak_continuous": null,
+  "disk_convention": "Project file totals after closure include S0; includes this file, excludes directory metadata. Remaining capacity charged at greater of logical and allocated bytes.",
+  "remaining_allowances_authorize_further_work": false,
+  "retained_logical_file_bytes": 690735,
+  "retained_allocated_file_bytes": 884736,
+  "new_continuation_logical_bytes": 248729,
+  "retained_headroom_bytes": 41058304,
+  "disk_headroom_bytes": 99778560
+}

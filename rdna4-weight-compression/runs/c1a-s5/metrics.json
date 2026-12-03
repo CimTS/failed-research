@@ -1,0 +1,30 @@
+{
+  "work_status": "DONE",
+  "research_outcome": "INCONCLUSIVE",
+  "S2-C_work_status": "BLOCKED",
+  "S2-C_research_outcome": "NOT_APPLICABLE",
+  "cause": "exact authorized filename absent at pinned publisher revision",
+  "requested_file": "Qwen3.8-27B-Q4_K_M.gguf",
+  "full_revision": "4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+  "exact_matches": 0,
+  "listed_files": 34,
+  "other_listed_Q4_K_M_names_metadata_only": [
+    "Qwen3.8-27B-UD-Q4_K_M.gguf"
+  ],
+  "directory_fixture_addresses": [
+    192,
+    256
+  ],
+  "source_resolution_elapsed_upper_bound_s": 130.17813,
+  "planned_scored_blocks": 2048,
+  "scored_blocks": 0,
+  "model_bytes": 0,
+  "model_range_requests": 0,
+  "model_values_reconstructed": 0,
+  "model_round_trip_result": null,
+  "serialized_storage_savings": null,
+  "gpu_memory_savings": null,
+  "inference_speedup": null,
+  "C1A_response_bytes": 204740,
+  "cumulative_response_bytes": 575598
+}

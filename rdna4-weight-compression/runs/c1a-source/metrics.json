@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "path": "ggml/include/gguf.h",
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/ee4671584cbb7da8a281e7ee846c61083fb63f58/ggml/include/gguf.h",
+      "bytes": 11428,
+      "status": 200,
+      "sha256": "108cb431b4e2c04e1ff1f1f21a8588a019da7d1f24ceca610d0d1ff0e24769fa"
+    },
+    {
+      "path": "ggml/include/ggml.h",
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/ee4671584cbb7da8a281e7ee846c61083fb63f58/ggml/include/ggml.h",
+      "bytes": 113529,
+      "status": 200,
+      "sha256": "9f635d412b7dcff8382b85ed63a155fc08b991e16c5dbfc7ee222ba19f047796"
+    },
+    {
+      "path": "ggml/src/gguf.cpp",
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/ee4671584cbb7da8a281e7ee846c61083fb63f58/ggml/src/gguf.cpp",
+      "bytes": 60219,
+      "status": 200,
+      "sha256": "318d8b4dd9ddb9907ea56673e11cfebbfb893e686c77ff3170f374643c54c5cc"
+    }
+  ],
+  "body_bytes": 185176
+}

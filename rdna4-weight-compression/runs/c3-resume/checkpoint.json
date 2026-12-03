@@ -1,0 +1,43 @@
+{
+  "staging_request": {
+    "status": "PROPOSED / SEPARATE AUTHORIZATION REQUIRED",
+    "repo": "Qwen/Qwen3.8-27B",
+    "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "expected_file_hashes_and_sizes": "../c3-preflight/expected.json",
+    "fetch_only": [
+      "model-00001-of-00018.safetensors",
+      "model-00002-of-00018.safetensors",
+      "model-00003-of-00018.safetensors",
+      "model-00004-of-00018.safetensors",
+      "model-00005-of-00018.safetensors",
+      "model-00006-of-00018.safetensors",
+      "model-00007-of-00018.safetensors",
+      "model-00008-of-00018.safetensors",
+      "model-00009-of-00018.safetensors",
+      "model-00010-of-00018.safetensors",
+      "model-00011-of-00018.safetensors",
+      "model-00012-of-00018.safetensors",
+      "model-00013-of-00018.safetensors",
+      "model-00014-of-00018.safetensors",
+      "model-00015-of-00018.safetensors",
+      "model-00016-of-00018.safetensors",
+      "model-00017-of-00018.safetensors",
+      "model-00018-of-00018.safetensors",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "chat_template.jinja"
+    ],
+    "local_copy_from": {
+      "config.json": "/path/to/workspace/runs/c2-gates/model-config.json",
+      "model.safetensors.index.json": "/path/to/workspace/runs/c2-gates/index.json"
+    },
+    "transfer_body_bytes_one_pass": 55575835084,
+    "reuse_bytes": 116528,
+    "snapshot_logical_bytes": 55575951612,
+    "proposed_transfer_cap_bytes_including_retries": 55834574848,
+    "proposed_disk_cap_bytes_including_partials": 55834574848,
+    "destination": "/path/to/models/Qwen3.8-27B/37561816e66b5b9153b1b64c10968c18c1e6f4a0/",
+    "procedure": "Stream one file at a time to a same-filesystem partial file, verify publisher identity and size, then rename in place. Reuse the two verified metadata files. Expose the finished snapshot read-only. Staging is separate from experiment disk and zero-network caps.",
+    "memory": "Verified interpreter on study-host, meta-init, read-only BF16 safetensors mmap, serial FP32 projection and replay, four CPU threads. Recheck current MemAvailable and cgroup limits, loader copy behavior, transient buffers and runtime workspace. Proceed only with demonstrated headroom under 56 GiB. Use a higher-headroom local window if needed."
+  }
+}

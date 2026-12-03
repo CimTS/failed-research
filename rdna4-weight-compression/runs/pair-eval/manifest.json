@@ -1,0 +1,46 @@
+{
+  "run_id": "pair-eval",
+  "card_id": "LP1",
+  "kind": "pair-eval",
+  "tier": "27B-weights-only",
+  "start": "2026-12-03T07:03:59.808688+00:00",
+  "end": "2026-12-03T07:04:00.801899+00:00",
+  "exit": 0,
+  "seconds": 0.993211,
+  "child_cpu_s": 0.943724,
+  "child_peak_rss_KiB": 58432,
+  "runner_peak_rss_KiB": 17892,
+  "config": "config.json",
+  "config_sha256": "40c28245c3e6326c308ae8fb1a9d4f3b144eef9f0aaa6cb2db966b7f5fd7dbf8",
+  "inputs_sha256": {
+    "../pair-apparatus/common.py": "643033d0944f5c3b0cf03c8fa31ca7b72aaf5a056a5afb8c0d3935c8fd957147",
+    "../pair-apparatus/plan.json": "f50c5582ba3fbbb6ff76278df8bfe815735b076b818420252109b43f02ba9942",
+    "../pair-apparatus/design.py": "8be646658b44bb54f891bc84aaf59917f2aae239beb2c8f09229f67f52ca60f9",
+    "../pair-apparatus/evaluate.py": "ff9d274bac283d6106e648c4f85f0310685c332fa5bf69bbdf88505f21d4293c",
+    "../pair-apparatus/freeze.json": "803126364b65b0b310a9944a3ae2fb3460b5fb0b5ddbb062348711c7cdeaacf9",
+    "../pair-cal/lock.json": "4b6fdafbf77be74a1083c90e862503480f6f9321076158ecb2a50cecc3b100f6"
+  },
+  "command": "python3 -I -B ../pair-apparatus/runner.py",
+  "cwd": "runs/pair-eval",
+  "runner_sha256": "e1ae64483a33f0c5de4c380796b07824dc5e298c6794ca97d260d0b2687efafb",
+  "env": {
+    "cpu": 0,
+    "python": "3.14.10 (main, Nov 22 2026, 13:58:16) [GCC 16.2.1 20261122]",
+    "host": "study-host",
+    "AS_bytes": 268435456,
+    "thread_vars": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "seed": null,
+  "precision": "BF16, FP64 transforms and SSE, FP32 native quantizer operands",
+  "metrics": "metrics.json",
+  "logs": [
+    "stdout.log",
+    "stderr.log"
+  ]
+}

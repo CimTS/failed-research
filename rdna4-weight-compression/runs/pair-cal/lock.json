@@ -1,0 +1,23 @@
+{
+  "frozen_epoch": 1796281430.256922,
+  "implementation": "803126364b65b0b310a9944a3ae2fb3460b5fb0b5ddbb062348711c7cdeaacf9",
+  "calibration_metrics_sha256": "470c4197c6de06f9be8d63cde5201c117d9a0c2705fe88fc3d4bc273feb74b3b",
+  "maps": [
+    "89c97e6ec5cc63ba7f3b940a182e6df4ca1fbfda7afb567ae9f0fc2314bb7703",
+    "44a4d442706f695f472a1dea3f2a901ce2224707c6b82fe70135822ef6bd3c22"
+  ],
+  "orientations": [
+    {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 0
+    },
+    {
+      "A": 1,
+      "B": 1,
+      "C": 0,
+      "D": 0
+    }
+  ]
+}

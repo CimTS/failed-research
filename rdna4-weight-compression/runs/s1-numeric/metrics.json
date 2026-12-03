@@ -1,0 +1,295 @@
+{
+  "valid": true,
+  "encodings": [
+    {
+      "bits": 0,
+      "negative": false,
+      "doubled": 0
+    },
+    {
+      "bits": 1,
+      "negative": false,
+      "doubled": 1
+    },
+    {
+      "bits": 2,
+      "negative": false,
+      "doubled": 2
+    },
+    {
+      "bits": 3,
+      "negative": false,
+      "doubled": 3
+    },
+    {
+      "bits": 4,
+      "negative": false,
+      "doubled": 4
+    },
+    {
+      "bits": 5,
+      "negative": false,
+      "doubled": 6
+    },
+    {
+      "bits": 6,
+      "negative": false,
+      "doubled": 8
+    },
+    {
+      "bits": 7,
+      "negative": false,
+      "doubled": 12
+    },
+    {
+      "bits": 8,
+      "negative": true,
+      "doubled": 0
+    },
+    {
+      "bits": 9,
+      "negative": true,
+      "doubled": -1
+    },
+    {
+      "bits": 10,
+      "negative": true,
+      "doubled": -2
+    },
+    {
+      "bits": 11,
+      "negative": true,
+      "doubled": -3
+    },
+    {
+      "bits": 12,
+      "negative": true,
+      "doubled": -4
+    },
+    {
+      "bits": 13,
+      "negative": true,
+      "doubled": -6
+    },
+    {
+      "bits": 14,
+      "negative": true,
+      "doubled": -8
+    },
+    {
+      "bits": 15,
+      "negative": true,
+      "doubled": -12
+    }
+  ],
+  "distinct_numeric_values": 15,
+  "negative_zero_codes": [
+    8
+  ],
+  "plane_inputs": 256,
+  "mismatch_counts": {
+    "numeric_table": 0,
+    "planes": 0,
+    "bounds": 0
+  },
+  "accumulation": [
+    {
+      "operands": "s8_s8",
+      "product_extrema": [
+        -16256,
+        16384
+      ],
+      "initial": 0,
+      "K": 17408,
+      "I32_math_bounds": [
+        -282984448,
+        285212672
+      ],
+      "below_min_above_max": [
+        false,
+        false
+      ],
+      "crossings": [
+        {
+          "step": -16256,
+          "first_overflow_K": 132105,
+          "preceding_safe_value": -2147482624,
+          "first_outside_value": -2147498880,
+          "pass": true
+        },
+        {
+          "step": 16384,
+          "first_overflow_K": 131072,
+          "preceding_safe_value": 2147467264,
+          "first_outside_value": 2147483648,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "operands": "s8_s8",
+      "product_extrema": [
+        -16256,
+        16384
+      ],
+      "initial": -2147483648,
+      "K": 17408,
+      "I32_math_bounds": [
+        -2430468096,
+        -1862270976
+      ],
+      "below_min_above_max": [
+        true,
+        false
+      ],
+      "crossings": [
+        {
+          "step": -16256,
+          "first_overflow_K": 1,
+          "preceding_safe_value": -2147483648,
+          "first_outside_value": -2147499904,
+          "pass": true
+        },
+        {
+          "step": 16384,
+          "first_overflow_K": 262144,
+          "preceding_safe_value": 2147467264,
+          "first_outside_value": 2147483648,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "operands": "s8_s8",
+      "product_extrema": [
+        -16256,
+        16384
+      ],
+      "initial": 2147483647,
+      "K": 17408,
+      "I32_math_bounds": [
+        1864499199,
+        2432696319
+      ],
+      "below_min_above_max": [
+        false,
+        true
+      ],
+      "crossings": [
+        {
+          "step": -16256,
+          "first_overflow_K": 264209,
+          "preceding_safe_value": -2147481601,
+          "first_outside_value": -2147497857,
+          "pass": true
+        },
+        {
+          "step": 16384,
+          "first_overflow_K": 1,
+          "preceding_safe_value": 2147483647,
+          "first_outside_value": 2147500031,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "operands": "s8_u8",
+      "product_extrema": [
+        -32640,
+        32385
+      ],
+      "initial": 0,
+      "K": 17408,
+      "I32_math_bounds": [
+        -568197120,
+        563758080
+      ],
+      "below_min_above_max": [
+        false,
+        false
+      ],
+      "crossings": [
+        {
+          "step": -32640,
+          "first_overflow_K": 65794,
+          "preceding_safe_value": -2147483520,
+          "first_outside_value": -2147516160,
+          "pass": true
+        },
+        {
+          "step": 32385,
+          "first_overflow_K": 66312,
+          "preceding_safe_value": 2147481735,
+          "first_outside_value": 2147514120,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "operands": "s8_u8",
+      "product_extrema": [
+        -32640,
+        32385
+      ],
+      "initial": -2147483648,
+      "K": 17408,
+      "I32_math_bounds": [
+        -2715680768,
+        -1583725568
+      ],
+      "below_min_above_max": [
+        true,
+        false
+      ],
+      "crossings": [
+        {
+          "step": -32640,
+          "first_overflow_K": 1,
+          "preceding_safe_value": -2147483648,
+          "first_outside_value": -2147516288,
+          "pass": true
+        },
+        {
+          "step": 32385,
+          "first_overflow_K": 132623,
+          "preceding_safe_value": 2147479822,
+          "first_outside_value": 2147512207,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "operands": "s8_u8",
+      "product_extrema": [
+        -32640,
+        32385
+      ],
+      "initial": 2147483647,
+      "K": 17408,
+      "I32_math_bounds": [
+        1579286527,
+        2711241727
+      ],
+      "below_min_above_max": [
+        false,
+        true
+      ],
+      "crossings": [
+        {
+          "step": -32640,
+          "first_overflow_K": 131587,
+          "preceding_safe_value": -2147483393,
+          "first_outside_value": -2147516033,
+          "pass": true
+        },
+        {
+          "step": 32385,
+          "first_overflow_K": 1,
+          "preceding_safe_value": 2147483647,
+          "first_outside_value": 2147516032,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

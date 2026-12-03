@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "matching": "independent greedy oracle, all-tied and zero-dot fixtures",
+  "controls": "duplicate, out of bounds, short, extra, serialized sign flip (digest and numeric); C2 independent decode and W1 Haar oracle passed",
+  "per_arm_inverse_energy_dot_absolute_errors": {
+    "A": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "B": [
+      0.0,
+      1.1368683772161603e-13,
+      0.0
+    ],
+    "C": [
+      3.98948009799987e-15,
+      1.7053025658242404e-13,
+      3.552713678800501e-15
+    ],
+    "D": [
+      4.166447292040322e-15,
+      1.7053025658242404e-13,
+      0.0
+    ]
+  },
+  "repair_count": 0
+}

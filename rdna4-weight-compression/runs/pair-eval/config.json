@@ -1,0 +1,20 @@
+{
+  "card_id": "LP1",
+  "kind": "pair-eval",
+  "tier": "27B-weights-only",
+  "precision": "BF16, FP64 transforms and SSE, FP32 native quantizer operands",
+  "deadline": "2026-12-03T07:25:45+00:00",
+  "argv": [
+    "python3",
+    "-IB",
+    "../pair-apparatus/evaluate.py"
+  ],
+  "inputs": [
+    "../pair-apparatus/common.py",
+    "../pair-apparatus/plan.json",
+    "../pair-apparatus/design.py",
+    "../pair-apparatus/evaluate.py",
+    "../pair-apparatus/freeze.json",
+    "../pair-cal/lock.json"
+  ]
+}

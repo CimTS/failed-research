@@ -19,9 +19,14 @@ def check(condition, description):
 
 
 def verify_files():
+    names = set()
     for line in (BASE / "SHA256SUMS").read_text().splitlines():
         expected, name = line.split("  ", 1)
+        check(name not in names and not Path(name).is_absolute() and ".." not in Path(name).parts, name)
+        names.add(name)
         check(hashlib.sha256((BASE / name).read_bytes()).hexdigest() == expected, name)
+    actual = {p.relative_to(BASE).as_posix() for p in BASE.rglob("*") if p.is_file()}
+    check(names == actual - {"SHA256SUMS"}, "checksum coverage of study directory")
     with (BASE / "source-inventory.tsv").open() as f:
         for row in csv.DictReader(f, delimiter="\t"):
             check(hashlib.sha256((BASE / row["path"]).read_bytes()).hexdigest()
@@ -47,7 +52,9 @@ def verify_storage():
           "R1 overhead-free arithmetic")
     check(round(100*r["mode_counts"]["raw"]/r["group_modes_matched"], 2) == 86.05,
           "R1 raw escape frequency")
-    print("C1B +2,912 bytes; R1 +11,814 bytes")
+    check(round(100*(huff/native-1), 2) == 0.99, "Huffman percentage")
+    check(round(100*(r["actual_bytes"]/native-1), 2) == 4.01, "Rice percentage")
+    print("C1B +2,912 bytes (+0.99%); R1 +11,814 bytes (+4.01%)")
 
 
 def verify_precision():
@@ -83,6 +90,9 @@ def verify_precision():
           "C3 cost")
     check(read("c3-resumed","verification.json")["original_logits_exact"] and not c["advance"],
           "C3 replay and decision")
+    for row in read("c3-resumed", "verification.json")["rows"]:
+        check(row["Q5_K_projection_relative_squared_error"] < row["Q4_K_projection_relative_squared_error"],
+              "per-prompt projection improvement")
     print("C2 nominated layer 63; C3 KL fell 15.22%, four of six strict wins")
 
 
@@ -116,9 +126,86 @@ def verify_wavelets():
         print(f"W2 {role}: {n:.2%} native low-band energy, {wins}/4 qualifying rows")
 
 
+def verify_pairing():
+    plan = read("pair-apparatus", "plan.json")
+    apparatus = read("pair-apparatus")
+    cal, result = read("pair-cal"), read("pair-eval")
+    lock = read("pair-cal", "lock.json")
+    started = read("pair-eval", "started.json")
+    check(apparatus["status"] == "PASS" and apparatus["repair_count"] == 0, "LP1 apparatus")
+    check(set(plan["cal"]).isdisjoint(plan["eval"] + plan["old_rows"])
+          and set(plan["eval"]).isdisjoint(plan["old_rows"]), "LP1 split")
+    check((len(set(plan["cal"])), len(set(plan["eval"])), plan["starts"]) == (128, 512, [1536, 4608]),
+          "LP1 sample coordinates")
+    check((128+512)*512*2*2 == cal["read_bytes"]+result["read_bytes"] == 1310720, "BF16 input bytes")
+    for filename, digest in [("pair-cal/metrics.json", lock["calibration_metrics_sha256"]),
+                             ("pair-cal/lock.json", started["lock_sha256"]),
+                             ("pair-apparatus/freeze.json", lock["implementation"])]:
+        check(hashlib.sha256((BASE/"runs"/filename).read_bytes()).hexdigest() == digest, filename)
+    check(started["first_access_after_lock"] >= lock["frozen_epoch"], "LP1 ordering")
+    arms = result["arms"]
+    check(set(arms) == {a+p for a in "ABCD" for p in "US"}, "eight arms")
+    pooled = {}
+    for arm, record in arms.items():
+        tiles = record["tiles"]
+        for tile in tiles:
+            check(math.isclose(tile["D"], tile["SSE"]/tile["energy"], rel_tol=1e-14), arm)
+        pooled[arm] = sum(t["SSE"] for t in tiles)/sum(t["energy"] for t in tiles)
+        check(math.isclose(pooled[arm], record["D"], rel_tol=1e-14), arm)
+        check(sum(record["components"].values()) == record["actual_bytes"] == plan["expected_sample_sizes"][arm], arm)
+    ref = min((a for a in pooled if a[0] != "D"), key=pooled.get)
+    check(ref == result["strongest_control"] == "BU", "strongest control")
+    for policy in "US":
+        arm = "D"+policy
+        price = arms[arm]["actual_bytes"]/arms["AU"]["actual_bytes"]
+        gain = 1-pooled[arm]/pooled[ref]
+        tile_wins = all(candidate["D"] < control["D"] for a in "AB"
+                        for candidate, control in zip(arms[arm]["tiles"], arms[a+policy]["tiles"]))
+        gate = result["gates"][arm]
+        check((price <= 1.015, gain >= 0.10, tile_wins, False) ==
+              (gate["storage_pass"], gate["primary_pass"], gate["within_tile_pass"], gate["qualified"])
+              and gain < 0.10, arm+" gate")
+    for a,b,percent in [("DU","AU",12.01),("DU","BU",2.32),("BU","AU",9.92),("CU","AU",8.44)]:
+        check(round(100*(1-pooled[a]/pooled[b]),2) == percent, a+" vs "+b)
+    check(arms["CU"]["actual_bytes"] == arms["AU"]["actual_bytes"] == 361492, "identical storage")
+    check(all(pooled[a+"S"] > pooled[a+"U"] for a in "ABCD"), "selective comparisons")
+    for i,(a,b,agree) in enumerate([(0.2620,0.0247,140),(0.2731,0.0537,155)]):
+        check(round(cal["tiles"][i]["pairing"]["mean_aligned_cosine"],4) == a
+              and round(result["tiles"][i]["mean_aligned_cosine"],4) == b
+              and result["tiles"][i]["sign_agreements"] == agree, "pair generalization")
+    check(result["outcome"] == "NEGATIVE" and result["nominated"] is None, "LP1 closure")
+    print("LP1 learned Haar: 12.01% vs native, 2.32% vs strongest control; both candidates stopped")
+
+
+def verify_resources():
+    def value(run, key):
+        return read(run, "resources.json")[key]
+
+    # C2 closes the cumulative C1/C1A/C1B/C2 account. Staging has its own clock.
+    timed = [("c2-decision", "cumulative_active_wall_seconds"),
+             ("c3-resumed", "cumulative_active_seconds_upper_bound"),
+             ("r1-screen", "active_wall_seconds_upper"), ("w0-wavelet", "observed_wall_seconds"),
+             ("w2-screen", "active_wall_seconds_upper"), ("pair-eval", "elapsed_active_wall_upper_seconds")]
+    covered = math.fsum(value(*field) for field in timed)
+    staging = value("c3-staging","elapsed_seconds")
+    transfer = value("c2-decision","cumulative_transfer_bytes") + value("c3-staging","network_response_body_bytes")
+    cpu_fields = [("s5-decision", "child_cpu_seconds_sum"), ("c1a-s5", "wrapped_child_cpu_s"),
+                  ("c1b-s5", "wrapped_child_CPU_seconds"), ("c2-decision", "wrapped_child_CPU_seconds"),
+                  ("r1-screen", "worker_total_cpu_seconds"), ("w2-screen", "science_child_cpu_seconds"),
+                  ("pair-eval", "worker_cpu_seconds")]
+    measured_cpu = math.fsum(value(*field) for field in cpu_fields)
+    check(round(covered,2)==2661.65 and round(staging,2)==1035.72 and transfer==55588537124,
+          "covered phase totals")
+    check(round(measured_cpu,6)==4.276957, "instrumented child CPU time")
+    print(f"Phase clocks {covered:.2f} s + staging {staging:.2f} s = {(covered+staging)/60:.2f} min; "
+          f"metered body bytes {transfer:,}; covered child CPU {measured_cpu:.6f} s")
+
+
 if __name__ == "__main__":
     verify_files()
     verify_storage()
     verify_precision()
     verify_wavelets()
-    print("Public file digests and all six recorded decisions verified.")
+    verify_pairing()
+    verify_resources()
+    print("Public file digests and seven recorded decisions verified.")

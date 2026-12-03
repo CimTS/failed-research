@@ -1,0 +1,38 @@
+{
+  "work_status": "DONE",
+  "research_outcome": "INCONCLUSIVE",
+  "coverage": "S1 complete; S2-C blocked",
+  "decision": "No nomination for target-model evaluation on CPU-C1 evidence.",
+  "table": [
+    [
+      "Lossless storage \u00b7 tensor-static Huffman vs stock Q4_K",
+      "Blocked \u00b7 0/2,048 scored blocks",
+      "Total and index savings unavailable",
+      "Unranked"
+    ],
+    [
+      "Precision allocation \u00b7 equal-byte stock recipe",
+      "Deferred \u00b7 no paired model runs",
+      "Quality\u2013storage change unavailable",
+      "Unranked"
+    ],
+    [
+      "Pre-rounding transform \u00b7 untransformed same format",
+      "Deferred \u00b7 no paired layer outputs",
+      "Output-error change unavailable",
+      "Unranked"
+    ],
+    [
+      "Native INT4 \u00b7 same-backend 8-bit comparator",
+      "Deferred \u00b7 no device runs",
+      "Throughput change unavailable",
+      "Unranked"
+    ]
+  ],
+  "downloaded_body_bytes": 370858,
+  "target_blocks_scored": 0,
+  "compression_ratio": null,
+  "total_savings_fraction": null,
+  "practical_GPU_memory_savings": null,
+  "speedup": null
+}

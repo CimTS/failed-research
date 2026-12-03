@@ -1,0 +1,44 @@
+{
+  "run_id": "pair-apparatus",
+  "card_id": "LP1",
+  "kind": "pair-apparatus",
+  "tier": "format-only",
+  "start": "2026-12-03T07:03:03.067573+00:00",
+  "end": "2026-12-03T07:03:03.197839+00:00",
+  "exit": 0,
+  "seconds": 0.130266,
+  "child_cpu_s": 0.120831,
+  "child_peak_rss_KiB": 44696,
+  "runner_peak_rss_KiB": 18028,
+  "config": "config.json",
+  "config_sha256": "e3d0b6a9af6cb9253a8ec59dfbf008737781a7642db3fadd967d262e2cc931ef",
+  "inputs_sha256": {
+    "../pair-apparatus/common.py": "643033d0944f5c3b0cf03c8fa31ca7b72aaf5a056a5afb8c0d3935c8fd957147",
+    "../pair-apparatus/plan.json": "f50c5582ba3fbbb6ff76278df8bfe815735b076b818420252109b43f02ba9942",
+    "../pair-apparatus/design.py": "8be646658b44bb54f891bc84aaf59917f2aae239beb2c8f09229f67f52ca60f9",
+    "../pair-apparatus/fixtures.py": "02df47f25b7e98493225f72521f6239db5ac3af4c7fa6ef6241bfc39fcc713a3"
+  },
+  "command": "python3 -I -B ../pair-apparatus/runner.py",
+  "cwd": "runs/pair-apparatus",
+  "runner_sha256": "e1ae64483a33f0c5de4c380796b07824dc5e298c6794ca97d260d0b2687efafb",
+  "env": {
+    "cpu": 0,
+    "python": "3.14.10 (main, Nov 22 2026, 13:58:16) [GCC 16.2.1 20261122]",
+    "host": "study-host",
+    "AS_bytes": 268435456,
+    "thread_vars": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "seed": null,
+  "precision": "BF16, FP64 transforms and SSE, FP32 native quantizer operands",
+  "metrics": "metrics.json",
+  "logs": [
+    "stdout.log",
+    "stderr.log"
+  ]
+}

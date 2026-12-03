@@ -1,0 +1,9 @@
+{
+  "original_path": "runs/s0-inventory-01/manifest.json",
+  "original_sha256": "26628e9b607986eecd4476848249a0ee8ea64429fe75c0dcb5213eb2302d8efd",
+  "bookkeeping_invocation": {
+    "self_cpu_s": 0.030368,
+    "elapsed_s": 0.00729239899374079
+  },
+  "scope": "One inventory invocation only. Total S0 time, CPU and model usage were unmetered."
+}

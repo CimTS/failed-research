@@ -1,0 +1,15 @@
+# Limits of the evidence
+
+| Claim | Coverage at closure |
+|---|---|
+| Mathematical correctness | Known-answer fixtures, independent numerical oracles, deliberate errors, finite-range checks and original replay establish specific apparatus behavior. Rounded integer lifting is reversible on its grid. Quantizing linear Haar coefficients introduces loss. [W1](runs/w1-apparatus/metrics.json) · [LP1 fixtures](runs/pair-apparatus/metrics.json) |
+| Serialized storage | C1B and R1 measured complete replacement streams for the same 2,048 native blocks, including independently addressable record overhead. LP1 measured eight complete sample files including maps, selectors and row IDs. Its full-tensor prices are layout calculations. No whole-model compressor was measured. [C1B](runs/c1b-screen/metrics.json) · [R1](runs/r1-screen/metrics.json) · [LP1](runs/pair-eval/decision.md) |
+| Weight reconstruction | C2 used 24 row windows on three roles. LP1 evaluated two tiles on one projection, with disjoint calibration/evaluation rows drawn from the same tensor. Identical metric denominators and actual sample bytes support these comparisons. Map costs varied, so most LP1 arms differ in total bytes. [C2 rows](runs/c2-decision/per-row.md) · [LP1 metrics](runs/pair-eval/metrics.json) |
+| Model-output divergence | Only C3 measured the target model's next-token distributions. The full vocabulary, original replay and exact downstream suffix were evaluated at six final development positions on one last-layer upgrade. Earlier-layer substitutions would require different downstream computation. [C3 measurements](runs/c3-resumed/metrics.json) |
+| Task-level behavior | No generated answers, multi-token task scores, sealed benchmarks or deployment evaluations. |
+| GPU-resident memory | No device allocations measured. Packed-file sizes omit potential persistent dequantized copies, scratch memory and cache/state requirements. |
+| Inference performance | No matched throughput, latency, energy or RDNA4 kernel benchmark. CPU research resource records describe the experiments' cost. |
+
+The C1B and R1 storage results are conditional on the publisher variant, traversal and independent-block access. W2 reused development windows from C2. LP1 used fresh rows within its target tensor, and its favorable controls and calibration diagnostics came from the same eight-arm comparison. There was no independent confirmation, uncertainty estimate supporting a statistical significance claim, or peer-reviewed validation of these results. The comparisons establish no general conclusion about wavelets, predictive coding, mixed precision or space-derived methods.
+
+**Deferred.** Whether fixed orthogonal preconditioning beyond the specific LP1 comparisons yields a reproducible advantage at genuinely matched total bytes remains open. Other predictors, traversals, placements and broader model populations remain untested. Transfer of the observed reconstruction gains to downstream behavior, task fidelity, GPU memory residency and inference speed remains unknown. No follow-up experiment is active.

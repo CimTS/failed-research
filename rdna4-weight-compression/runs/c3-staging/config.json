@@ -1,0 +1,13 @@
+{
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "start_epoch": 1796272049,
+  "seconds": 7200,
+  "transfer_cap": 64424509440,
+  "disk_cap": 68719476736,
+  "concurrent_transfers": 1,
+  "status": "authorized",
+  "command": "python3 -IB stage.py",
+  "input_expected_sha256": "3ef92dfd5d9dffa37de1f2aba39679316732353e2785b0784d02ef3fc2debad6",
+  "remaining_execution_seconds_before_staging": 3410.327997,
+  "tool_accounting": "outer and nested calls are overhead, no count gate"
+}
