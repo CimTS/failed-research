@@ -1,0 +1,2 @@
+{"stage": "H1", "work_status": "DONE", "outcome": "PASS", "repairs": 0, "evidence": "h1.json"}
+{"stage": "H2", "work_status": "DONE", "outcome": "NEGATIVE", "qualifying": 0, "nominee": null, "pilot_included_once": true, "original_weights": 524288, "scored_arms": 13, "inputs": "original.bf16", "metrics": "metrics.json", "diagnostics": "diagnostics.json", "resources": "resources.json"}

@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "math": {
+    "max_normalized_errors": {
+      "forward oracle": 1.5922739019142425e-16,
+      "inverse oracle arbitrary input": 1.7401325343522934e-16,
+      "inverse cycle": 2.8450200545903636e-16,
+      "energy": 4.2681296586223033e-16,
+      "compensated dot": 4.2681296586223033e-16
+    },
+    "dispersion_and_constructive_peak_ratios": {
+      "H32@0": [
+        0.17677669529663687,
+        5.65685424949238
+      ],
+      "H32@32": [
+        0.17677669529663687,
+        5.65685424949238
+      ],
+      "H64@0": [
+        0.125,
+        8.0
+      ]
+    },
+    "input_output_peak_ranges": {
+      "H32@0": [
+        3.3895313892515355e+38,
+        1.9174085043075357e+39
+      ],
+      "H32@32": [
+        3.3895313892515355e+38,
+        1.9174085043075357e+39
+      ],
+      "H64@0": [
+        3.3895313892515355e+38,
+        2.7116251114012284e+39
+      ]
+    },
+    "cast_only_fixture_SSE": {
+      "H32@0": 2.626414909667194e-09,
+      "H32@32": 2.8818813248406143e-09,
+      "H64@0": 0.0
+    },
+    "wrong_direction_rejected": true,
+    "overflow_and_nonfinite_rejected": true
+  },
+  "quantizers": {
+    "Q4_0": {
+      "sha256": "14d8aa7ea425f077aca0b3809da208c02a7d8d40a566bf9201540600c65c9e86",
+      "known_answer": "hand packed",
+      "stride": 32,
+      "guards": true
+    },
+    "Q4_K": {
+      "sha256": "30999ecaf14422238daa0a60aa7ab1f2c42f7882b5d251563b06213e01aacd77",
+      "known_answer": "C2 known answers and current fixture digest",
+      "stride": 256,
+      "guards": true
+    },
+    "IQ4_NL": {
+      "sha256": "ffbe3b391411fdfe94585f926aa670a8f6e317d32f4a93bd289af2c612f46c27",
+      "known_answer": "hand packed",
+      "stride": 32,
+      "guards": true
+    },
+    "IQ4_XS": {
+      "sha256": "9dcdc8518404762f688b9320bfa4a2f16984158b36fccb87cb3b9f217638984b",
+      "known_answer": "hand packed",
+      "stride": 256,
+      "guards": true
+    },
+    "Q5_K": {
+      "sha256": "14ba496ad5f4f4934ec22b1a8074e43f20f167ab1162dda091856645f72e877d",
+      "known_answer": "C2 known answers and current fixture digest",
+      "stride": 256,
+      "guards": true
+    }
+  },
+  "wire": {
+    "layouts": 13,
+    "truncation_wrong_type_payload_and_mask_rejected": true
+  }
+}

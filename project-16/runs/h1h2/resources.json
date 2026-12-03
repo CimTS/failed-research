@@ -1,0 +1,65 @@
+{
+  "start_epoch": 1796284039,
+  "record_epoch": 1796284445.0224726,
+  "active_wall_seconds_through_record": 406.0224726200104,
+  "wall_seconds_upper_including_final_file_checks": 411.0224726200104,
+  "wall_limit_seconds": 1200,
+  "workers": 4,
+  "pre_score_repairs": 0,
+  "worker_CPU_seconds": 1.231118,
+  "worker_wall_seconds": 1.4508416652679443,
+  "observed_worker_peak_RSS_KiB": 50844,
+  "worker_AS_limit_bytes": 536870912,
+  "max_sampled_worker_VmPeak_KiB": 94932,
+  "max_sampled_worker_VmSwap_KiB": 0,
+  "max_sampled_threads": 1,
+  "host_before_H1": {
+    "mem_KiB": {
+      "MemTotal": 63420088,
+      "MemAvailable": 53750852,
+      "SwapTotal": 63419388,
+      "SwapFree": 58361604
+    },
+    "pages": {
+      "pswpin": 782620,
+      "pswpout": 2900470
+    }
+  },
+  "host_after_aggregation": {
+    "mem_KiB": {
+      "MemTotal": 63420088,
+      "MemAvailable": 53895956,
+      "SwapTotal": 63419388,
+      "SwapFree": 58361656
+    },
+    "pages": {
+      "pswpin": 782632,
+      "pswpout": 2900470
+    }
+  },
+  "system_page_bytes": 4096,
+  "system_swap_pages_delta_over_worker_intervals": {
+    "pswpin": 0,
+    "pswpout": 0
+  },
+  "worker_faults": {
+    "child_minflt": 45139,
+    "child_majflt": 4
+  },
+  "interpretation": "Swap counters are system-wide. Major faults include file-backed paging. VmSwap and VmPeak were polled while each worker was live. CPU excludes orchestration.",
+  "peak_new_and_retained_conservative_bytes": 9995318,
+  "peak_new_limit_bytes": 33554432,
+  "retention_limit_bytes": 16777216,
+  "disk_basis": "Monotone allocated outputs, max(logical,allocated) for run tree and status; reserve 64 KiB for final JSON, manifest and directory changes.",
+  "disk_observed_over_wrapped_workers": 9908224,
+  "source_BF16_window_bytes": 1048576,
+  "serialized_bytes": 3864136,
+  "network_bytes": 0,
+  "model_inference": 0,
+  "GPU_access": 0,
+  "installations": 0,
+  "builds": 0,
+  "session_tokens_and_cost": null,
+  "orchestration_outer_calls_through_close": 11,
+  "nested_calls_through_close": 12
+}

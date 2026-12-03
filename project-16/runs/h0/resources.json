@@ -1,0 +1,20 @@
+{
+  "observed_start_epoch_floor": 1796283145,
+  "through_record_write_epoch": 1796283646.9005735,
+  "observed_wall_seconds_conservative": 501.90057349205017,
+  "limit_active_seconds": 600,
+  "network_bytes": 0,
+  "evaluation_weight_payload_bytes": 0,
+  "model_runs": 0,
+  "quantizer_calls": 0,
+  "scientific_fixtures": 0,
+  "GPU_queries": 0,
+  "metadata_worker_record": "metadata-worker.json",
+  "total_H0_CPU_seconds": null,
+  "total_H0_peak_RSS": null,
+  "total_interactive_tokens_and_cost": null,
+  "orchestration_outer_calls_through_close": 14,
+  "nested_invocations_through_close": 16,
+  "tool_counts_are_overhead": true,
+  "scope": "Wall interval begins with first workspace time check. Whole-assignment process-tree CPU, RSS and swap were not metered. See static metadata worker for narrower telemetry."
+}

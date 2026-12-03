@@ -1,0 +1,38 @@
+{
+  "scope": "static audit process only, child and orchestrator costs separate",
+  "before": {
+    "epoch": 1796283437.5592575,
+    "mem_bytes": {
+      "MemTotal": 64942170112,
+      "MemAvailable": 55195590656,
+      "SwapTotal": 64941453312,
+      "SwapFree": 59759562752
+    },
+    "system_pages": {
+      "pswpin": 781720,
+      "pswpout": 2900470
+    }
+  },
+  "after": {
+    "epoch": 1796283437.5805159,
+    "mem_bytes": {
+      "MemTotal": 64942170112,
+      "MemAvailable": 55187005440,
+      "SwapTotal": 64941453312,
+      "SwapFree": 59759562752
+    },
+    "system_pages": {
+      "pswpin": 781720,
+      "pswpout": 2900470
+    }
+  },
+  "cpu_seconds": 0.016725,
+  "peak_RSS_KiB": 18568,
+  "minor_faults": 2462,
+  "major_faults": 0,
+  "proc_status": [
+    "VmPeak:\t   32120 kB",
+    "VmSwap:\t       0 kB",
+    "Threads:\t1"
+  ]
+}

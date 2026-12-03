@@ -1,0 +1,380 @@
+{
+  "stage": "expansion",
+  "first": 1,
+  "stop": 256,
+  "original_bytes": 1044480,
+  "inputs": [
+    {
+      "tile": 0,
+      "first": 1,
+      "stop": 256,
+      "source_sha256": "7e26fb57139b39d731678259d67c1c293f619ce2778af000f8c6026a23fb6e53",
+      "bytes": 261120
+    },
+    {
+      "tile": 1,
+      "first": 1,
+      "stop": 256,
+      "source_sha256": "2512386fd16ab95fbaf81400fc41101d7768ae6fd7f4ff9fc13e3a0b7f8061ea",
+      "bytes": 261120
+    },
+    {
+      "tile": 2,
+      "first": 1,
+      "stop": 256,
+      "source_sha256": "dedf91f7ccff29e2c2ce35ddf7d96b9b88d7abd5b61653d33172cf7a62fd6e78",
+      "bytes": 261120
+    },
+    {
+      "tile": 3,
+      "first": 1,
+      "stop": 256,
+      "source_sha256": "c11a1a8bb3f0313a1b5a4bbf57a828c812cafec92f26695c2b4c5b5406759340",
+      "bytes": 261120
+    }
+  ],
+  "encode_receipts": {
+    "Q4_0/N": [
+      {
+        "tile": 0,
+        "offset": 1352,
+        "length": 73440,
+        "sha256": "7d770455a27a9aec8daa10ef5b585385f6ed5ebd35f796e0b8f1495f274df8a1"
+      },
+      {
+        "tile": 1,
+        "offset": 75080,
+        "length": 73440,
+        "sha256": "26f78e9dc64517f94422137ac57e1d3bebbfac608ba7a72b8355dbb9cef6813d"
+      },
+      {
+        "tile": 2,
+        "offset": 148808,
+        "length": 73440,
+        "sha256": "3e0def90c2f1e68c260c84206c14715edded078c604c32d1341ceb3172ae30e9"
+      },
+      {
+        "tile": 3,
+        "offset": 222536,
+        "length": 73440,
+        "sha256": "f415d60ac6012ad4aec9cbaa14dfd043d10d1472ccaea59bdaaaafc965353419"
+      }
+    ],
+    "Q4_K/N": [
+      {
+        "tile": 0,
+        "offset": 1352,
+        "length": 73440,
+        "sha256": "0703941c97fef4b29c27d501b12f472797530c005dc93df4779e1026d17989c8"
+      },
+      {
+        "tile": 1,
+        "offset": 75080,
+        "length": 73440,
+        "sha256": "d5c1e2bb9492fed5ca7b1117c02ef26f09e5ae1bbf298efb76fb84264f03a721"
+      },
+      {
+        "tile": 2,
+        "offset": 148808,
+        "length": 73440,
+        "sha256": "f0c012ebf66ac0d59f7b0cd0023134b382a8688c859b3ae15e009bcfb406ea2a"
+      },
+      {
+        "tile": 3,
+        "offset": 222536,
+        "length": 73440,
+        "sha256": "2cf1bfc07bc73c06f707440ad4fb02dbb27453fbb2c3b8bf725ca4f50d2bb761"
+      }
+    ],
+    "IQ4_NL/N": [
+      {
+        "tile": 0,
+        "offset": 1352,
+        "length": 73440,
+        "sha256": "0578ff715cdbd9ec445d27afb6d18aed4d7deaf0ecd107954ca3c658da644504"
+      },
+      {
+        "tile": 1,
+        "offset": 75080,
+        "length": 73440,
+        "sha256": "435139304e39278826f67fbd5f1cedfffc9bbe8da4d23ef78d7d1cd9865ad6ad"
+      },
+      {
+        "tile": 2,
+        "offset": 148808,
+        "length": 73440,
+        "sha256": "13f9601a271cb8f9f674ff45fa6ff683e9c268d428a684387f6226210b9fe749"
+      },
+      {
+        "tile": 3,
+        "offset": 222536,
+        "length": 73440,
+        "sha256": "0452a84a16bcced55d6b3165d46a60904242a9132a515f81bda2cffd616866cd"
+      }
+    ],
+    "IQ4_XS/N": [
+      {
+        "tile": 0,
+        "offset": 1336,
+        "length": 69360,
+        "sha256": "5a3705a554323e6d4526965c6bc4087ee470c6fb9fc56a8a25fc3bd94cf88b44"
+      },
+      {
+        "tile": 1,
+        "offset": 70968,
+        "length": 69360,
+        "sha256": "8f210da97cdafe5bca49ed53395f49f287f828c6f509b49d68b93eac2ef1cbe1"
+      },
+      {
+        "tile": 2,
+        "offset": 140600,
+        "length": 69360,
+        "sha256": "60eefdf5dc147c8705c7f9d61a2692433bbc299faccc2dcbae7d27bf343aebc5"
+      },
+      {
+        "tile": 3,
+        "offset": 210232,
+        "length": 69360,
+        "sha256": "5d7e00c8eb6345221b586d69ace18e2b0b3fc84cb3cf6dd7cb585ec9cd3c2dcb"
+      }
+    ],
+    "Q5_K/N": [
+      {
+        "tile": 0,
+        "offset": 1416,
+        "length": 89760,
+        "sha256": "55c4e6f52e1c0ddde493c3ee46e392e9e8f8366ff372c8055c1bf427508cff35"
+      },
+      {
+        "tile": 1,
+        "offset": 91528,
+        "length": 89760,
+        "sha256": "212c1c91875782b05794914708cf30b544fd17f484f54842f06d099fc0c9f60c"
+      },
+      {
+        "tile": 2,
+        "offset": 181640,
+        "length": 89760,
+        "sha256": "dd4da740380b3bb231e6989cc52b4b076fdd01339288c7dfe6543fc8e598a75b"
+      },
+      {
+        "tile": 3,
+        "offset": 271752,
+        "length": 89760,
+        "sha256": "fe943fa5103924a99dab75621a5ef15e7077d67aac13889fa3ecaed792fe9479"
+      }
+    ],
+    "Q4_0/H32": [
+      {
+        "tile": 0,
+        "offset": 1360,
+        "length": 73440,
+        "sha256": "3a2fa7c11f0315515479f70d874cdd6d84aa922e1ccdc72a25a1e706b34b7927"
+      },
+      {
+        "tile": 1,
+        "offset": 75088,
+        "length": 73440,
+        "sha256": "d6d68f45765b8420a26e61799c0e14c7756e88dea9c7df89ffe3d77b6a457371"
+      },
+      {
+        "tile": 2,
+        "offset": 148816,
+        "length": 73440,
+        "sha256": "6f3c866342b20172550689c8213130ad059554d44823d53a34f3493626484777"
+      },
+      {
+        "tile": 3,
+        "offset": 222544,
+        "length": 73440,
+        "sha256": "744c0ae8e0f9d1b575acacbbfde8fa66450e0d92616c8079e6e522117a8a381f"
+      }
+    ],
+    "Q4_K/H32": [
+      {
+        "tile": 0,
+        "offset": 1360,
+        "length": 73440,
+        "sha256": "95a928be3735c255dae322bf2c478e8f13e0c28ea05e233f35a2f868407d7408"
+      },
+      {
+        "tile": 1,
+        "offset": 75088,
+        "length": 73440,
+        "sha256": "0ae7e59b841ce61f4a7ecd0cddad7e97e603de6ac5d37eed1dad4916ec282bf6"
+      },
+      {
+        "tile": 2,
+        "offset": 148816,
+        "length": 73440,
+        "sha256": "d9f3c2a8facb8c2defec7b296d6c19370897b4480ef19870e13d58408f841414"
+      },
+      {
+        "tile": 3,
+        "offset": 222544,
+        "length": 73440,
+        "sha256": "5ac2ebfb67b49b7093f07bcd69aa88604be2e63f12980404c322077c8bc85380"
+      }
+    ],
+    "IQ4_NL/H32": [
+      {
+        "tile": 0,
+        "offset": 1360,
+        "length": 73440,
+        "sha256": "ae5faed80b08ed25020294734e13290f052a7c2cce3067fe38b6a88f59b9df57"
+      },
+      {
+        "tile": 1,
+        "offset": 75088,
+        "length": 73440,
+        "sha256": "4cfc63e8282cd9b84fa65e8305fcc1c992a9f43111a70686370c471796e7d92d"
+      },
+      {
+        "tile": 2,
+        "offset": 148816,
+        "length": 73440,
+        "sha256": "94563a1fd0c76a1ffabcc792b31684ab020d05dc8f66478532e5e7aa30d4acbd"
+      },
+      {
+        "tile": 3,
+        "offset": 222544,
+        "length": 73440,
+        "sha256": "18e4f7c63c131b757b36947a1f8c7d487745dff9f0eff7fb51dcffa117f89054"
+      }
+    ],
+    "IQ4_XS/H32": [
+      {
+        "tile": 0,
+        "offset": 1344,
+        "length": 69360,
+        "sha256": "9a3d2fe9f70e888774cedf45b3c4ce5e6d9ab2ef5a5d54276712f3102e328198"
+      },
+      {
+        "tile": 1,
+        "offset": 70976,
+        "length": 69360,
+        "sha256": "b6b5e66baf280c275d158331af1c03aef2b2c1891b98d91acab848c1ee80a28e"
+      },
+      {
+        "tile": 2,
+        "offset": 140608,
+        "length": 69360,
+        "sha256": "880ee787e6680613e783b3968d519ff55067ee278429678a31b12551b1999b4e"
+      },
+      {
+        "tile": 3,
+        "offset": 210240,
+        "length": 69360,
+        "sha256": "6f9c2f9576df9dcf904debb6fec2714a64586efd4d26248420a6531bd63af88c"
+      }
+    ],
+    "Q4_0/H64": [
+      {
+        "tile": 0,
+        "offset": 1360,
+        "length": 73440,
+        "sha256": "c829560f7356d901b323fbdfcb06799d6cb341cf5bed8a9ebe2470568438d2f7"
+      },
+      {
+        "tile": 1,
+        "offset": 75088,
+        "length": 73440,
+        "sha256": "9b9d14d1c1a0ea7aae4bdfb1dbcd0fcbf989558d27d3ad1ac51d34ce40a89134"
+      },
+      {
+        "tile": 2,
+        "offset": 148816,
+        "length": 73440,
+        "sha256": "5af436463f77611d2c951d9613963a715ef99625f04c99594fab759d1c2ca48c"
+      },
+      {
+        "tile": 3,
+        "offset": 222544,
+        "length": 73440,
+        "sha256": "68d3653049acd52889c513f547192b2104d8db0076e9977bc8fd437e1723ac32"
+      }
+    ],
+    "Q4_K/H64": [
+      {
+        "tile": 0,
+        "offset": 1360,
+        "length": 73440,
+        "sha256": "2a7e7c488986bd2a550fb6e3b01883195b201ab4fe284955d6b3c80df04e0121"
+      },
+      {
+        "tile": 1,
+        "offset": 75088,
+        "length": 73440,
+        "sha256": "cb413e232a03314efba701859d819de28da222a5ec962e009537c2df4b1d2250"
+      },
+      {
+        "tile": 2,
+        "offset": 148816,
+        "length": 73440,
+        "sha256": "2b5e83d2555d82c5bbc67b04d0e058561884a4b08a0380ce5e8f365631757383"
+      },
+      {
+        "tile": 3,
+        "offset": 222544,
+        "length": 73440,
+        "sha256": "be4a68ebc907deecbe2b97fcd68950b1e5bd4d5d64d7c6184e12754e405ff9d8"
+      }
+    ],
+    "IQ4_NL/H64": [
+      {
+        "tile": 0,
+        "offset": 1360,
+        "length": 73440,
+        "sha256": "82bc3223036af6061eb2900ed52af6bd94039551196068872673aebdb6da1d71"
+      },
+      {
+        "tile": 1,
+        "offset": 75088,
+        "length": 73440,
+        "sha256": "aef2898c6e72d217be9882ec991dd014beb39a2656ded1e54fb342dbc1f938f5"
+      },
+      {
+        "tile": 2,
+        "offset": 148816,
+        "length": 73440,
+        "sha256": "08d27ee7b3d87466f0fa11b5e65fec1ef82342d2c12093ac2e83332c6c46f42b"
+      },
+      {
+        "tile": 3,
+        "offset": 222544,
+        "length": 73440,
+        "sha256": "fc6d556e075c153f6651e0c259c9f5fb41b9f3afe6a14579cf9618f90f9a1996"
+      }
+    ],
+    "IQ4_XS/H64": [
+      {
+        "tile": 0,
+        "offset": 1344,
+        "length": 69360,
+        "sha256": "6e52ea3f3a07c43a2bdc03927d7d838b9568538bf7d7dcb7214a94b659f0ad53"
+      },
+      {
+        "tile": 1,
+        "offset": 70976,
+        "length": 69360,
+        "sha256": "2f853d5eda6d1569baf9636bf01c0e6be0446e8ae9e3e94bf177ef61cf8a2971"
+      },
+      {
+        "tile": 2,
+        "offset": 140608,
+        "length": 69360,
+        "sha256": "9ed884f3e696f47165454d947215a536bb2c9524438dc47bd065a8ecec94918a"
+      },
+      {
+        "tile": 3,
+        "offset": 210240,
+        "length": 69360,
+        "sha256": "5d58fafc8e9ea9fa0d2e041d5ff453e602905a07b779152fbb4eed7c5d45e3f9"
+      }
+    ]
+  },
+  "elapsed_seconds": 1.0233878729923163,
+  "codec_score_seconds": 0.8808771130570676,
+  "implementation_lock": "6abeab057f256628f3c4cf55d25557c375134caa407e9d8d3ea1de77f722ce22",
+  "logical_row_arm_measurements": 13260
+}

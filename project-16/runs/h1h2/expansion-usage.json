@@ -1,0 +1,53 @@
+{
+  "stage": "expansion",
+  "argv": [
+    "python3",
+    "-IB",
+    "score.py",
+    "expansion"
+  ],
+  "exit": 0,
+  "start": 1796284355.0599484,
+  "end": 1796284356.1536803,
+  "seconds": 1.0937318801879883,
+  "cpu_seconds": 0.961118,
+  "worker_peak_RSS_KiB": 50844,
+  "child_minflt": 26145,
+  "child_majflt": 0,
+  "observed_proc_peaks": {
+    "VmPeak": 94932,
+    "VmRSS": 51004,
+    "VmSwap": 0,
+    "Threads": 1
+  },
+  "host_start": {
+    "mem_KiB": {
+      "MemTotal": 63420088,
+      "MemAvailable": 53917480,
+      "SwapTotal": 63419388,
+      "SwapFree": 58361656
+    },
+    "pages": {
+      "pswpin": 782632,
+      "pswpout": 2900470
+    }
+  },
+  "host_end": {
+    "mem_KiB": {
+      "MemTotal": 63420088,
+      "MemAvailable": 53900296,
+      "SwapTotal": 63419388,
+      "SwapFree": 58361656
+    },
+    "pages": {
+      "pswpin": 782632,
+      "pswpout": 2900470
+    }
+  },
+  "system_page_bytes": 4096,
+  "cpu_affinity": [
+    0
+  ],
+  "AS_bytes": 536870912,
+  "disk_observed_peak": 9662464
+}

@@ -1,0 +1,53 @@
+{
+  "stage": "fixtures",
+  "argv": [
+    "python3",
+    "-IB",
+    "fixtures.py",
+    "fixtures"
+  ],
+  "exit": 0,
+  "start": 1796284211.1760316,
+  "end": 1796284211.277786,
+  "seconds": 0.10175442695617676,
+  "cpu_seconds": 0.077675,
+  "worker_peak_RSS_KiB": 41156,
+  "child_minflt": 5877,
+  "child_majflt": 0,
+  "observed_proc_peaks": {
+    "VmPeak": 83324,
+    "VmRSS": 40856,
+    "VmSwap": 0,
+    "Threads": 1
+  },
+  "host_start": {
+    "mem_KiB": {
+      "MemTotal": 63420088,
+      "MemAvailable": 53750852,
+      "SwapTotal": 63419388,
+      "SwapFree": 58361604
+    },
+    "pages": {
+      "pswpin": 782620,
+      "pswpout": 2900470
+    }
+  },
+  "host_end": {
+    "mem_KiB": {
+      "MemTotal": 63420088,
+      "MemAvailable": 53728196,
+      "SwapTotal": 63419388,
+      "SwapFree": 58361604
+    },
+    "pages": {
+      "pswpin": 782620,
+      "pswpout": 2900470
+    }
+  },
+  "system_page_bytes": 4096,
+  "cpu_affinity": [
+    0
+  ],
+  "AS_bytes": 536870912,
+  "disk_observed_peak": 32768
+}

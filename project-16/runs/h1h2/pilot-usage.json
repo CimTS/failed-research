@@ -1,0 +1,53 @@
+{
+  "stage": "pilot",
+  "argv": [
+    "python3",
+    "-IB",
+    "score.py",
+    "pilot"
+  ],
+  "exit": 0,
+  "start": 1796284345.6396728,
+  "end": 1796284345.7415984,
+  "seconds": 0.10192561149597168,
+  "cpu_seconds": 0.060643999999999997,
+  "worker_peak_RSS_KiB": 38192,
+  "child_minflt": 5826,
+  "child_majflt": 4,
+  "observed_proc_peaks": {
+    "VmPeak": 85416,
+    "VmRSS": 37852,
+    "VmSwap": 0,
+    "Threads": 1
+  },
+  "host_start": {
+    "mem_KiB": {
+      "MemTotal": 63420088,
+      "MemAvailable": 53909852,
+      "SwapTotal": 63419388,
+      "SwapFree": 58361656
+    },
+    "pages": {
+      "pswpin": 782632,
+      "pswpout": 2900470
+    }
+  },
+  "host_end": {
+    "mem_KiB": {
+      "MemTotal": 63420088,
+      "MemAvailable": 53890900,
+      "SwapTotal": 63419388,
+      "SwapFree": 58361656
+    },
+    "pages": {
+      "pswpin": 782632,
+      "pswpout": 2900470
+    }
+  },
+  "system_page_bytes": 4096,
+  "cpu_affinity": [
+    0
+  ],
+  "AS_bytes": 536870912,
+  "disk_observed_peak": 9602632
+}
