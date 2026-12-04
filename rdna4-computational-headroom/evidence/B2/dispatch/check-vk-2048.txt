@@ -1,0 +1,2 @@
+B1_VK_DISPATCH gated_delta_net_f32_cm1_bf16acc_v128 1 1 48 indirect=0
+B1_VK_DISPATCH gated_delta_net_f32_cm1_bf16acc_v128 1 1 48 indirect=0

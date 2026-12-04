@@ -1,0 +1,13 @@
+{"setup_us":39152.9,"weights_bytes":1474560,"k":5120,"m":512}
+{"rep":0,"n":5,"compute_sync_us":5504.4,"checked_rows":32,"finite_outputs":2560,"oracle":"PASS"}
+{"rep":0,"n":8,"compute_sync_us":61.831,"checked_rows":32,"finite_outputs":4096,"oracle":"PASS"}
+{"rep":1,"n":8,"compute_sync_us":2832.57,"checked_rows":32,"finite_outputs":4096,"oracle":"PASS"}
+{"rep":1,"n":5,"compute_sync_us":116.711,"checked_rows":32,"finite_outputs":2560,"oracle":"PASS"}
+{"rep":2,"n":5,"compute_sync_us":64.539,"checked_rows":32,"finite_outputs":2560,"oracle":"PASS"}
+{"rep":2,"n":8,"compute_sync_us":61.374,"checked_rows":32,"finite_outputs":4096,"oracle":"PASS"}
+{"rep":3,"n":8,"compute_sync_us":60.048,"checked_rows":32,"finite_outputs":4096,"oracle":"PASS"}
+{"rep":3,"n":5,"compute_sync_us":46.407,"checked_rows":32,"finite_outputs":2560,"oracle":"PASS"}
+{"rep":4,"n":5,"compute_sync_us":45.417,"checked_rows":32,"finite_outputs":2560,"oracle":"PASS"}
+{"rep":4,"n":8,"compute_sync_us":44.853,"checked_rows":32,"finite_outputs":4096,"oracle":"PASS"}
+{"rep":5,"n":8,"compute_sync_us":45.692,"checked_rows":32,"finite_outputs":4096,"oracle":"PASS"}
+{"rep":5,"n":5,"compute_sync_us":44.802,"checked_rows":32,"finite_outputs":2560,"oracle":"PASS"}

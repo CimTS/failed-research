@@ -1,0 +1,49 @@
+{
+  "B0": [
+    {
+      "name": "EVIDENCE-MANIFEST.json",
+      "sha256": "5e01486a34e32ee3a15cabb9926f7cd6ff2455f5f8a0514479bf4f1d89165db8",
+      "entries": 50
+    }
+  ],
+  "B1": [
+    {
+      "name": "B1a-EVIDENCE-MANIFEST.json",
+      "sha256": "11bc7e2714c157110e40c204333d50b8bd18b70ac0699d8d5887a10d06266d5b",
+      "entries": 173
+    },
+    {
+      "name": "EVIDENCE-MANIFEST.json",
+      "sha256": "7e2be4f416f69e20c9befb9cd17efd54d8f1144eb86c1ad5f84fad4a75401217",
+      "entries": 407
+    }
+  ],
+  "B1R": [
+    {
+      "name": "SHA256SUMS",
+      "sha256": "60a767c034d9dda28e3ab34e7f90b2b4c0b63e4f2f17eb10577c2937f079cbc3",
+      "entries": 56
+    }
+  ],
+  "B2": [
+    {
+      "name": "SHA256SUMS",
+      "sha256": "7ac85302a9000a02cfbe726c0a5e8e469fa0c541855bccab4d882854a408b565",
+      "entries": 118
+    }
+  ],
+  "B3": [
+    {
+      "name": "SHA256SUMS",
+      "sha256": "eb3e0d2e1aa6f53613f788e500995980cbd29652ed14d39747f1d479d9bf9dbd",
+      "entries": 118
+    }
+  ],
+  "B3R": [
+    {
+      "name": "SHA256SUMS",
+      "sha256": "f0e0831540f8d64b8720a96b38996a67028d52fa39348f5977bc08b4a44fd158",
+      "entries": 58
+    }
+  ]
+}

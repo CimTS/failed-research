@@ -1,0 +1,24 @@
+{
+  "files": {
+    "b1r-bw": "f3aa1dda7a5c4160576bb40a07dfb86c94b5ec58a202db9ae8d3a8c639c4acdc",
+    "b1r-q4": "c14ca1f1152489c4054d12d0a16acb726f3f1cff125fbc5ca799e932a7e37cca",
+    "gate.py": "ec8de5432b4bfc9c4e7bbebbeced0ffeda9e58f3b446bf91d34e3a1dfeb4b2f3",
+    "guard.py": "8bca09be1a614eae79180483c4265ef057997413e4f9fb279fae28bf1f357391",
+    "PROTOCOL.md": "09a2d7dbf62ab1d4f2f76e775e9b9fd01860851fd9f6414cdefa65684a223df5",
+    "prep.py": "d95c8b66e1fe5dba4db9b695de226893b9ddd65750c84e6ec02801d2b12955cc",
+    "reference.hip": "fa29bf62664986fdd8b6f948b2b6e228fbfd31a6b383172c08730d9436623169",
+    "q4.cpp": "56ba7cac321c1e05b8404e9b5953b91c29feccd5228f46d5791baf5673e75c45",
+    "telemetry.hpp": "510002449b24e1a6c95a1577869df081468587a2d15504873268cd8b23b7c2f9",
+    "build.sh": "8429f96d48a60816be5ef5789c229593a1a07ef7d4c8735a1397880897a3c11a"
+  },
+  "B1": {
+    "EVIDENCE-MANIFEST.json": "7e2be4f416f69e20c9befb9cd17efd54d8f1144eb86c1ad5f84fad4a75401217",
+    "harness/read_bw.hip": "76faee70b59b3396759ac2a015cf436298471a4573d87dc093e83d09bac09ca7",
+    "harness/q4.cpp": "2b59d7f3257b2867e02eb5314f63eccb84362b09c355e8f7cdb4a2ccf3baa0ba",
+    "work/matched/bin/libggml-hip.so": "9cf08398e87e6820c95323e3061ca5d84455c4500d1847c29c6831a57899d78a",
+    "work/matched/bin/b1-q4": "44fe46fe448965c02fefd9032ee5d50300ea75d9d8d053c9c2f9d73d70c1eec9",
+    "work/matched/bin/b1-trace.so": "e6038c90c74cb4b16c6e12929f0e73754c5f73453a40e873aa3ee72ffde0c724",
+    "live-01/kfd-view.so": "aa05335cb86753780ba008578abbac3b0f8f481d0bce727b54d726bd37a0efb4"
+  },
+  "device_kernel_source_sha256": "ce5d6ca9cdee1a4ee81f4b6309f3c6f9f9e004fb4eea860832774a8d9f77d5c2"
+}

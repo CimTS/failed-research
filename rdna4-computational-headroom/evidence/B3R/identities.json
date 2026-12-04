@@ -1,0 +1,37 @@
+{
+  "upstream": "81a22ceb7bf3026860664cc08d8918849c7ad65d",
+  "bundle": "63ebb3d632a27b8553b8946ceaa12d04e630e758",
+  "plugin_sha256": "c30a808f095523e604aeb63844501e3aad1f47fa3cd81fca06b82dd0dad48144",
+  "inputs": {
+    "inputs": [
+      "b5b455d6dab50f36c44e8e0a610cc2d57c7c95539cd2061a2a4712ab79e585b3",
+      "027f9136d3982106ae4c4676e4cb7bc943a40ff78c48f87b22191be73a8a3816",
+      "df16ad3b0b8aaa3976704a97f84a75ef388c6a08294cf3da13e83c1c65763637",
+      "e96e1c770ad9029dca169f2988ba5a1f8e50aa52676dee9052200577d2a7b8fd",
+      "2140a7f5ca58a6ee119381c3c8b0028502f085b8a07347532d0109d4ff1b18f7",
+      "87c4d49d2f44fbb32aa24c1c876cd88dbb7905398889348fc8fbefabc1c2cedf"
+    ]
+  },
+  "reference": {
+    "reference_sha256": "af4fcdc3a61c14cd2ba05a1623c523241dbe7d1dc178e02062c23153fa92a99b",
+    "values": 13369344
+  },
+  "device_initial_state_sha256": "87c4d49d2f44fbb32aa24c1c876cd88dbb7905398889348fc8fbefabc1c2cedf",
+  "expected_output_state": {
+    "recurrent": "91f90d55093f0010ecaf12a1b120d1540919481fc4b56f8ac6d83012fa65e636",
+    "chunked": "aa1c6f0d5c09c334fa3590d979cc9fdf47ad18ea3e601d97cbee0057e230b208"
+  },
+  "batch_graphs": 16,
+  "warmup_batches": 64,
+  "scored_batches": 5,
+  "scored_orders": [
+    [
+      "recurrent",
+      "chunked"
+    ],
+    [
+      "chunked",
+      "recurrent"
+    ]
+  ]
+}

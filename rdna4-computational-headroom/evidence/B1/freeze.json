@@ -1,0 +1,86 @@
+{
+  "checkpoint": {
+    "file": "Qwen3.8-27B-Q8_0.gguf",
+    "size": 29047086048,
+    "acquisition_sha256": "a680f44a06920e5d689774823782006aa3acc8db95750323373b24139b67e348",
+    "current_stat_matches": true
+  },
+  "source_pins": {
+    "llama": {
+      "commit": "74e7f44650e264c311e777cd894e24f9847dc050",
+      "tree": "b9ab13d21d7a14929b0b7dd2ab6618f22b18ab72",
+      "licence_hashes": {
+        "LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+      }
+    },
+    "vk": {
+      "commit": "2fa203425eb4af9dfc6b03f97ef72b0b5bcb8350",
+      "tree": "9a42238df0239fa24d5681947f46766cc8105d09",
+      "licence_hashes": {
+        "LICENSE.md": "ac24e5ea920e4318e4d02c4086ae51f53cfb03feed06c18df1019e7ada1ec7bc"
+      }
+    },
+    "spirv": {
+      "commit": "b824a462d4256d720bebb40e78b9eb8f78bbb305",
+      "tree": "4f5ba6304fde3759b6e42e94f36499802c6f3bdb",
+      "licence_hashes": {
+        "LICENSE": "ea43b1de38a6f90c488800d66dec1ed671e68cda530266bc96951fb5b6307613"
+      }
+    },
+    "systems": {
+      "commit": "e1a6bc5663304b9c586b3254b8920f2981057804",
+      "tree": "fd42d9db2b49cf0e1451daec9fb1fb9870f5dd98",
+      "licence_hashes": {
+        "projects/hip/LICENSE.md": "b185aaa652b0bf066c37a0d6314ce4bf4521e4a3c9bf46edd2f6a777ac522223",
+        "projects/clr/hipamd/LICENSE.md": "b185aaa652b0bf066c37a0d6314ce4bf4521e4a3c9bf46edd2f6a777ac522223"
+      }
+    },
+    "blas": {
+      "commit": "dabb6df2b988f8eabed1e2fecefaaf4e818bc7ef",
+      "tree": "7c5998a2fc3b9da49b0ee1a218d0fe3a603a7eb6",
+      "licence_hashes": {
+        "projects/hipblas/LICENSE.md": "fec91d5fe42b9fef3e0d8088e769c113f8dd6eda614b6bc5a646feacb16c88a4",
+        "projects/rocblas/LICENSE.md": "b57f384b03b348ca6dc3694dafa3ed7e69003a910fcd9e402eca514f4d86af83",
+        "projects/hipblas-common/LICENSE.md": "b185aaa652b0bf066c37a0d6314ce4bf4521e4a3c9bf46edd2f6a777ac522223"
+      }
+    },
+    "device": {
+      "commit": "f58b06dce1f9c15707c5f808fd002e18c2accf7e",
+      "tree": "c4ae3fd4aa4201653ee6673fa8c3b710cce4170d",
+      "licence_hashes": {
+        "LICENSE.TXT": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+        "amd/device-libs/LICENSE.TXT": "a4e8e3ba6e9255928a29d3085f929de402e61413cb0c49276e16b558effa8a2a",
+        "clang/LICENSE.TXT": "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47"
+      }
+    }
+  },
+  "Q4_K": {
+    "K": 5120,
+    "M": 248320,
+    "native_block_bytes": 144,
+    "native_block_weights": 256,
+    "weight_bytes": 715161600,
+    "L3_bytes": 67108864,
+    "streaming_weight_to_L3_ratio": 10.65673828125,
+    "widths": [
+      1,
+      3,
+      5,
+      8,
+      16
+    ],
+    "small_cache_control": {
+      "K": 5120,
+      "M": 512,
+      "widths": [
+        5,
+        8
+      ],
+      "weight_bytes": 1474560
+    },
+    "rounds": "one excluded warmup plus five timed rounds; rotate order by one each round; 32 predetermined reference output rows for every column, all outputs checked finite",
+    "logical_BW": "one native weight payload / synchronized graph compute seconds; excludes prior allocation/upload and later result readback; includes kernel launches, native input conversion and synchronization",
+    "bandwidth_baseline": "same byte extent dedicated fixed coalesced read-only HIP kernel; verify checksum, report separate result writes; 1 warmup+5 checked reps before and after operators",
+    "screen": "predeclared N5 and N8, both conservative min(logical BW) / max(pre,post reference BW) >= .85, and max paired execution-time departure from N5 <= 5%. Report medians and all ranges. Pilot or reference range >10% of median, fallback, unresolved kernel identity or failed controls makes threshold inconclusive. Low utilization alone cannot identify an arithmetic limit."
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "filtered_patch_chain": [
+  {
+   "block": "0000-rdna-boosts-block-0000-foundational-iface-op-subtype.patch",
+   "sha256": "3804befbdf7422726bac27b113d418d7e4e60d52d026615818d12ee459437d61",
+   "touches": [
+    "ggml/src/ggml-cuda/gated_delta_net_chunked_bf16.cu"
+   ]
+  },
+  {
+   "block": "0005-rdna-boosts-block-0005-the-GDN-family-chunked.patch",
+   "sha256": "4a645ab160f9171f3b0d04330b4b17e7a400818b00fc69894764d66b28c55384",
+   "touches": [
+    "ggml/src/ggml-cuda/gated_delta_net_chunked.cuh",
+    "ggml/src/ggml-cuda/gated_delta_net_chunked_bf16.cu"
+   ]
+  },
+  {
+   "block": "0007-rdna-boosts-block-0007-the-small-kernels-norm.patch",
+   "sha256": "23dfc73e6544e5001b1ba4ea5b1408812b18bbbdbae49f774512a5f0c2ebfb99",
+   "touches": [
+    "ggml/src/ggml-cuda/gated_delta_net_chunked_bf16.cu"
+   ]
+  },
+  {
+   "block": "0012-rdna-boosts-block-0012-the-model-loader-graph-contex.patch",
+   "sha256": "1774eb9bbf9d8acc02bcffccb9726699c7116d871251aff0c726d5620bb20eaa",
+   "touches": [
+    "ggml/src/ggml-cuda/gated_delta_net_chunked.cuh",
+    "ggml/src/ggml-cuda/gated_delta_net_chunked_bf16.cu"
+   ]
+  },
+  {
+   "block": "0016-rdna-boosts-block-0016-the-server-prompt-admission.patch",
+   "sha256": "5c2b764a5b4db46d390c4c966f220edde72c56be902c98998e5147a7ae86d365",
+   "touches": [
+    "ggml/src/ggml-cuda/gated_delta_net_chunked_bf16.cu"
+   ]
+  }
+ ],
+ "reconstruction_matches_compiled_files": true
+}

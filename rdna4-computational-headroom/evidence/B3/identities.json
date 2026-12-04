@@ -1,0 +1,65 @@
+{
+  "upstream": [
+    "81a22ceb7bf3026860664cc08d8918849c7ad65d",
+    "b12c13b263991087c4d0c9deab12d437d1199130"
+  ],
+  "bundle": "63ebb3d632a27b8553b8946ceaa12d04e630e758",
+  "release": "v18-81a22ceb7-r416",
+  "block": "4a645ab160f9171f3b0d04330b4b17e7a400818b00fc69894764d66b28c55384",
+  "all_patch": "f60c5766d1abed1f43131793bd45c8296a3fc2f593e90d03eb824f3bc1e15ef2",
+  "B2_oracles": {
+    "512": {
+      "reference_sha256": "125fc309d9a088256fc55f9944e2d6276b9129b01b44421f0a9a0559e1bcce50",
+      "values": 3932160
+    },
+    "2048": {
+      "reference_sha256": "af4fcdc3a61c14cd2ba05a1623c523241dbe7d1dc178e02062c23153fa92a99b",
+      "values": 13369344
+    },
+    "4096": {
+      "reference_sha256": "75058eb0f6218fe07181a877eef76513148f0f11752875098e81271a842c3edd",
+      "values": 25952256
+    }
+  },
+  "stress_oracle": {
+    "reference_sha256": "b06129008a3b6e613189f49bd535f3367255abb7af12fe01459a03a98a3909c9",
+    "values": 13369344
+  },
+  "operands": {
+    "512": {
+      "inputs": [
+        "93541b06e23fb0ded11a7e8c10311d3d84e989bb13c7cd48cd177e740ca25f91",
+        "4fe934c48b0f2d52df041cb46043750a207800618bc8c50adecce0952eae5786",
+        "99cae87a239be45cbf85954c557a822973e9f013e0206f8899119e6ef1668ee6",
+        "60558b19bbd0472c2d887b0d976019955c4cd1e59c360ac0173c8b7699a65885",
+        "7bc19915a759dd3e44bc1fc48da2552fe93cc6348156117df610c5a73c2491fe",
+        "87c4d49d2f44fbb32aa24c1c876cd88dbb7905398889348fc8fbefabc1c2cedf"
+      ]
+    },
+    "2048": {
+      "inputs": [
+        "b5b455d6dab50f36c44e8e0a610cc2d57c7c95539cd2061a2a4712ab79e585b3",
+        "027f9136d3982106ae4c4676e4cb7bc943a40ff78c48f87b22191be73a8a3816",
+        "df16ad3b0b8aaa3976704a97f84a75ef388c6a08294cf3da13e83c1c65763637",
+        "e96e1c770ad9029dca169f2988ba5a1f8e50aa52676dee9052200577d2a7b8fd",
+        "2140a7f5ca58a6ee119381c3c8b0028502f085b8a07347532d0109d4ff1b18f7",
+        "87c4d49d2f44fbb32aa24c1c876cd88dbb7905398889348fc8fbefabc1c2cedf"
+      ]
+    },
+    "4096": {
+      "inputs": [
+        "a22a05b9a11aeae1be6130122741e0edce457d08643d11aa3884c06464cbb02f",
+        "9a45eae9c26ede9ccf52d427ecc68d8d464f837408f81d3caef34870d593043b",
+        "0708c2fea09f6ade0c2007a0f727cfc6e3f1e43673da1245bdc6a3d6612793b1",
+        "edc0469f8c6c0899c0cf7e85fdf9ed1b85b688bdf9a6d4566ea41abc3b38088a",
+        "6b12f52fdba49290b81ca891e837041d742151f9dc3604a78e6b662f845373cc",
+        "87c4d49d2f44fbb32aa24c1c876cd88dbb7905398889348fc8fbefabc1c2cedf"
+      ]
+    }
+  },
+  "source_workspace_requested_bytes": {
+    "512": 3145728,
+    "2048": 12582912,
+    "4096": 25165824
+  }
+}

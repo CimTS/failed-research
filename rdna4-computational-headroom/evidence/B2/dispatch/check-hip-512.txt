@@ -1,0 +1,2 @@
+B1_DISPATCH symbol=_Z20gated_delta_net_cudaILi128ELb0ELb0ELb0ELi4EEvPKfS1_S1_S1_S1_S1_PfS2_llllllllllll15HIP_vector_typeIjLj3EES4_fli15gdn_replay_args grid=48,1,8 block=32,4,1 dynamic_lds=0
+B1_DISPATCH symbol=_Z20gated_delta_net_cudaILi128ELb0ELb0ELb0ELi4EEvPKfS1_S1_S1_S1_S1_PfS2_llllllllllll15HIP_vector_typeIjLj3EES4_fli15gdn_replay_args grid=48,1,8 block=32,4,1 dynamic_lds=0

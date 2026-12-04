@@ -1,0 +1,8 @@
+{"inputs":["b5b455d6dab50f36c44e8e0a610cc2d57c7c95539cd2061a2a4712ab79e585b3","027f9136d3982106ae4c4676e4cb7bc943a40ff78c48f87b22191be73a8a3816","df16ad3b0b8aaa3976704a97f84a75ef388c6a08294cf3da13e83c1c65763637","e96e1c770ad9029dca169f2988ba5a1f8e50aa52676dee9052200577d2a7b8fd","2140a7f5ca58a6ee119381c3c8b0028502f085b8a07347532d0109d4ff1b18f7","87c4d49d2f44fbb32aa24c1c876cd88dbb7905398889348fc8fbefabc1c2cedf"]}
+{"buffer_bytes":174850048,"output_bytes":53477376,"device":"AMD Radeon RX 9070 XT"}
+{"iteration":0,"us":5337.157,"before":[695000000,772000000,42000],"after":[1627000000,772000000,42000]}
+{"output_rel_l2":0.004295233632,"output_peak_fraction":0.005458639803,"state_rel_l2":0.002730126958,"state_peak_fraction":0.003430280337,"finite":true}
+{"altered_output_rejected":true,"altered_state_rejected":true}
+{"checked_rep":0,"read_us":1335.937,"hash_us":19714.732,"sha256":"aa1c6f0d5c09c334fa3590d979cc9fdf47ad18ea3e601d97cbee0057e230b208"}
+{"iteration":1,"us":7284.442,"before":[1056000000,875000000,42000],"after":[1628000000,875000000,42000]}
+{"checked_rep":1,"read_us":1084.668,"hash_us":19653.112,"sha256":"aa1c6f0d5c09c334fa3590d979cc9fdf47ad18ea3e601d97cbee0057e230b208"}

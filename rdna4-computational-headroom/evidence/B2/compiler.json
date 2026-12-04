@@ -1,0 +1,371 @@
+{
+ "hip_dispatch": {
+  "check-hip-2048": {
+   "symbol": "_Z20gated_delta_net_cudaILi128ELb0ELb0ELb0ELi4EEvPKfS1_S1_S1_S1_S1_PfS2_llllllllllll15HIP_vector_typeIjLj3EES4_fli15gdn_replay_args",
+   "grid": "48,1,8",
+   "block": "32,4,1",
+   "dynamic_LDS_bytes": 0
+  },
+  "check-hip-4096": {
+   "symbol": "_Z20gated_delta_net_cudaILi128ELb0ELb0ELb0ELi4EEvPKfS1_S1_S1_S1_S1_PfS2_llllllllllll15HIP_vector_typeIjLj3EES4_fli15gdn_replay_args",
+   "grid": "48,1,8",
+   "block": "32,4,1",
+   "dynamic_LDS_bytes": 0
+  },
+  "check-hip-512": {
+   "symbol": "_Z20gated_delta_net_cudaILi128ELb0ELb0ELb0ELi4EEvPKfS1_S1_S1_S1_S1_PfS2_llllllllllll15HIP_vector_typeIjLj3EES4_fli15gdn_replay_args",
+   "grid": "48,1,8",
+   "block": "32,4,1",
+   "dynamic_LDS_bytes": 0
+  }
+ },
+ "hip_compiler": {
+  "vgpr_count": 75,
+  "sgpr_count": 58,
+  "wavefront_size": 32,
+  "group_segment_fixed_size": 0,
+  "private_segment_fixed_size": 0,
+  "sgpr_spill_count": 0,
+  "vgpr_spill_count": 0,
+  "static_instruction_count": 386,
+  "scratch_instructions": {},
+  "image_sha256": "c675e8d97107a79cdc6a3ec0c0b9389a519be2028943c3aa403a522db9c711ae",
+  "object_sha256": "ca026a47a81089bc25e6a1b32ceefa742f72aec791d2fea71d363d8141a902d9"
+ },
+ "vulkan": {
+  "check-vk-2048": {
+   "dispatch": [
+    "gated_delta_net_f32_cm1_bf16acc_v128 1 1 48 indirect=0"
+   ],
+   "driver_pipeline_stats": {
+    "Driver pipeline hash": {
+     "value": "207459796657122758",
+     "description": "Driver pipeline hash used by RGP"
+    },
+    "SGPRs": {
+     "value": "108",
+     "description": "Number of SGPR registers allocated per subgroup"
+    },
+    "VGPRs": {
+     "value": "96",
+     "description": "Number of VGPR registers allocated per subgroup"
+    },
+    "Spilled SGPRs": {
+     "value": "0",
+     "description": "Number of SGPR registers spilled per subgroup"
+    },
+    "Spilled VGPRs": {
+     "value": "0",
+     "description": "Number of VGPR registers spilled per subgroup"
+    },
+    "Code size": {
+     "value": "9840",
+     "description": "Code size in bytes"
+    },
+    "LDS size": {
+     "value": "37888",
+     "description": "LDS size in bytes per workgroup"
+    },
+    "Scratch size": {
+     "value": "0",
+     "description": "Private memory in bytes per subgroup"
+    },
+    "Subgroups per SIMD": {
+     "value": "16",
+     "description": "The maximum number of subgroups in flight on a SIMD unit"
+    },
+    "Combined inputs": {
+     "value": "0",
+     "description": "Number of input slots reserved for the shader (including merged stages)"
+    },
+    "Combined outputs": {
+     "value": "0",
+     "description": "Number of output slots reserved for the shader (including merged stages)"
+    },
+    "Hash": {
+     "value": "802228058",
+     "description": "CRC32 hash of code and constant data"
+    },
+    "Instructions": {
+     "value": "1824",
+     "description": "Instruction count"
+    },
+    "Copies": {
+     "value": "254",
+     "description": "Copy instructions created for pseudo-instructions"
+    },
+    "Branches": {
+     "value": "60",
+     "description": "Branch instructions"
+    },
+    "Latency": {
+     "value": "56316",
+     "description": "Issue cycles plus stall cycles"
+    },
+    "Inverse Throughput": {
+     "value": "10520",
+     "description": "Estimated busy cycles to execute one wave"
+    },
+    "VMEM Clause": {
+     "value": "30",
+     "description": "Number of VMEM clauses (includes 1-sized clauses)"
+    },
+    "SMEM Clause": {
+     "value": "22",
+     "description": "Number of SMEM clauses (includes 1-sized clauses)"
+    },
+    "Pre-Sched SGPRs": {
+     "value": "47",
+     "description": "SGPR usage before scheduling"
+    },
+    "Pre-Sched VGPRs": {
+     "value": "62",
+     "description": "VGPR usage before scheduling"
+    },
+    "VALU": {
+     "value": "769",
+     "description": "Number of VALU instructions"
+    },
+    "SALU": {
+     "value": "265",
+     "description": "Number of SALU instructions"
+    },
+    "VMEM": {
+     "value": "52",
+     "description": "Number of VMEM instructions"
+    },
+    "SMEM": {
+     "value": "29",
+     "description": "Number of SMEM instructions"
+    },
+    "VOPD": {
+     "value": "0",
+     "description": "Number of VOPD instructions"
+    }
+   }
+  },
+  "check-vk-4096": {
+   "dispatch": [
+    "gated_delta_net_f32_cm1_bf16acc_v128 1 1 48 indirect=0"
+   ],
+   "driver_pipeline_stats": {
+    "Driver pipeline hash": {
+     "value": "207459796657122758",
+     "description": "Driver pipeline hash used by RGP"
+    },
+    "SGPRs": {
+     "value": "108",
+     "description": "Number of SGPR registers allocated per subgroup"
+    },
+    "VGPRs": {
+     "value": "96",
+     "description": "Number of VGPR registers allocated per subgroup"
+    },
+    "Spilled SGPRs": {
+     "value": "0",
+     "description": "Number of SGPR registers spilled per subgroup"
+    },
+    "Spilled VGPRs": {
+     "value": "0",
+     "description": "Number of VGPR registers spilled per subgroup"
+    },
+    "Code size": {
+     "value": "9840",
+     "description": "Code size in bytes"
+    },
+    "LDS size": {
+     "value": "37888",
+     "description": "LDS size in bytes per workgroup"
+    },
+    "Scratch size": {
+     "value": "0",
+     "description": "Private memory in bytes per subgroup"
+    },
+    "Subgroups per SIMD": {
+     "value": "16",
+     "description": "The maximum number of subgroups in flight on a SIMD unit"
+    },
+    "Combined inputs": {
+     "value": "0",
+     "description": "Number of input slots reserved for the shader (including merged stages)"
+    },
+    "Combined outputs": {
+     "value": "0",
+     "description": "Number of output slots reserved for the shader (including merged stages)"
+    },
+    "Hash": {
+     "value": "802228058",
+     "description": "CRC32 hash of code and constant data"
+    },
+    "Instructions": {
+     "value": "1824",
+     "description": "Instruction count"
+    },
+    "Copies": {
+     "value": "254",
+     "description": "Copy instructions created for pseudo-instructions"
+    },
+    "Branches": {
+     "value": "60",
+     "description": "Branch instructions"
+    },
+    "Latency": {
+     "value": "56316",
+     "description": "Issue cycles plus stall cycles"
+    },
+    "Inverse Throughput": {
+     "value": "10520",
+     "description": "Estimated busy cycles to execute one wave"
+    },
+    "VMEM Clause": {
+     "value": "30",
+     "description": "Number of VMEM clauses (includes 1-sized clauses)"
+    },
+    "SMEM Clause": {
+     "value": "22",
+     "description": "Number of SMEM clauses (includes 1-sized clauses)"
+    },
+    "Pre-Sched SGPRs": {
+     "value": "47",
+     "description": "SGPR usage before scheduling"
+    },
+    "Pre-Sched VGPRs": {
+     "value": "62",
+     "description": "VGPR usage before scheduling"
+    },
+    "VALU": {
+     "value": "769",
+     "description": "Number of VALU instructions"
+    },
+    "SALU": {
+     "value": "265",
+     "description": "Number of SALU instructions"
+    },
+    "VMEM": {
+     "value": "52",
+     "description": "Number of VMEM instructions"
+    },
+    "SMEM": {
+     "value": "29",
+     "description": "Number of SMEM instructions"
+    },
+    "VOPD": {
+     "value": "0",
+     "description": "Number of VOPD instructions"
+    }
+   }
+  },
+  "check-vk-512": {
+   "dispatch": [
+    "gated_delta_net_f32_cm1_bf16acc_v128 1 1 48 indirect=0"
+   ],
+   "driver_pipeline_stats": {
+    "Driver pipeline hash": {
+     "value": "207459796657122758",
+     "description": "Driver pipeline hash used by RGP"
+    },
+    "SGPRs": {
+     "value": "108",
+     "description": "Number of SGPR registers allocated per subgroup"
+    },
+    "VGPRs": {
+     "value": "96",
+     "description": "Number of VGPR registers allocated per subgroup"
+    },
+    "Spilled SGPRs": {
+     "value": "0",
+     "description": "Number of SGPR registers spilled per subgroup"
+    },
+    "Spilled VGPRs": {
+     "value": "0",
+     "description": "Number of VGPR registers spilled per subgroup"
+    },
+    "Code size": {
+     "value": "9840",
+     "description": "Code size in bytes"
+    },
+    "LDS size": {
+     "value": "37888",
+     "description": "LDS size in bytes per workgroup"
+    },
+    "Scratch size": {
+     "value": "0",
+     "description": "Private memory in bytes per subgroup"
+    },
+    "Subgroups per SIMD": {
+     "value": "16",
+     "description": "The maximum number of subgroups in flight on a SIMD unit"
+    },
+    "Combined inputs": {
+     "value": "0",
+     "description": "Number of input slots reserved for the shader (including merged stages)"
+    },
+    "Combined outputs": {
+     "value": "0",
+     "description": "Number of output slots reserved for the shader (including merged stages)"
+    },
+    "Hash": {
+     "value": "802228058",
+     "description": "CRC32 hash of code and constant data"
+    },
+    "Instructions": {
+     "value": "1824",
+     "description": "Instruction count"
+    },
+    "Copies": {
+     "value": "254",
+     "description": "Copy instructions created for pseudo-instructions"
+    },
+    "Branches": {
+     "value": "60",
+     "description": "Branch instructions"
+    },
+    "Latency": {
+     "value": "56316",
+     "description": "Issue cycles plus stall cycles"
+    },
+    "Inverse Throughput": {
+     "value": "10520",
+     "description": "Estimated busy cycles to execute one wave"
+    },
+    "VMEM Clause": {
+     "value": "30",
+     "description": "Number of VMEM clauses (includes 1-sized clauses)"
+    },
+    "SMEM Clause": {
+     "value": "22",
+     "description": "Number of SMEM clauses (includes 1-sized clauses)"
+    },
+    "Pre-Sched SGPRs": {
+     "value": "47",
+     "description": "SGPR usage before scheduling"
+    },
+    "Pre-Sched VGPRs": {
+     "value": "62",
+     "description": "VGPR usage before scheduling"
+    },
+    "VALU": {
+     "value": "769",
+     "description": "Number of VALU instructions"
+    },
+    "SALU": {
+     "value": "265",
+     "description": "Number of SALU instructions"
+    },
+    "VMEM": {
+     "value": "52",
+     "description": "Number of VMEM instructions"
+    },
+    "SMEM": {
+     "value": "29",
+     "description": "Number of SMEM instructions"
+    },
+    "VOPD": {
+     "value": "0",
+     "description": "Number of VOPD instructions"
+    }
+   }
+  }
+ },
+ "vulkan_machine_disassembly": "not captured; driver-reported scratch and spills recorded"
+}

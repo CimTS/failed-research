@@ -1,0 +1,422 @@
+{
+  "status": "DONE",
+  "reference_stability": "PASS",
+  "original_numeric_gates": "PASS",
+  "matched_condition_admission": "INCONCLUSIVE",
+  "spending_recommendation": "SHELVE for the tested streaming workload under the original spending criteria; no general compute-bottleneck verdict",
+  "progression": {
+    "pre": {
+      "old_ms": [
+        2.2558129,
+        1.900755,
+        1.664516,
+        1.401636,
+        1.133637,
+        1.1332771
+      ],
+      "new_first_6": [
+        {
+          "rep": 0,
+          "ms": 3.3134539,
+          "mclk_MHz_before_after": [
+            456.0,
+            875.0
+          ]
+        },
+        {
+          "rep": 1,
+          "ms": 1.705117,
+          "mclk_MHz_before_after": [
+            875.0,
+            1124.0
+          ]
+        },
+        {
+          "rep": 2,
+          "ms": 1.395077,
+          "mclk_MHz_before_after": [
+            1124.0,
+            1258.0
+          ]
+        },
+        {
+          "rep": 3,
+          "ms": 1.132278,
+          "mclk_MHz_before_after": [
+            1258.0,
+            1258.0
+          ]
+        },
+        {
+          "rep": 4,
+          "ms": 1.1325181,
+          "mclk_MHz_before_after": [
+            1258.0,
+            1258.0
+          ]
+        },
+        {
+          "rep": 5,
+          "ms": 1.132038,
+          "mclk_MHz_before_after": [
+            1258.0,
+            1258.0
+          ]
+        }
+      ],
+      "last_warmup_ms": 1.132517,
+      "scored_mclk_MHz": [
+        1258.0
+      ]
+    },
+    "post": {
+      "old_ms": [
+        3.3376009,
+        1.918595,
+        1.478476,
+        1.368477,
+        1.132118,
+        1.132798
+      ],
+      "new_first_6": [
+        {
+          "rep": 0,
+          "ms": 3.265213,
+          "mclk_MHz_before_after": [
+            456.0,
+            875.0
+          ]
+        },
+        {
+          "rep": 1,
+          "ms": 1.266477,
+          "mclk_MHz_before_after": [
+            875.0,
+            1124.0
+          ]
+        },
+        {
+          "rep": 2,
+          "ms": 1.266317,
+          "mclk_MHz_before_after": [
+            1124.0,
+            1258.0
+          ]
+        },
+        {
+          "rep": 3,
+          "ms": 1.132677,
+          "mclk_MHz_before_after": [
+            1258.0,
+            1258.0
+          ]
+        },
+        {
+          "rep": 4,
+          "ms": 1.132557,
+          "mclk_MHz_before_after": [
+            1258.0,
+            1258.0
+          ]
+        },
+        {
+          "rep": 5,
+          "ms": 1.132237,
+          "mclk_MHz_before_after": [
+            1258.0,
+            1258.0
+          ]
+        }
+      ],
+      "last_warmup_ms": 1.1316381,
+      "scored_mclk_MHz": [
+        1258.0
+      ]
+    }
+  },
+  "gate": {
+    "measurements": {
+      "pre": {
+        "event_ms": {
+          "min": 1.131238,
+          "median": 1.1315171,
+          "max": 1.1329581,
+          "span_over_median": 0.0015201714583014277
+        },
+        "wall_us": {
+          "min": 1149.69,
+          "median": 1151.284,
+          "max": 1172.886,
+          "span_over_median": 0.02014793917052605
+        },
+        "event_GB_s": {
+          "min": 631.2339353061689,
+          "median": 632.0378189600493,
+          "max": 632.1937558674656,
+          "span_over_median": 0.00151861254580623
+        },
+        "warmup_first_last_event_ms": [
+          3.3134539,
+          1.132517
+        ],
+        "scored_event_ms": [
+          1.132118,
+          1.1329581,
+          1.131238,
+          1.131397,
+          1.1315171
+        ]
+      },
+      "post": {
+        "event_ms": {
+          "min": 1.131197,
+          "median": 1.131758,
+          "max": 1.131958,
+          "span_over_median": 0.0006724052315070992
+        },
+        "wall_us": {
+          "min": 1149.627,
+          "median": 1150.201,
+          "max": 1172.701,
+          "span_over_median": 0.020060841539870047
+        },
+        "event_GB_s": {
+          "min": 631.7916389123978,
+          "median": 631.9032867450462,
+          "max": 632.2166695986641,
+          "span_over_median": 0.0006726198378483118
+        },
+        "warmup_first_last_event_ms": [
+          3.265213,
+          1.1316381
+        ],
+        "scored_event_ms": [
+          1.131838,
+          1.131958,
+          1.131758,
+          1.131358,
+          1.131197
+        ]
+      },
+      "stream5": {
+        "graph_us": {
+          "min": 1210.94,
+          "median": 1214.38,
+          "max": 1267.59,
+          "span_over_median": 0.046649318994054466
+        },
+        "logical_GB_s": {
+          "min": 564.1899983433129,
+          "median": 588.9108845666101,
+          "max": 590.583843955935,
+          "span_over_median": 0.04481806382649175
+        },
+        "raw_us": [
+          1212.51,
+          1242.31,
+          1214.38,
+          1267.59,
+          1210.94
+        ]
+      },
+      "stream8": {
+        "graph_us": {
+          "min": 1227.85,
+          "median": 1230.78,
+          "max": 1259.74,
+          "span_over_median": 0.025910398284015097
+        },
+        "logical_GB_s": {
+          "min": 567.7057170527252,
+          "median": 581.0637156924877,
+          "max": 582.4502993036609,
+          "span_over_median": 0.02537515568901731
+        },
+        "raw_us": [
+          1230.78,
+          1259.56,
+          1227.85,
+          1259.74,
+          1229.03
+        ]
+      }
+    },
+    "sampled_conditions": {
+      "pre": {
+        "core_Hz": {
+          "min": 3284000000,
+          "median": 3295000000.0,
+          "max": 3302000000,
+          "span_over_median": 0.005462822458270106
+        },
+        "memory_Hz": {
+          "min": 1258000000,
+          "median": 1258000000.0,
+          "max": 1258000000,
+          "span_over_median": 0.0
+        },
+        "junction_mC": {
+          "min": 29000,
+          "median": 29000.0,
+          "max": 29000,
+          "span_over_median": 0.0
+        }
+      },
+      "post": {
+        "core_Hz": {
+          "min": 3281000000,
+          "median": 3282000000.0,
+          "max": 3298000000,
+          "span_over_median": 0.005179768433881779
+        },
+        "memory_Hz": {
+          "min": 1258000000,
+          "median": 1258000000.0,
+          "max": 1258000000,
+          "span_over_median": 0.0
+        },
+        "junction_mC": {
+          "min": 29000,
+          "median": 29000.0,
+          "max": 29000,
+          "span_over_median": 0.0
+        }
+      },
+      "stream5": {
+        "core_Hz": {
+          "min": 2701000000,
+          "median": 2754000000.0,
+          "max": 2773000000,
+          "span_over_median": 0.026143790849673203
+        },
+        "memory_Hz": {
+          "min": 1258000000,
+          "median": 1258000000.0,
+          "max": 1258000000,
+          "span_over_median": 0.0
+        },
+        "junction_mC": {
+          "min": 34000,
+          "median": 34500.0,
+          "max": 35000,
+          "span_over_median": 0.028985507246376812
+        }
+      },
+      "stream8": {
+        "core_Hz": {
+          "min": 2754000000,
+          "median": 2767000000.0,
+          "max": 2778000000,
+          "span_over_median": 0.008673653776653415
+        },
+        "memory_Hz": {
+          "min": 1258000000,
+          "median": 1258000000.0,
+          "max": 1258000000,
+          "span_over_median": 0.0
+        },
+        "junction_mC": {
+          "min": 34000,
+          "median": 34500.0,
+          "max": 35000,
+          "span_over_median": 0.028985507246376812
+        }
+      }
+    },
+    "median_condition_ranges": {
+      "core_Hz": {
+        "low": 2754000000.0,
+        "high": 3295000000.0
+      },
+      "memory_Hz": {
+        "low": 1258000000.0,
+        "high": 1258000000.0
+      },
+      "junction_mC": {
+        "low": 29000.0,
+        "high": 34500.0
+      }
+    },
+    "stable_reference": true,
+    "comparable_conditions": false,
+    "repeatable_Q4_windows": true,
+    "paired_max_departure": 0.015067916965633366,
+    "min_logical_over_max_event_BW": {
+      "5": 0.8923997507080365,
+      "8": 0.8979606903011732
+    },
+    "min_logical_over_max_wall_BW": {
+      "5": 0.9069391522495445,
+      "8": 0.9125906933176687
+    },
+    "numeric_screen_pass": true
+  },
+  "trace_matches_B1": true,
+  "model_sized_exploration": [
+    {
+      "K": 6144,
+      "M": 5120,
+      "weight_bytes": 17694720,
+      "fraction_reported_L3": 0.263671875,
+      "measured": false
+    },
+    {
+      "K": 17408,
+      "M": 5120,
+      "weight_bytes": 50135040,
+      "fraction_reported_L3": 0.7470703125,
+      "measured": false
+    }
+  ],
+  "model_load_diagnostic": {
+    "start_available_GiB": 12.407794952392578,
+    "min_available_GiB": 12.311767578125,
+    "swap_onset": [
+      {
+        "offset_s": 25.14587116241455,
+        "worker_group_swap_MiB": 31.41015625,
+        "available_GiB": 12.916393280029297
+      },
+      {
+        "offset_s": 25.353275775909424,
+        "worker_group_swap_MiB": 71.73046875,
+        "available_GiB": 12.96255111694336
+      },
+      {
+        "offset_s": 25.560787677764893,
+        "worker_group_swap_MiB": 75.078125,
+        "available_GiB": 12.97153091430664
+      },
+      {
+        "offset_s": 25.768335819244385,
+        "worker_group_swap_MiB": 82.83984375,
+        "available_GiB": 12.98757553100586
+      }
+    ],
+    "end_process_group_RSS_GiB": 6.736396789550781,
+    "end_read_GiB": 12.356204986572266,
+    "peak_device_delta_KiB": 60.0,
+    "host_swapout_MiB": 104.1484375,
+    "B1_input_hash": "9ee0d50ffe5cc85b752f0e26960157211f913ab1f83d51942fb8ad65f26dea33"
+  },
+  "resources": {
+    "gpu_occupied_s": 7.072054624557495,
+    "gpu_limit_s": 600,
+    "child_guarded_elapsed_s": 3.520915985107422,
+    "remote_guarded_cpu_s": 3.768246,
+    "remote_other_metered_cpu_s": 0.14104899999999998,
+    "local_build_cpu_s": 0.880062,
+    "target_allocated_bytes": 421888,
+    "release": {
+      "service_state_matches": true,
+      "research_processes": [],
+      "primary_vram_bytes": 59936768,
+      "primary_busy_percent": 1,
+      "second_vram_bytes": 59936768,
+      "disk_free": 100718702592
+    },
+    "accounted_CPU_s": 4.789357,
+    "elapsed_s_first_lookup_to_accounting": 312.63020491600037,
+    "local_allocated_bytes_before_summary": 368640
+  }
+}

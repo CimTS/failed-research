@@ -1,0 +1,38 @@
+{
+  "llama_revision": "74e7f44650e264c311e777cd894e24f9847dc050",
+  "binaries": {
+    "libggml-hip.so": "9cf08398e87e6820c95323e3061ca5d84455c4500d1847c29c6831a57899d78a",
+    "libggml-vulkan.so": "e23428c6f5c818454088a429e7948662aab2cea453efa56af7c2947d60d79496",
+    "libggml-base.so.1.1.1": "4f983a435c3f67165e27a478fb51d30f26d1d88604b62ea822686fe01a2f7b1f",
+    "libggml.so.1.1.1": "f48ac883108e709c7217a4fb8428d633e9cc0f1f800a0cf5d6168bf178532819",
+    "b1-trace.so": "e6038c90c74cb4b16c6e12929f0e73754c5f73453a40e873aa3ee72ffde0c724"
+  },
+  "config_sha256": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+  "model_dims": {
+    "linear_conv_kernel_dim": 4,
+    "linear_key_head_dim": 128,
+    "linear_num_key_heads": 16,
+    "linear_num_value_heads": 48,
+    "linear_value_head_dim": 128
+  },
+  "oracles": {
+    "512": {
+      "reference_sha256": "125fc309d9a088256fc55f9944e2d6276b9129b01b44421f0a9a0559e1bcce50",
+      "values": 3932160
+    },
+    "2048": {
+      "reference_sha256": "af4fcdc3a61c14cd2ba05a1623c523241dbe7d1dc178e02062c23153fa92a99b",
+      "values": 13369344
+    },
+    "4096": {
+      "reference_sha256": "75058eb0f6218fe07181a877eef76513148f0f11752875098e81271a842c3edd",
+      "values": 25952256
+    }
+  },
+  "packages": [
+    "mesa 3:26.3.1-5",
+    "vulkan-radeon 3:26.3.1-5",
+    "vulkan-icd-loader 1.4.363.0-1.1",
+    "clang 23.1.5-2"
+  ]
+}
