@@ -1,0 +1,64 @@
+[
+  {
+    "args": [
+      "sample.py"
+    ],
+    "exit": 0,
+    "user_s": 0.02545,
+    "sys_s": 0.003047,
+    "wall_s": 0.10076230599952396,
+    "peak_rss_KiB": 18016,
+    "sampled_peak_swap_KiB": 0,
+    "major_faults": 0,
+    "swaps": 0,
+    "block_inputs": 0,
+    "block_outputs": 48
+  },
+  {
+    "args": [
+      "run.py",
+      "dev"
+    ],
+    "exit": 0,
+    "user_s": 5.820415,
+    "sys_s": 0.5331009999999999,
+    "wall_s": 6.716191593999611,
+    "peak_rss_KiB": 68116,
+    "sampled_peak_swap_KiB": 0,
+    "major_faults": 1,
+    "swaps": 0,
+    "block_inputs": 170248,
+    "block_outputs": 14592
+  },
+  {
+    "args": [
+      "run.py",
+      "eval"
+    ],
+    "exit": 0,
+    "user_s": 4.680836,
+    "sys_s": 0.26303899999999997,
+    "wall_s": 5.209757266000452,
+    "peak_rss_KiB": 67836,
+    "sampled_peak_swap_KiB": 0,
+    "major_faults": 0,
+    "swaps": 0,
+    "block_inputs": 175168,
+    "block_outputs": 14552
+  },
+  {
+    "args": [
+      "decision.py"
+    ],
+    "exit": 0,
+    "user_s": 0.028218999999999998,
+    "sys_s": 0.0030009999999999998,
+    "wall_s": 0.1008793759992841,
+    "peak_rss_KiB": 24876,
+    "sampled_peak_swap_KiB": 0,
+    "major_faults": 0,
+    "swaps": 0,
+    "block_inputs": 0,
+    "block_outputs": 64
+  }
+]

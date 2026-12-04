@@ -1,0 +1,33 @@
+[
+  {
+    "args": [
+      "sample.py"
+    ],
+    "exit": 0,
+    "user_s": 0.029824999999999997,
+    "sys_s": 0.002006,
+    "wall_s": 0.10089550600059738,
+    "peak_rss_KiB": 17964,
+    "sampled_peak_swap_KiB": 0,
+    "major_faults": 0,
+    "swaps": 0,
+    "block_inputs": 0,
+    "block_outputs": 80
+  },
+  {
+    "args": [
+      "run.py",
+      "dev"
+    ],
+    "exit": 1,
+    "user_s": 0.107933,
+    "sys_s": 0.0209,
+    "wall_s": 0.20286814099927142,
+    "peak_rss_KiB": 46396,
+    "sampled_peak_swap_KiB": 0,
+    "major_faults": 16,
+    "swaps": 0,
+    "block_inputs": 49696,
+    "block_outputs": 0
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    "sampling.json": "b1cc27ac55e4e32f06aadd95441181c7933113c07d0084f18780b3ac8ab379f9",
+    "protocol.md": "8cbc7544bcbde419937228d3eb1388fcc74c7b3414c09ed64ff866389b75101d",
+    "sample.py": "5084fa92fdac45836cbf3974365db3d998a2a912331e08a0d1cbf3f36e94d5ac",
+    "run.py": "cd234e4429c68fde764217ce846c423d4134a28c773ba63a5add3f0ce87fdbf8",
+    "geometry.py": "281d9487533cdeaf182927dd2f1026c9c2960e823dcb3422ecbc7c7a44792ea8",
+    "launch.py": "fac7d03b5ff95f438706b4fcb2320a747d6ebed42381e8c54c983ea18e6c03cc",
+    "decision.py": "888da0609d07cfe61c21aa38cd351155d30c9bace14b324af877df572e0b0abe"
+  },
+  "dev_sha256": "0f508f054f09657fc7135dc36fbbfd77e22c011e80e792fad69a741a7b86cd87",
+  "median_D": {
+    "E": 0.7510120352566061,
+    "F": 0.7507113646671515
+  },
+  "candidate": "F",
+  "evaluation_payload_bytes_read": 0
+}
