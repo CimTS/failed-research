@@ -1,0 +1,7 @@
+A1 protocol frozen before any held-out tensor data was parsed.
+freeze_commit: cb04aaf215f38d38524521a9db621f54559dfd7f
+freeze_manifest: prereg/FREEZE-MANIFEST.sha256
+freeze_manifest_sha256: a0098fb0c1e5f3295757e07c1308d00d331be8fc77e49c10e541b218ed79fb5b
+frozen_at: 2026-12-05T21:27:30-07:00
+authorized_by: owner, 2026-12-05 (freeze authorization)
+held_out_scope: heldout-A only (heldout-B and heldout-C deferred)

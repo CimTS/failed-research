@@ -1,0 +1,11 @@
+[r3check] 210 tensors, 80640 R3k records, 3 workers
+[r3check] 25/210 7s
+[r3check] 50/210 13s
+[r3check] 75/210 18s
+[r3check] 100/210 25s
+[r3check] 125/210 30s
+[r3check] 150/210 34s
+[r3check] 175/210 40s
+[r3check] 200/210 47s
+[r3check] 210/210 51s
+[r3check] records 80640: counts 80640 partition 80640 dict 80640 eval 80640 within-bound 80640; max |intermediate| 193647; wall 51s, measured worker CPU 150s

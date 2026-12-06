@@ -1,0 +1,6 @@
+heldout-A-census         jobs  560  CPU        3.54 h  elapsed-sum   3.55 h  peak RSS 610 MB
+heldout-A-sched          jobs  210  CPU        9.78 h  elapsed-sum   9.80 h  peak RSS None MB
+heldout-A-L1             jobs   35  CPU        1.41 h  elapsed-sum   1.41 h  peak RSS None MB
+dev-census               jobs  565  CPU  not measured  elapsed-sum   6.21 h  peak RSS 3072 MB
+dev-sched                jobs  215  CPU  not measured  elapsed-sum   9.88 h  peak RSS None MB
+dev-L0                   jobs   35  CPU        1.39 h  elapsed-sum   1.39 h  peak RSS None MB

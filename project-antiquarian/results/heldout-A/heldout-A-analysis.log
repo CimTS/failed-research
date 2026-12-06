@@ -1,0 +1,99 @@
+IQ4_XS|A|B32         n= 96 Gp 13.42 kref 13.42 H 3.91 lost_h2 real 2.393 C2 2.372 C1 1.864 excess +0.005 [+0.002,+0.011] q99 sup 10.3/10.1 ctrl-check 0.007,0.007,0.046
+IQ4_XS|MMVQ|B32      n= 96 Gp 13.42 kref 13.42 H 3.91 lost_h2 real 2.393 C2 2.372 C1 1.864 excess +0.005 [+0.002,+0.011] q99 sup 10.3/10.1 ctrl-check 0.007,0.007,0.046
+Q4_K|A|B32           n= 97 Gp 12.06 kref 13.05 H 3.87 lost_h2 real 2.849 C2 2.826 C1 1.864 excess +0.005 [+0.002,+0.011] q99 sup 10.8/10.4 ctrl-check 0.007,0.007,0.051
+Q4_K|MMVQ|B8         n= 97 Gp 5.85 kref 6.10 H 3.87 lost_h2 real 0.177 C2 0.172 C1 0.109 excess +0.009 [+0.002,+0.026] q99 sup 10.8/10.5 ctrl-check 0.002,0.001,0.057
+Q5_K|A|B32           n=113 Gp 18.26 kref 19.25 H 4.86 lost_h2 real 0.757 C2 0.726 C1 0.480 excess +0.012 [+0.003,+0.032] q99 sup 7.2/6.8 ctrl-check 0.007,0.004,0.025
+Q5_K|MMVQ|B8         n=113 Gp 6.74 kref 6.90 H 4.86 lost_h2 real 0.048 C2 0.043 C1 0.027 excess +0.018 [+0.002,+0.053] q99 sup 7.2/6.9 ctrl-check 0.002,0.001,0.024
+Q6_K|A|B16           n=142 Gp 13.64 kref 13.89 H 5.79 lost_h2 real 0.055 C2 0.044 C1 0.029 excess +0.023 [+0.004,+0.058] q99 sup 4.0/4.0 ctrl-check 0.003,0.001,0.011
+Q6_K|MMVQ|B8         n=142 Gp 7.30 kref 7.36 H 5.79 lost_h2 real 0.014 C2 0.011 C1 0.007 excess +0.022 [+0.003,+0.059] q99 sup 4.0/4.0 ctrl-check 0.001,0.000,0.009
+Q8_0|A|B32           n=112 Gp 29.27 kref 29.45 H 7.67 lost_h2 real 0.048 C2 0.021 C1 0.008 excess +0.027 [-0.001,+0.081] q99 sup 2.0/2.0 ctrl-check 0.006,0.000,0.020
+Q8_0|MMVQ|B8         n=112 Gp 7.78 kref 7.79 H 7.67 lost_h2 real 0.006 C2 0.002 C1 0.000 excess +0.025 [-0.004,+0.078] q99 sup 2.0/2.0 ctrl-check 0.001,0.000,0.021
+IQ4_XS|A|B32       orig max 0.0099 | corrected id 1.8e-15 C2 1.8e-15 rebuild 0.0e+00/0.0e+00 | C2 z2 0.998 [0.7952877408524528, 1.193481356758956] | real z2 9.11 | C1 rel -0.0000
+IQ4_XS|MMVQ|B32    orig max 0.0099 | corrected id 1.8e-15 C2 1.8e-15 rebuild 0.0e+00/0.0e+00 | C2 z2 0.998 [0.7952877408524528, 1.193481356758956] | real z2 9.11 | C1 rel -0.0000
+Q4_K|A|B32         orig max 0.0102 | corrected id 1.8e-15 C2 1.8e-15 rebuild 0.0e+00/0.0e+00 | C2 z2 0.997 [0.7822840346982617, 1.2295811773878742] | real z2 8.12 | C1 rel -0.0000
+Q4_K|MMVQ|B8       orig max 0.0112 | corrected id 1.8e-15 C2 1.8e-15 rebuild 0.0e+00/0.0e+00 | C2 z2 0.994 [0.2795588656596853, 2.277481264808268] | real z2 11.36 | C1 rel -0.0001
+Q5_K|A|B32         orig max 0.0100 | corrected id 8.9e-16 C2 8.9e-16 rebuild 0.0e+00/0.0e+00 | C2 z2 1.000 [0.8167568895526442, 1.187093302803203] | real z2 10.74 | C1 rel +0.0000
+Q5_K|MMVQ|B8       orig max 0.0095 | corrected id 1.3e-15 C2 1.3e-15 rebuild 0.0e+00/0.0e+00 | C2 z2 1.002 [0.30806026435616174, 2.0938729248986623] | real z2 15.49 | C1 rel +0.0001
+Q6_K|A|B16         orig max 0.0093 | corrected id 4.4e-16 C2 4.4e-16 rebuild 0.0e+00/0.0e+00 | C2 z2 0.994 [0.6664108049431143, 1.5126077039389467] | real z2 1.79 | C1 rel +0.0000
+Q6_K|MMVQ|B8       orig max 0.0082 | corrected id 4.4e-16 C2 4.4e-16 rebuild 0.0e+00/0.0e+00 | C2 z2 0.985 [0.3206103820324632, 1.9532006938006816] | real z2 1.97 | C1 rel +0.0000
+Q8_0|A|B32         orig max 0.0786 | corrected id 1.7e-16 C2 1.7e-16 rebuild 0.0e+00/0.0e+00 | C2 z2 0.999 [0.8068724421649786, 1.1949713504843387] | real z2 1.37 | C1 rel +0.0001
+Q8_0|MMVQ|B8       orig max 0.0812 | corrected id 1.7e-16 C2 1.7e-16 rebuild 0.0e+00/0.0e+00 | C2 z2 0.996 [0.324106955697583, 1.8800960689173933] | real z2 1.58 | C1 rel +0.0001
+records proofs: 522240 checked, 0 failures; groups 75
+records proofs: 107520 checked, 0 failures; groups 15
+IQ4_XS|Mt64 dual-rate grouped bound c*=39 x dp4a=1.22 | R3 c*=108 x dp4a=3.37 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+IQ4_XS|Mt128 dual-rate grouped bound c*=38 x dp4a=1.18 | R3 c*=98 x dp4a=3.06 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+IQ4_XS|Mt256 dual-rate grouped bound c*=36 x dp4a=1.13 | R3 c*=83 x dp4a=2.60 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+IQ4_XS|full_range_LUT_M4096 {'k1': (True, True, 7.53), 'k2': (True, False, 0.0), 'k4': (True, True, 3.5)}
+Q4_K|Mt64 dual-rate grouped bound c*=37 x dp4a=1.17 | R3 c*=105 x dp4a=3.28 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q4_K|Mt128 dual-rate grouped bound c*=36 x dp4a=1.14 | R3 c*=94 x dp4a=2.94 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q4_K|Mt256 dual-rate grouped bound c*=35 x dp4a=1.10 | R3 c*=79 x dp4a=2.47 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q4_K|full_range_LUT_M4096 {'k1': (True, True, 7.53), 'k2': (True, False, 0.0), 'k4': (True, True, 3.5)}
+Q5_K|Mt64 dual-rate grouped bound c*=48 x dp4a=1.50 | R3 c*=117 x dp4a=3.66 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q5_K|Mt128 dual-rate grouped bound c*=46 x dp4a=1.44 | R3 c*=113 x dp4a=3.54 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q5_K|Mt256 dual-rate grouped bound c*=44 x dp4a=1.38 | R3 c*=107 x dp4a=3.34 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q5_K|full_range_LUT_M4096 {'k1': (True, True, 7.56), 'k2': (True, True, 1.5), 'k4': (True, True, 3.5)}
+Q6_K|Mt64 dual-rate grouped bound c*=54 x dp4a=1.70 | R3 c*=116 x dp4a=3.63 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q6_K|Mt128 dual-rate grouped bound c*=54 x dp4a=1.68 | R3 c*=115 x dp4a=3.59 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q6_K|Mt256 dual-rate grouped bound c*=53 x dp4a=1.66 | R3 c*=113 x dp4a=3.53 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q6_K|full_range_LUT_M4096 {'k1': (True, True, 3.56), 'k2': (True, True, 3.5), 'k4': (True, True, 1.5)}
+Q8_0|Mt64 dual-rate grouped bound c*=59 x dp4a=1.86 | R3 c*=124 x dp4a=3.87 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q8_0|Mt128 dual-rate grouped bound c*=59 x dp4a=1.85 | R3 c*=124 x dp4a=3.87 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q8_0|Mt256 dual-rate grouped bound c*=59 x dp4a=1.84 | R3 c*=124 x dp4a=3.86 | loses for all c: {'valu_grouped': True, 'valu_R3': True, 'matrix_form_grouped': True, 'matrix_form_R3': True}
+Q8_0|full_range_LUT_M4096 {'k1': (True, True, 8.0), 'k2': (True, True, 7.5), 'k4': (True, True, 3.5)}
+format|Mt        VALU grp c*  bound c*  vs dp4a MF-grp MAC   R3 c* MF-R3 best c*
+IQ4_XS|Mt64              136        78     2.45       7.58     216           888
+IQ4_XS|Mt128             131        76     2.37       6.96     196           491
+IQ4_XS|Mt256             126        72     2.27       6.14     166           298
+IQ4_XS|full_range_LUT_M4096  k1: c*=253  k2: c*=132  k4: none
+Q4_K|Mt64                110        75     2.33       7.19     210           805
+Q4_K|Mt128               105        73     2.27       6.71     188           457
+Q4_K|Mt256               101        70     2.19       6.01     158           284
+Q4_K|full_range_LUT_M4096    k1: c*=253  k2: c*=132  k4: none
+Q5_K|Mt64                151        96     3.01       6.48     234          2914
+Q5_K|Mt128               146        92     2.89       5.53     227          1503
+Q5_K|Mt256               141        88     2.75       4.42     214           804
+Q5_K|full_range_LUT_M4096    k1: c*=254  k2: c*=165  k4: none
+Q6_K|Mt64                191       109     3.40       1.58     232          8663
+Q6_K|Mt128               188       108     3.37       1.45     230          4577
+Q6_K|Mt256               186       106     3.32       1.28     226          2388
+Q6_K|full_range_LUT_M4096    k1: c*=252  k2: none  k4: none
+Q8_0|Mt64                226       119     3.72       2.18     248        107910
+Q8_0|Mt128               226       119     3.70       2.09     248         57867
+Q8_0|Mt256               225       118     3.68       1.91     247         28991
+Q8_0|full_range_LUT_M4096    k1: c*=269  k2: none  k4: none
+IQ4_XS.gguf|IQ4_XS|attn_k        S +0.156 [+0.145,+0.168] dF 1.04/6.85 adds Stot +0.039 E frozen R4/ref 0.86/2.01x  best R4/ref 0.86/2.01x
+IQ4_XS.gguf|IQ4_XS|attn_output   S +0.003 [-0.001,+0.006] dF 0.02/8.66 adds Stot +0.001 E frozen R4/ref 1.06/2.58x  best R4/ref 1.06/2.58x
+IQ4_XS.gguf|IQ4_XS|attn_q        S +0.166 [+0.155,+0.178] dF 1.13/7.03 adds Stot +0.040 E frozen R4/ref 0.90/2.11x  best R4/ref 0.90/2.11x
+IQ4_XS.gguf|IQ4_XS|ffn_down      S -0.005 [-0.008,-0.001] dF -0.04/8.64 adds Stot -0.001 E frozen R4/ref 1.06/2.58x  best R4/ref 1.06/2.58x
+IQ4_XS.gguf|IQ4_XS|ffn_gate      S -0.002 [-0.005,+0.002] dF -0.01/8.64 adds Stot -0.000 E frozen R4/ref 1.06/2.58x  best R4/ref 1.06/2.58x
+IQ4_XS.gguf|IQ4_XS|ffn_up        S -0.001 [-0.005,+0.003] dF -0.01/8.66 adds Stot -0.000 E frozen R4/ref 1.06/2.57x  best R4/ref 1.06/2.57x
+IQ4_XS.gguf|Q5_K|attn_v          S +0.058 [+0.053,+0.063] dF 0.36/6.23 adds Stot +0.011 E frozen R3k8 1.30/1.14x  best R3k8 1.30/1.14x
+Q4_K_M.gguf|Q4_K|attn_k          S +0.139 [+0.130,+0.148] dF 0.93/6.87 adds Stot +0.041 E frozen R4/plain 2.01/2.12x  best R4/plain 2.01/2.12x
+Q4_K_M.gguf|Q4_K|attn_output     S +0.000 [-0.003,+0.003] dF 0.00/8.63 adds Stot +0.000 E frozen R4/plain 2.47/2.57x  best R4/plain 2.47/2.57x
+Q4_K_M.gguf|Q4_K|attn_q          S +0.158 [+0.146,+0.169] dF 1.06/6.89 adds Stot +0.045 E frozen R4/plain 2.08/2.17x  best R4/plain 2.08/2.17x
+Q4_K_M.gguf|Q4_K|ffn_gate        S -0.002 [-0.005,+0.001] dF -0.02/8.63 adds Stot -0.001 E frozen R4/plain 2.47/2.57x  best R4/plain 2.47/2.57x
+Q4_K_M.gguf|Q4_K|ffn_up          S -0.001 [-0.004,+0.003] dF -0.00/8.63 adds Stot -0.000 E frozen R4/plain 2.46/2.56x  best R4/plain 2.46/2.56x
+Q4_K_M.gguf|Q6_K|attn_v          S +0.069 [+0.055,+0.082] dF 0.08/1.07 adds Stot +0.004 E frozen R3k8 1.09/1.16x  best R3k8 1.09/1.16x
+Q4_K_M.gguf|Q6_K|ffn_down        S -0.015 [-0.032,+0.000] dF -0.01/0.72 adds Stot -0.000 E frozen R3k8 1.26/1.16x  best R3k8 1.26/1.16x
+Q5_K_M.gguf|Q5_K|attn_k          S +0.130 [+0.121,+0.139] dF 0.68/5.37 adds Stot +0.023 E frozen R3k8 1.30/1.14x  best R4/plain 1.29/2.18x
+Q5_K_M.gguf|Q5_K|attn_output     S -0.002 [-0.007,+0.002] dF -0.01/6.22 adds Stot -0.000 E frozen R3k8 1.29/1.14x  best R3k8 1.29/1.14x
+Q5_K_M.gguf|Q5_K|attn_q          S +0.157 [+0.147,+0.168] dF 0.78/5.14 adds Stot +0.025 E frozen R3k8 1.30/1.14x  best R3k8 1.30/1.14x
+Q5_K_M.gguf|Q5_K|ffn_gate        S -0.000 [-0.005,+0.004] dF -0.00/6.25 adds Stot -0.000 E frozen R3k8 1.29/1.14x  best R3k8 1.29/1.14x
+Q5_K_M.gguf|Q5_K|ffn_up          S +0.000 [-0.005,+0.005] dF 0.00/6.28 adds Stot +0.000 E frozen R3k8 1.29/1.14x  best R3k8 1.29/1.14x
+Q5_K_M.gguf|Q6_K|attn_v          S +0.069 [+0.056,+0.082] dF 0.08/1.07 adds Stot +0.004 E frozen R3k8 1.09/1.16x  best R3k8 1.09/1.16x
+Q5_K_M.gguf|Q6_K|ffn_down        S -0.015 [-0.032,+0.000] dF -0.01/0.72 adds Stot -0.000 E frozen R3k8 1.26/1.16x  best R3k8 1.26/1.16x
+Q6_K.gguf|Q6_K|attn_k            S +0.154 [+0.132,+0.175] dF 0.13/0.87 adds Stot +0.008 E frozen R3k8 0.98/1.16x  best R3k8 0.98/1.16x
+Q6_K.gguf|Q6_K|attn_output       S +0.010 [-0.006,+0.025] dF 0.01/0.72 adds Stot +0.000 E frozen R3k8 1.26/1.16x  best R3k8 1.26/1.16x
+Q6_K.gguf|Q6_K|attn_q            S +0.207 [+0.188,+0.229] dF 0.14/0.72 adds Stot +0.009 E frozen R3k8 0.95/1.16x  best R3k8 0.95/1.16x
+Q6_K.gguf|Q6_K|attn_v            S +0.069 [+0.056,+0.083] dF 0.08/1.07 adds Stot +0.004 E frozen R3k8 1.09/1.16x  best R3k8 1.09/1.16x
+Q6_K.gguf|Q6_K|ffn_down          S -0.015 [-0.032,+0.001] dF -0.01/0.72 adds Stot -0.000 E frozen R3k8 1.26/1.16x  best R3k8 1.26/1.16x
+Q6_K.gguf|Q6_K|ffn_gate          S -0.009 [-0.024,+0.007] dF -0.01/0.71 adds Stot -0.000 E frozen R3k8 1.26/1.16x  best R3k8 1.26/1.16x
+Q6_K.gguf|Q6_K|ffn_up            S +0.003 [-0.012,+0.018] dF 0.00/0.73 adds Stot +0.000 E frozen R3k8 1.26/1.16x  best R3k8 1.26/1.16x
+Q8_0.gguf|Q8_0|attn_k            S +0.114 [+0.099,+0.129] dF 0.26/2.19 adds Stot +0.006 E frozen R3k8 7.64/1.09x  best R3k8 7.64/1.09x
+Q8_0.gguf|Q8_0|attn_output       S +0.004 [-0.005,+0.013] dF 0.01/1.28 adds Stot +0.000 E frozen R3k8 9.26/1.09x  best R3k8 9.26/1.09x
+Q8_0.gguf|Q8_0|attn_q            S +0.099 [+0.083,+0.115] dF 0.14/1.45 adds Stot +0.003 E frozen R3k8 7.44/1.09x  best R3k8 7.44/1.09x
+Q8_0.gguf|Q8_0|attn_v            S +0.062 [+0.050,+0.075] dF 0.14/2.02 adds Stot +0.003 E frozen R3k8 8.93/1.09x  best R3k8 8.93/1.09x
+Q8_0.gguf|Q8_0|ffn_down          S +0.003 [-0.007,+0.013] dF 0.00/1.31 adds Stot +0.000 E frozen R3k8 9.25/1.09x  best R3k8 9.25/1.09x
+Q8_0.gguf|Q8_0|ffn_gate          S +0.008 [-0.001,+0.017] dF 0.01/1.28 adds Stot +0.000 E frozen R3k8 9.25/1.09x  best R3k8 9.25/1.09x
+Q8_0.gguf|Q8_0|ffn_up            S +0.007 [-0.002,+0.016] dF 0.01/1.30 adds Stot +0.000 E frozen R3k8 9.25/1.09x  best R3k8 9.25/1.09x
+{'qk_S_ge_0.20_by_format': {'IQ4_XS': False, 'Q4_K': False, 'Q5_K': False, 'Q6_K': False, 'Q8_0': False}, 'n_formats_met': 0, 'S_L1_rule_transferred': False, 'note': 'formats are correlated quantizations of one trained model'}

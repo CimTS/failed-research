@@ -1,0 +1,42 @@
+{
+ "dev-sched.jsonl": {
+  "A|C1|R1+R2h+R4 (plain)|proof_ok=True": 66880,
+  "A|C1|R1+R2h+R4 (ref)|proof_ok=True": 66880,
+  "A|C1|R3k|proof_ok=False": 200640,
+  "A|C2|R1+R2h+R4 (plain)|proof_ok=True": 133760,
+  "A|C2|R1+R2h+R4 (ref)|proof_ok=True": 133760,
+  "A|C2|R3k|proof_ok=False": 401280,
+  "A|real|R1+R2h+R4 (plain)|proof_ok=True": 66880,
+  "A|real|R1+R2h+R4 (ref)|proof_ok=True": 66880,
+  "A|real|R3k|proof_ok=False": 200640,
+  "MMVQ|C1|R1+R2h+R4 (plain)|proof_ok=True": 13760,
+  "MMVQ|C1|R1+R2h+R4 (ref)|proof_ok=True": 13760,
+  "MMVQ|C1|R3k|proof_ok=False": 41280,
+  "MMVQ|C2|R1+R2h+R4 (plain)|proof_ok=True": 27520,
+  "MMVQ|C2|R1+R2h+R4 (ref)|proof_ok=True": 27520,
+  "MMVQ|C2|R3k|proof_ok=False": 82560,
+  "MMVQ|real|R1+R2h+R4 (plain)|proof_ok=True": 13760,
+  "MMVQ|real|R1+R2h+R4 (ref)|proof_ok=True": 13760,
+  "MMVQ|real|R3k|proof_ok=False": 41280
+ },
+ "heldout-A-sched.jsonl": {
+  "A|C1|R1+R2h+R4 (plain)|proof_ok=True": 65280,
+  "A|C1|R1+R2h+R4 (ref)|proof_ok=True": 65280,
+  "A|C1|R3k|proof_ok=False": 195840,
+  "A|C2|R1+R2h+R4 (plain)|proof_ok=True": 130560,
+  "A|C2|R1+R2h+R4 (ref)|proof_ok=True": 130560,
+  "A|C2|R3k|proof_ok=False": 391680,
+  "A|real|R1+R2h+R4 (plain)|proof_ok=True": 65280,
+  "A|real|R1+R2h+R4 (ref)|proof_ok=True": 65280,
+  "A|real|R3k|proof_ok=False": 195840,
+  "MMVQ|C1|R1+R2h+R4 (plain)|proof_ok=True": 13440,
+  "MMVQ|C1|R1+R2h+R4 (ref)|proof_ok=True": 13440,
+  "MMVQ|C1|R3k|proof_ok=False": 40320,
+  "MMVQ|C2|R1+R2h+R4 (plain)|proof_ok=True": 26880,
+  "MMVQ|C2|R1+R2h+R4 (ref)|proof_ok=True": 26880,
+  "MMVQ|C2|R3k|proof_ok=False": 80640,
+  "MMVQ|real|R1+R2h+R4 (plain)|proof_ok=True": 13440,
+  "MMVQ|real|R1+R2h+R4 (ref)|proof_ok=True": 13440,
+  "MMVQ|real|R3k|proof_ok=False": 40320
+ }
+}

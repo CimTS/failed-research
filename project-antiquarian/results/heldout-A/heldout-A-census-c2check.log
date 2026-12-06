@@ -1,0 +1,25 @@
+[c2check] 560 tensors, 3 workers
+[c2check] 25/560 107s
+[c2check] 50/560 202s
+[c2check] 75/560 289s
+[c2check] 100/560 382s
+[c2check] 125/560 474s
+[c2check] 150/560 563s
+[c2check] 175/560 660s
+[c2check] 200/560 755s
+[c2check] 225/560 864s
+[c2check] 250/560 943s
+[c2check] 275/560 974s
+[c2check] 300/560 1004s
+[c2check] 325/560 1036s
+[c2check] 350/560 1068s
+[c2check] 375/560 1103s
+[c2check] 400/560 1140s
+[c2check] 425/560 1159s
+[c2check] 450/560 1174s
+[c2check] 475/560 1190s
+[c2check] 500/560 1207s
+[c2check] 525/560 1225s
+[c2check] 550/560 1245s
+[c2check] 560/560 1253s
+[c2check] wall 1253s cpu 58s

@@ -1,0 +1,26 @@
+[c2check] 565 tensors, 3 workers
+[c2check] 25/565 200s
+[c2check] 50/565 340s
+[c2check] 75/565 457s
+[c2check] 100/565 571s
+[c2check] 125/565 669s
+[c2check] 150/565 765s
+[c2check] 175/565 855s
+[c2check] 200/565 949s
+[c2check] 225/565 1063s
+[c2check] 250/565 1153s
+[c2check] 275/565 1186s
+[c2check] 300/565 1215s
+[c2check] 325/565 1247s
+[c2check] 350/565 1279s
+[c2check] 375/565 1311s
+[c2check] 400/565 1351s
+[c2check] 425/565 1374s
+[c2check] 450/565 1390s
+[c2check] 475/565 1404s
+[c2check] 500/565 1423s
+[c2check] 525/565 1439s
+[c2check] 550/565 1459s
+[c2check] 565/565 1471s
+[c2check] wall 1471s cpu 61s
+nice -n 10 python3 -I ../src/census_c2_check.py dev-census.jsonl  3  61.11s user 0.24s system 4% cpu 25:31.80 total

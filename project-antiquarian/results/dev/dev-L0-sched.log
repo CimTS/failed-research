@@ -1,0 +1,38 @@
+[layer0] 35 tensors, 5 workers
+[layer0] 1/35 43s
+[layer0] 2/35 43s
+[layer0] 3/35 85s
+[layer0] 4/35 86s
+[layer0] 5/35 97s
+[layer0] 6/35 97s
+[layer0] 7/35 97s
+[layer0] 8/35 139s
+[layer0] 9/35 214s
+[layer0] 10/35 216s
+[layer0] 11/35 433s
+[layer0] 12/35 433s
+[layer0] 13/35 478s
+[layer0] 14/35 503s
+[layer0] 15/35 530s
+[layer0] 16/35 556s
+[layer0] 17/35 556s
+[layer0] 18/35 556s
+[layer0] 19/35 558s
+[layer0] 20/35 574s
+[layer0] 21/35 587s
+[layer0] 22/35 587s
+[layer0] 23/35 597s
+[layer0] 24/35 618s
+[layer0] 25/35 680s
+[layer0] 26/35 706s
+[layer0] 27/35 736s
+[layer0] 28/35 760s
+[layer0] 29/35 763s
+[layer0] 30/35 911s
+[layer0] 31/35 914s
+[layer0] 32/35 961s
+[layer0] 33/35 1008s
+[layer0] 34/35 1033s
+[layer0] 35/35 1099s
+[layer0] done: wall 1099s
+nice -n 10 python3 -I ../src/explore_layer0.py dev-L0-sched.jsonl 5  2.63s user 0.17s system 0% cpu 18:19.01 total

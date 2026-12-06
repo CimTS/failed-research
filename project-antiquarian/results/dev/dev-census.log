@@ -1,0 +1,905 @@
+[census] 1/565 tensors  155s
+[census] 2/565 tensors  156s
+[census] 3/565 tensors  157s
+[census] 4/565 tensors  160s
+[census] 5/565 tensors  161s
+[census] 6/565 tensors  163s
+[census] 7/565 tensors  166s
+[census] 8/565 tensors  170s
+[census] 9/565 tensors  312s
+[census] 10/565 tensors  313s
+[census] 11/565 tensors  316s
+[census] 12/565 tensors  318s
+[census] 13/565 tensors  325s
+[census] 14/565 tensors  325s
+[census] 15/565 tensors  327s
+[census] 16/565 tensors  340s
+[census] 17/565 tensors  463s
+[census] 18/565 tensors  468s
+[census] 19/565 tensors  471s
+[census] 20/565 tensors  471s
+[census] 21/565 tensors  477s
+[census] 22/565 tensors  478s
+[census] 23/565 tensors  486s
+[census] 24/565 tensors  493s
+[census] 25/565 tensors  615s
+[census] 26/565 tensors  622s
+[census] 27/565 tensors  625s
+[census] 28/565 tensors  625s
+[census] 29/565 tensors  625s
+[census] 30/565 tensors  632s
+[census] 31/565 tensors  646s
+[census] 32/565 tensors  646s
+[census] 33/565 tensors  764s
+[census] 34/565 tensors  775s
+[census] 35/565 tensors  776s
+[census] 36/565 tensors  782s
+[census] 37/565 tensors  784s
+[census] 38/565 tensors  785s
+[census] 39/565 tensors  799s
+[census] 40/565 tensors  800s
+[census] 41/565 tensors  913s
+[census] 42/565 tensors  919s
+[census] 43/565 tensors  927s
+[census] 44/565 tensors  931s
+[census] 45/565 tensors  937s
+[census] 46/565 tensors  943s
+[census] 47/565 tensors  948s
+[census] 48/565 tensors  951s
+[census] 49/565 tensors  1065s
+[census] 50/565 tensors  1070s
+[census] 51/565 tensors  1071s
+[census] 52/565 tensors  1078s
+[census] 53/565 tensors  1081s
+[census] 54/565 tensors  1091s
+[census] 55/565 tensors  1095s
+[census] 56/565 tensors  1097s
+[census] 57/565 tensors  1216s
+[census] 58/565 tensors  1216s
+[census] 59/565 tensors  1217s
+[census] 60/565 tensors  1225s
+[census] 61/565 tensors  1233s
+[census] 62/565 tensors  1235s
+[census] 63/565 tensors  1239s
+[census] 64/565 tensors  1245s
+[census] 65/565 tensors  1361s
+[census] 66/565 tensors  1366s
+[census] 67/565 tensors  1368s
+[census] 68/565 tensors  1372s
+[census] 69/565 tensors  1381s
+[census] 70/565 tensors  1384s
+[census] 71/565 tensors  1388s
+[census] 72/565 tensors  1390s
+[census] 73/565 tensors  1518s
+[census] 74/565 tensors  1524s
+[census] 75/565 tensors  1525s
+[census] 76/565 tensors  1538s
+[census] 77/565 tensors  1541s
+[census] 78/565 tensors  1542s
+[census] 79/565 tensors  1545s
+[census] 80/565 tensors  1546s
+[census] 81/565 tensors  1664s
+[census] 82/565 tensors  1670s
+[census] 83/565 tensors  1674s
+[census] 84/565 tensors  1683s
+[census] 85/565 tensors  1685s
+[census] 86/565 tensors  1691s
+[census] 87/565 tensors  1692s
+[census] 88/565 tensors  1694s
+Process ForkServerPoolWorker-19:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkServerPoolWorker-18:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkServerPoolWorker-17:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkServerPoolWorker-20:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkServerPoolWorker-21:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkServerPoolWorker-22:
+Process ForkServerPoolWorker-23:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkServerPoolWorker-24:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 449, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-2mvejyjb', '/mp-4p6ow__l', '/mp-3fqx79kk', '/mp-tdkrcfz4', '/mp-t3cy17rr', '/mp-k0e0lbi4'}
+  warnings.warn(
+[run] census dev with 4 workers
+[census] resume: 88 tensors already complete, 477 to run
+[census] 1/477 tensors  43s
+[census] 2/477 tensors  43s
+[census] 3/477 tensors  43s
+[census] 4/477 tensors  47s
+[census] 5/477 tensors  86s
+[census] 6/477 tensors  87s
+[census] 7/477 tensors  89s
+[census] 8/477 tensors  90s
+[census] 9/477 tensors  127s
+[census] 10/477 tensors  128s
+[census] 11/477 tensors  129s
+[census] 12/477 tensors  133s
+[census] 13/477 tensors  166s
+[census] 14/477 tensors  167s
+[census] 15/477 tensors  171s
+[census] 16/477 tensors  174s
+[census] 17/477 tensors  208s
+[census] 18/477 tensors  211s
+[census] 19/477 tensors  212s
+[census] 20/477 tensors  220s
+[census] 21/477 tensors  247s
+[census] 22/477 tensors  251s
+[census] 23/477 tensors  258s
+[census] 24/477 tensors  259s
+[census] 25/477 tensors  287s
+[census] 26/477 tensors  297s
+[census] 27/477 tensors  298s
+[census] 28/477 tensors  305s
+[census] 29/477 tensors  327s
+[census] 30/477 tensors  336s
+[census] 31/477 tensors  343s
+[census] 32/477 tensors  343s
+[census] 33/477 tensors  373s
+[census] 34/477 tensors  377s
+[census] 35/477 tensors  382s
+[census] 36/477 tensors  389s
+[census] 37/477 tensors  411s
+[census] 38/477 tensors  416s
+[census] 39/477 tensors  428s
+[census] 40/477 tensors  428s
+[census] 41/477 tensors  450s
+[census] 42/477 tensors  462s
+[census] 43/477 tensors  467s
+[census] 44/477 tensors  467s
+[census] 45/477 tensors  497s
+[census] 46/477 tensors  501s
+[census] 47/477 tensors  506s
+[census] 48/477 tensors  513s
+[census] 49/477 tensors  537s
+[census] 50/477 tensors  541s
+[census] 51/477 tensors  553s
+[census] 52/477 tensors  553s
+[census] 53/477 tensors  577s
+[census] 54/477 tensors  587s
+[census] 55/477 tensors  591s
+[census] 56/477 tensors  592s
+[census] 57/477 tensors  622s
+[census] 58/477 tensors  625s
+[census] 59/477 tensors  629s
+[census] 60/477 tensors  630s
+[census] 61/477 tensors  659s
+[census] 62/477 tensors  665s
+[census] 63/477 tensors  667s
+[census] 64/477 tensors  670s
+[census] 65/477 tensors  703s
+[census] 66/477 tensors  703s
+[census] 67/477 tensors  705s
+[census] 68/477 tensors  716s
+[census] 69/477 tensors  740s
+[census] 70/477 tensors  740s
+[census] 71/477 tensors  748s
+[census] 72/477 tensors  753s
+[census] 73/477 tensors  778s
+[census] 74/477 tensors  784s
+[census] 75/477 tensors  791s
+[census] 76/477 tensors  795s
+[census] 77/477 tensors  815s
+[census] 78/477 tensors  828s
+[census] 79/477 tensors  828s
+[census] 80/477 tensors  832s
+[census] 81/477 tensors  859s
+[census] 82/477 tensors  866s
+[census] 83/477 tensors  866s
+[census] 84/477 tensors  877s
+[census] 85/477 tensors  896s
+[census] 86/477 tensors  903s
+[census] 87/477 tensors  910s
+[census] 88/477 tensors  914s
+[census] 89/477 tensors  933s
+[census] 90/477 tensors  946s
+[census] 91/477 tensors  947s
+[census] 92/477 tensors  951s
+[census] 93/477 tensors  979s
+[census] 94/477 tensors  984s
+[census] 95/477 tensors  984s
+[census] 96/477 tensors  995s
+[census] 97/477 tensors  1016s
+[census] 98/477 tensors  1021s
+[census] 99/477 tensors  1030s
+[census] 100/477 tensors  1032s
+[census] 101/477 tensors  1053s
+[census] 102/477 tensors  1066s
+[census] 103/477 tensors  1067s
+[census] 104/477 tensors  1069s
+[census] 105/477 tensors  1093s
+[census] 106/477 tensors  1097s
+[census] 107/477 tensors  1099s
+[census] 108/477 tensors  1101s
+[census] 109/477 tensors  1124s
+[census] 110/477 tensors  1130s
+[census] 111/477 tensors  1132s
+[census] 112/477 tensors  1138s
+[census] 113/477 tensors  1162s
+[census] 114/477 tensors  1164s
+[census] 115/477 tensors  1167s
+[census] 116/477 tensors  1180s
+[census] 117/477 tensors  1194s
+[census] 118/477 tensors  1196s
+[census] 119/477 tensors  1207s
+[census] 120/477 tensors  1211s
+[census] 121/477 tensors  1226s
+[census] 122/477 tensors  1237s
+[census] 123/477 tensors  1243s
+[census] 124/477 tensors  1249s
+[census] 125/477 tensors  1258s
+[census] 126/477 tensors  1274s
+[census] 127/477 tensors  1279s
+[census] 128/477 tensors  1281s
+[census] 129/477 tensors  1300s
+[census] 130/477 tensors  1306s
+[census] 131/477 tensors  1311s
+[census] 132/477 tensors  1322s
+[census] 133/477 tensors  1331s
+[census] 134/477 tensors  1338s
+[census] 135/477 tensors  1352s
+[census] 136/477 tensors  1354s
+[census] 137/477 tensors  1363s
+[census] 138/477 tensors  1379s
+[census] 139/477 tensors  1384s
+[census] 140/477 tensors  1385s
+[census] 141/477 tensors  1404s
+[census] 142/477 tensors  1411s
+[census] 143/477 tensors  1415s
+[census] 144/477 tensors  1426s
+[census] 145/477 tensors  1435s
+[census] 146/477 tensors  1443s
+[census] 147/477 tensors  1457s
+[census] 148/477 tensors  1458s
+[census] 149/477 tensors  1467s
+[census] 150/477 tensors  1471s
+[census] 151/477 tensors  1484s
+[census] 152/477 tensors  1484s
+[census] 153/477 tensors  1488s
+[census] 154/477 tensors  1488s
+[census] 155/477 tensors  1489s
+[census] 156/477 tensors  1492s
+[census] 157/477 tensors  1496s
+[census] 158/477 tensors  1496s
+[census] 159/477 tensors  1500s
+[census] 160/477 tensors  1500s
+[census] 161/477 tensors  1501s
+[census] 162/477 tensors  1504s
+[census] 163/477 tensors  1505s
+[census] 164/477 tensors  1508s
+[census] 165/477 tensors  1512s
+[census] 166/477 tensors  1513s
+[census] 167/477 tensors  1516s
+[census] 168/477 tensors  1517s
+[census] 169/477 tensors  1518s
+[census] 170/477 tensors  1521s
+[census] 171/477 tensors  1522s
+[census] 172/477 tensors  1525s
+[census] 173/477 tensors  1529s
+[census] 174/477 tensors  1529s
+[census] 175/477 tensors  1533s
+[census] 176/477 tensors  1534s
+[census] 177/477 tensors  1535s
+[census] 178/477 tensors  1538s
+[census] 179/477 tensors  1539s
+[census] 180/477 tensors  1542s
+[census] 181/477 tensors  1546s
+[census] 182/477 tensors  1546s
+[census] 183/477 tensors  1550s
+[census] 184/477 tensors  1550s
+[census] 185/477 tensors  1551s
+[census] 186/477 tensors  1555s
+[census] 187/477 tensors  1556s
+[census] 188/477 tensors  1559s
+[census] 189/477 tensors  1562s
+[census] 190/477 tensors  1563s
+[census] 191/477 tensors  1566s
+[census] 192/477 tensors  1567s
+[census] 193/477 tensors  1568s
+[census] 194/477 tensors  1571s
+[census] 195/477 tensors  1572s
+[census] 196/477 tensors  1575s
+[census] 197/477 tensors  1579s
+[census] 198/477 tensors  1580s
+[census] 199/477 tensors  1584s
+[census] 200/477 tensors  1584s
+[census] 201/477 tensors  1585s
+[census] 202/477 tensors  1589s
+[census] 203/477 tensors  1593s
+[census] 204/477 tensors  1596s
+[census] 205/477 tensors  1596s
+[census] 206/477 tensors  1601s
+[census] 207/477 tensors  1605s
+[census] 208/477 tensors  1606s
+[census] 209/477 tensors  1609s
+[census] 210/477 tensors  1613s
+[census] 211/477 tensors  1617s
+[census] 212/477 tensors  1618s
+[census] 213/477 tensors  1619s
+[census] 214/477 tensors  1623s
+[census] 215/477 tensors  1626s
+[census] 216/477 tensors  1630s
+[census] 217/477 tensors  1630s
+[census] 218/477 tensors  1634s
+[census] 219/477 tensors  1637s
+[census] 220/477 tensors  1638s
+[census] 221/477 tensors  1642s
+[census] 222/477 tensors  1645s
+[census] 223/477 tensors  1649s
+[census] 224/477 tensors  1649s
+[census] 225/477 tensors  1651s
+[census] 226/477 tensors  1654s
+[census] 227/477 tensors  1657s
+[census] 228/477 tensors  1661s
+[census] 229/477 tensors  1661s
+[census] 230/477 tensors  1665s
+[census] 231/477 tensors  1668s
+[census] 232/477 tensors  1670s
+[census] 233/477 tensors  1670s
+[census] 234/477 tensors  1673s
+[census] 235/477 tensors  1673s
+[census] 236/477 tensors  1676s
+[census] 237/477 tensors  1681s
+[census] 238/477 tensors  1682s
+[census] 239/477 tensors  1684s
+[census] 240/477 tensors  1685s
+[census] 241/477 tensors  1685s
+[census] 242/477 tensors  1689s
+[census] 243/477 tensors  1689s
+[census] 244/477 tensors  1692s
+[census] 245/477 tensors  1696s
+[census] 246/477 tensors  1698s
+[census] 247/477 tensors  1700s
+[census] 248/477 tensors  1701s
+[census] 249/477 tensors  1701s
+[census] 250/477 tensors  1704s
+[census] 251/477 tensors  1705s
+[census] 252/477 tensors  1708s
+[census] 253/477 tensors  1712s
+[census] 254/477 tensors  1713s
+[census] 255/477 tensors  1716s
+[census] 256/477 tensors  1717s
+[census] 257/477 tensors  1717s
+[census] 258/477 tensors  1720s
+[census] 259/477 tensors  1720s
+[census] 260/477 tensors  1724s
+[census] 261/477 tensors  1728s
+[census] 262/477 tensors  1729s
+[census] 263/477 tensors  1732s
+[census] 264/477 tensors  1733s
+[census] 265/477 tensors  1735s
+[census] 266/477 tensors  1736s
+[census] 267/477 tensors  1739s
+[census] 268/477 tensors  1743s
+[census] 269/477 tensors  1745s
+[census] 270/477 tensors  1747s
+[census] 271/477 tensors  1751s
+[census] 272/477 tensors  1754s
+[census] 273/477 tensors  1755s
+[census] 274/477 tensors  1757s
+[census] 275/477 tensors  1761s
+[census] 276/477 tensors  1764s
+[census] 277/477 tensors  1767s
+[census] 278/477 tensors  1767s
+[census] 279/477 tensors  1771s
+[census] 280/477 tensors  1774s
+[census] 281/477 tensors  1776s
+[census] 282/477 tensors  1779s
+[census] 283/477 tensors  1783s
+[census] 284/477 tensors  1786s
+[census] 285/477 tensors  1786s
+[census] 286/477 tensors  1787s
+[census] 287/477 tensors  1791s
+[census] 288/477 tensors  1795s
+[census] 289/477 tensors  1798s
+[census] 290/477 tensors  1798s
+[census] 291/477 tensors  1802s
+[census] 292/477 tensors  1806s
+[census] 293/477 tensors  1806s
+[census] 294/477 tensors  1810s
+[census] 295/477 tensors  1814s
+[census] 296/477 tensors  1817s
+[census] 297/477 tensors  1818s
+[census] 298/477 tensors  1818s
+[census] 299/477 tensors  1822s
+[census] 300/477 tensors  1823s
+[census] 301/477 tensors  1826s
+[census] 302/477 tensors  1830s
+[census] 303/477 tensors  1830s
+[census] 304/477 tensors  1833s
+[census] 305/477 tensors  1834s
+[census] 306/477 tensors  1835s
+[census] 307/477 tensors  1838s
+[census] 308/477 tensors  1838s
+[census] 309/477 tensors  1842s
+[census] 310/477 tensors  1845s
+[census] 311/477 tensors  1846s
+[census] 312/477 tensors  1849s
+[census] 313/477 tensors  1850s
+[census] 314/477 tensors  1850s
+[census] 315/477 tensors  1854s
+[census] 316/477 tensors  1854s
+[census] 317/477 tensors  1858s
+[census] 318/477 tensors  1861s
+[census] 319/477 tensors  1862s
+[census] 320/477 tensors  1865s
+[census] 321/477 tensors  1866s
+[census] 322/477 tensors  1866s
+[census] 323/477 tensors  1870s
+[census] 324/477 tensors  1870s
+[census] 325/477 tensors  1874s
+[census] 326/477 tensors  1877s
+[census] 327/477 tensors  1878s
+[census] 328/477 tensors  1881s
+[census] 329/477 tensors  1883s
+[census] 330/477 tensors  1885s
+[census] 331/477 tensors  1886s
+[census] 332/477 tensors  1890s
+[census] 333/477 tensors  1893s
+[census] 334/477 tensors  1894s
+[census] 335/477 tensors  1897s
+[census] 336/477 tensors  1901s
+[census] 337/477 tensors  1905s
+[census] 338/477 tensors  1905s
+[census] 339/477 tensors  1906s
+[census] 340/477 tensors  1910s
+[census] 341/477 tensors  1914s
+[census] 342/477 tensors  1917s
+[census] 343/477 tensors  1917s
+[census] 344/477 tensors  1921s
+[census] 345/477 tensors  1925s
+[census] 346/477 tensors  1926s
+[census] 347/477 tensors  1929s
+[census] 348/477 tensors  1932s
+[census] 349/477 tensors  1936s
+[census] 350/477 tensors  1936s
+[census] 351/477 tensors  1937s
+[census] 352/477 tensors  1940s
+[census] 353/477 tensors  1944s
+[census] 354/477 tensors  1947s
+[census] 355/477 tensors  1948s
+[census] 356/477 tensors  1951s
+[census] 357/477 tensors  1955s
+[census] 358/477 tensors  1955s
+[census] 359/477 tensors  1959s
+[census] 360/477 tensors  1963s
+[census] 361/477 tensors  1966s
+[census] 362/477 tensors  1966s
+[census] 363/477 tensors  1966s
+[census] 364/477 tensors  1970s
+[census] 365/477 tensors  1972s
+[census] 366/477 tensors  1974s
+[census] 367/477 tensors  1978s
+[census] 368/477 tensors  1978s
+[census] 369/477 tensors  1981s
+[census] 370/477 tensors  1982s
+[census] 371/477 tensors  1983s
+[census] 372/477 tensors  1986s
+[census] 373/477 tensors  1986s
+[census] 374/477 tensors  1990s
+[census] 375/477 tensors  1993s
+[census] 376/477 tensors  1993s
+[census] 377/477 tensors  1997s
+[census] 378/477 tensors  1997s
+[census] 379/477 tensors  1998s
+[census] 380/477 tensors  2001s
+[census] 381/477 tensors  2002s
+[census] 382/477 tensors  2005s
+[census] 383/477 tensors  2008s
+[census] 384/477 tensors  2009s
+[census] 385/477 tensors  2012s
+[census] 386/477 tensors  2013s
+[census] 387/477 tensors  2013s
+[census] 388/477 tensors  2017s
+[census] 389/477 tensors  2017s
+[census] 390/477 tensors  2021s
+[census] 391/477 tensors  2023s
+[census] 392/477 tensors  2024s
+[census] 393/477 tensors  2027s
+[census] 394/477 tensors  2029s
+[census] 395/477 tensors  2031s
+[census] 396/477 tensors  2032s
+[census] 397/477 tensors  2036s
+[census] 398/477 tensors  2040s
+[census] 399/477 tensors  2040s
+[census] 400/477 tensors  2043s
+[census] 401/477 tensors  2047s
+[census] 402/477 tensors  2051s
+[census] 403/477 tensors  2051s
+[census] 404/477 tensors  2052s
+[census] 405/477 tensors  2055s
+[census] 406/477 tensors  2059s
+[census] 407/477 tensors  2062s
+[census] 408/477 tensors  2063s
+[census] 409/477 tensors  2066s
+[census] 410/477 tensors  2070s
+[census] 411/477 tensors  2071s
+[census] 412/477 tensors  2074s
+[census] 413/477 tensors  2078s
+[census] 414/477 tensors  2081s
+[census] 415/477 tensors  2081s
+[census] 416/477 tensors  2082s
+[census] 417/477 tensors  2086s
+[census] 418/477 tensors  2091s
+[census] 419/477 tensors  2091s
+[census] 420/477 tensors  2092s
+[census] 421/477 tensors  2096s
+[census] 422/477 tensors  2100s
+[census] 423/477 tensors  2101s
+[census] 424/477 tensors  2101s
+[census] 425/477 tensors  2105s
+[census] 426/477 tensors  2109s
+[census] 427/477 tensors  2111s
+[census] 428/477 tensors  2112s
+[census] 429/477 tensors  2116s
+[census] 430/477 tensors  2119s
+[census] 431/477 tensors  2120s
+[census] 432/477 tensors  2120s
+[census] 433/477 tensors  2122s
+[census] 434/477 tensors  2124s
+[census] 435/477 tensors  2126s
+[census] 436/477 tensors  2130s
+[census] 437/477 tensors  2131s
+[census] 438/477 tensors  2134s
+[census] 439/477 tensors  2135s
+[census] 440/477 tensors  2136s
+[census] 441/477 tensors  2137s
+[census] 442/477 tensors  2140s
+[census] 443/477 tensors  2141s
+[census] 444/477 tensors  2145s
+[census] 445/477 tensors  2146s
+[census] 446/477 tensors  2149s
+[census] 447/477 tensors  2151s
+[census] 448/477 tensors  2151s
+[census] 449/477 tensors  2152s
+[census] 450/477 tensors  2155s
+[census] 451/477 tensors  2157s
+[census] 452/477 tensors  2160s
+[census] 453/477 tensors  2161s
+[census] 454/477 tensors  2164s
+[census] 455/477 tensors  2166s
+[census] 456/477 tensors  2166s
+[census] 457/477 tensors  2167s
+[census] 458/477 tensors  2170s
+[census] 459/477 tensors  2174s
+[census] 460/477 tensors  2175s
+[census] 461/477 tensors  2177s
+[census] 462/477 tensors  2181s
+[census] 463/477 tensors  2185s
+[census] 464/477 tensors  2185s
+[census] 465/477 tensors  2186s
+[census] 466/477 tensors  2190s
+[census] 467/477 tensors  2194s
+[census] 468/477 tensors  2196s
+[census] 469/477 tensors  2196s
+[census] 470/477 tensors  2200s
+[census] 471/477 tensors  2204s
+[census] 472/477 tensors  2205s
+[census] 473/477 tensors  2207s
+[census] 474/477 tensors  2211s
+[census] 475/477 tensors  2215s
+[census] 476/477 tensors  2215s
+[census] 477/477 tensors  2253s

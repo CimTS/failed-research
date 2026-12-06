@@ -1,0 +1,31 @@
+{
+ "note": "Identities of private originals. Public files are derived copies; see ../source-inventory.tsv for original and public digests.",
+ "private_git": {
+  "freeze_commit": "cb04aaf215f38d38524521a9db621f54559dfd7f",
+  "archival_commit": "eb6b84bfb772da293ea55cf9eb57150f0fc8d8d3",
+  "archival_tag": "a1-r1-sealed",
+  "archival_tag_object": "ec43b1fe5f1a22d8330ca9c7bd4e7949bf25c7a0"
+ },
+ "freeze_manifest_sha256": "a0098fb0c1e5f3295757e07c1308d00d331be8fc77e49c10e541b218ed79fb5b",
+ "freeze_marker_sha256": "d6bfa62bfa21a3f2ab7e79bbc7f5d869c429f3da682a27520ab47abcbecdbc34",
+ "original_final_report_sha256": "c903fd5f52578a0a72cd5521d126f5292f547881379c50073f80388b79dd2fe9",
+ "r1_package_manifest_sha256": "364f9354422724e1d53fdec98f852882c441e9747c85f2f10d9c5766f81f4f09",
+ "r1_seal_sha256": "66640911df41e9cef983a210e5e8ecb973bc121db5a6ea0428bef6b9a479d1d5",
+ "r1_corrected_report_sha256": "b8f41ba28f110e4b62a7e1e7deadc65e467d2bdcca7c9ddb1632aa9a5ac16d9b",
+ "r1_1_errata_sha256": "5a61b5f06a3c4bf9d3386411a4d395d03a1651ddd27d80b6a26b41fc288feac8",
+ "r1_1_manifest_sha256": "c9d3892c7e4cf42dee20f07e954785b13f80cd95687e1c1c39571a04b2cb6dd9",
+ "r1_2_errata_sha256": "272f77bc3c9726e0fb7b153a799f87cb361a1e532c00c87dfc3e480d758efe65",
+ "r1_2_manifest_sha256": "91e2a4f5de530737ee729319f0a0e7959b1ce664a203791b70ddf40e142891db",
+ "r1_2_status": "private, not committed to the archive at the time of this publication candidate",
+ "final_review_sha256": "250b981d7462e52c61acc32ccb182d00469184f813910a05edf38a06d7f7ac93",
+ "r1_re_review_sha256": "af0a81bdb5742f5c2bb35722ad426d4f899a6476e1f9b940a1db1b643e151bb4",
+ "private_documents_not_published": [
+  "A1-FINAL-REPORT.md",
+  "review-r1/A1-FINAL-REPORT-r1.md",
+  "review-r1/ERRATA-AND-RESOLUTION.md",
+  "review-r1/SUPPLEMENTARY-STATISTICS.md",
+  "review-r1.1/ERRATA-r1.1.md",
+  "review-r1.2/ERRATA-r1.2.md",
+  "the two review reports"
+ ]
+}

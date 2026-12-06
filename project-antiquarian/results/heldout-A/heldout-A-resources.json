@@ -1,0 +1,44 @@
+{
+ "heldout-A-census": {
+  "jobs": 560,
+  "cpu_seconds_measured": 12751.41,
+  "jobs_with_measured_cpu": 560,
+  "elapsed_seconds_summed": 12780.27,
+  "peak_rss_mb": 610
+ },
+ "heldout-A-sched": {
+  "jobs": 210,
+  "cpu_seconds_measured": 35223.22,
+  "jobs_with_measured_cpu": 210,
+  "elapsed_seconds_summed": 35286.82,
+  "peak_rss_mb": null
+ },
+ "heldout-A-L1": {
+  "jobs": 35,
+  "cpu_seconds_measured": 5067.99,
+  "jobs_with_measured_cpu": 35,
+  "elapsed_seconds_summed": 5076.44,
+  "peak_rss_mb": null
+ },
+ "dev-census": {
+  "jobs": 565,
+  "cpu_seconds_measured": null,
+  "jobs_with_measured_cpu": 0,
+  "elapsed_seconds_summed": 22342.12,
+  "peak_rss_mb": 3072
+ },
+ "dev-sched": {
+  "jobs": 215,
+  "cpu_seconds_measured": null,
+  "jobs_with_measured_cpu": 0,
+  "elapsed_seconds_summed": 35575.22,
+  "peak_rss_mb": null
+ },
+ "dev-L0": {
+  "jobs": 35,
+  "cpu_seconds_measured": 5004.5,
+  "jobs_with_measured_cpu": 35,
+  "elapsed_seconds_summed": 5012.95,
+  "peak_rss_mb": null
+ }
+}

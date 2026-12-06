@@ -1,0 +1,37 @@
+[layer1] heldout-A: 35 tensors, 5 workers
+[layer1] 1/35 43s
+[layer1] 2/35 43s
+[layer1] 3/35 87s
+[layer1] 4/35 87s
+[layer1] 5/35 98s
+[layer1] 6/35 100s
+[layer1] 7/35 100s
+[layer1] 8/35 141s
+[layer1] 9/35 216s
+[layer1] 10/35 217s
+[layer1] 11/35 438s
+[layer1] 12/35 438s
+[layer1] 13/35 482s
+[layer1] 14/35 504s
+[layer1] 15/35 534s
+[layer1] 16/35 557s
+[layer1] 17/35 557s
+[layer1] 18/35 562s
+[layer1] 19/35 567s
+[layer1] 20/35 576s
+[layer1] 21/35 592s
+[layer1] 22/35 593s
+[layer1] 23/35 598s
+[layer1] 24/35 623s
+[layer1] 25/35 677s
+[layer1] 26/35 703s
+[layer1] 27/35 733s
+[layer1] 28/35 744s
+[layer1] 29/35 778s
+[layer1] 30/35 926s
+[layer1] 31/35 952s
+[layer1] 32/35 958s
+[layer1] 33/35 1032s
+[layer1] 34/35 1062s
+[layer1] 35/35 1074s
+[layer1] done: wall 1074s

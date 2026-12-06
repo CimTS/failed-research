@@ -1,0 +1,242 @@
+{
+ "IQ4_XS|A|B32": {
+  "n_tensors": 96,
+  "n_positions": 496,
+  "orig_rel_diff_max": 0.029625462310603572,
+  "orig_rel_diff_mean": 0.0014693879133659445,
+  "corrected_identity_maxabs": 3.552713678800501e-15,
+  "corrected_C2_multiset_maxabs": 3.552713678800501e-15,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 1.0001883763315311,
+  "C2_z2_mean_range": [
+   0.7994095546709962,
+   1.2978486972270677
+  ],
+  "C2_zmax_median": 3.2000894136393905,
+  "expected_max_abs_z_for_npos": 3.523230315129832,
+  "real_z2_mean": 13.181310899092393,
+  "real_z2_mean_range": [
+   0.8880689303823823,
+   664.1095668501878
+  ],
+  "C1_rel_diff_mean": 7.68953021587088e-05,
+  "C1_rel_diff_maxabs": 0.0012910904422882563
+ },
+ "IQ4_XS|MMVQ|B32": {
+  "n_tensors": 96,
+  "n_positions": 496,
+  "orig_rel_diff_max": 0.029625462310603572,
+  "orig_rel_diff_mean": 0.0014693879133659445,
+  "corrected_identity_maxabs": 3.552713678800501e-15,
+  "corrected_C2_multiset_maxabs": 3.552713678800501e-15,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 1.0001883763315311,
+  "C2_z2_mean_range": [
+   0.7994095546709962,
+   1.2978486972270677
+  ],
+  "C2_zmax_median": 3.2000894136393905,
+  "expected_max_abs_z_for_npos": 3.523230315129832,
+  "real_z2_mean": 13.181310899092393,
+  "real_z2_mean_range": [
+   0.8880689303823823,
+   664.1095668501878
+  ],
+  "C1_rel_diff_mean": 7.68953021587088e-05,
+  "C1_rel_diff_maxabs": 0.0012910904422882563
+ },
+ "Q4_K|A|B32": {
+  "n_tensors": 95,
+  "n_positions": 496,
+  "orig_rel_diff_max": 0.028923480117088774,
+  "orig_rel_diff_mean": 0.0013547510405040413,
+  "corrected_identity_maxabs": 3.552713678800501e-15,
+  "corrected_C2_multiset_maxabs": 3.552713678800501e-15,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 1.000886749403312,
+  "C2_z2_mean_range": [
+   0.7486645209374159,
+   1.466627907029659
+  ],
+  "C2_zmax_median": 3.1890803355505835,
+  "expected_max_abs_z_for_npos": 3.523230315129832,
+  "real_z2_mean": 12.089275343037102,
+  "real_z2_mean_range": [
+   0.9356474205175909,
+   603.3273284919774
+  ],
+  "C1_rel_diff_mean": 4.75913353191484e-05,
+  "C1_rel_diff_maxabs": 0.0012939453125
+ },
+ "Q4_K|MMVQ|B8": {
+  "n_tensors": 95,
+  "n_positions": 28,
+  "orig_rel_diff_max": 0.028844365968873967,
+  "orig_rel_diff_mean": 0.0014666762607148166,
+  "corrected_identity_maxabs": 1.7763568394002505e-15,
+  "corrected_C2_multiset_maxabs": 1.7763568394002505e-15,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 1.0077897818096189,
+  "C2_z2_mean_range": [
+   0.44010270873411333,
+   2.0854695539360226
+  ],
+  "C2_zmax_median": 2.2114965989274555,
+  "expected_max_abs_z_for_npos": 2.5815516691227405,
+  "real_z2_mean": 12.882182054446277,
+  "real_z2_mean_range": [
+   0.42356045564459077,
+   686.9775890662089
+  ],
+  "C1_rel_diff_mean": 1.885031356292601e-05,
+  "C1_rel_diff_maxabs": 0.002864583333333333
+ },
+ "Q5_K|A|B32": {
+  "n_tensors": 111,
+  "n_positions": 496,
+  "orig_rel_diff_max": 0.03183893334280479,
+  "orig_rel_diff_mean": 0.001224247312148783,
+  "corrected_identity_maxabs": 1.7763568394002505e-15,
+  "corrected_C2_multiset_maxabs": 1.7763568394002505e-15,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 0.9967035604775697,
+  "C2_z2_mean_range": [
+   0.812251745806432,
+   1.3744837939160217
+  ],
+  "C2_zmax_median": 3.178521093239473,
+  "expected_max_abs_z_for_npos": 3.523230315129832,
+  "real_z2_mean": 11.086205876578957,
+  "real_z2_mean_range": [
+   0.89549514681851,
+   654.7268452183615
+  ],
+  "C1_rel_diff_mean": 3.458492921577358e-05,
+  "C1_rel_diff_maxabs": 0.0018123821214880037
+ },
+ "Q5_K|MMVQ|B8": {
+  "n_tensors": 111,
+  "n_positions": 28,
+  "orig_rel_diff_max": 0.03208102250300257,
+  "orig_rel_diff_mean": 0.0014332093045933232,
+  "corrected_identity_maxabs": 1.7763568394002505e-15,
+  "corrected_C2_multiset_maxabs": 1.7763568394002505e-15,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 1.003724953713398,
+  "C2_z2_mean_range": [
+   0.237452196661033,
+   1.986140838405862
+  ],
+  "C2_zmax_median": 2.2471995990823013,
+  "expected_max_abs_z_for_npos": 2.5815516691227405,
+  "real_z2_mean": 10.816160751560686,
+  "real_z2_mean_range": [
+   0.6391225080835045,
+   684.513027573066
+  ],
+  "C1_rel_diff_mean": -3.288482663662454e-05,
+  "C1_rel_diff_maxabs": 0.00462629608294926
+ },
+ "Q6_K|A|B16": {
+  "n_tensors": 150,
+  "n_positions": 120,
+  "orig_rel_diff_max": 0.04165175124328071,
+  "orig_rel_diff_mean": 0.0014212023426404756,
+  "corrected_identity_maxabs": 4.440892098500626e-16,
+  "corrected_C2_multiset_maxabs": 4.440892098500626e-16,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 1.0021234710373441,
+  "C2_z2_mean_range": [
+   0.5567367861465843,
+   1.44016085997989
+  ],
+  "C2_zmax_median": 2.7662925960496185,
+  "expected_max_abs_z_for_npos": 3.094347020869523,
+  "real_z2_mean": 1.4253582287335538,
+  "real_z2_mean_range": [
+   0.7496070433181146,
+   13.064144618278819
+  ],
+  "C1_rel_diff_mean": 5.086195357772974e-05,
+  "C1_rel_diff_maxabs": 0.004358878968253923
+ },
+ "Q6_K|MMVQ|B8": {
+  "n_tensors": 150,
+  "n_positions": 28,
+  "orig_rel_diff_max": 0.0370908968641907,
+  "orig_rel_diff_mean": 0.0015506207950379124,
+  "corrected_identity_maxabs": 4.440892098500626e-16,
+  "corrected_C2_multiset_maxabs": 4.440892098500626e-16,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 1.0088207088481362,
+  "C2_z2_mean_range": [
+   0.3113343205938209,
+   2.423367629484975
+  ],
+  "C2_zmax_median": 2.3031279414351475,
+  "expected_max_abs_z_for_npos": 2.5815516691227405,
+  "real_z2_mean": 1.3242953121074168,
+  "real_z2_mean_range": [
+   0.4593672819283934,
+   8.34310707668792
+  ],
+  "C1_rel_diff_mean": 0.00010960361327070916,
+  "C1_rel_diff_maxabs": 0.005000177154194995
+ },
+ "Q8_0|A|B32": {
+  "n_tensors": 113,
+  "n_positions": 496,
+  "orig_rel_diff_max": 0.04074172528069815,
+  "orig_rel_diff_mean": 0.001953935813194721,
+  "corrected_identity_maxabs": 2.220446049250313e-16,
+  "corrected_C2_multiset_maxabs": 2.220446049250313e-16,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 0.9987309235054261,
+  "C2_z2_mean_range": [
+   0.7897831285631447,
+   1.2012601239576934
+  ],
+  "C2_zmax_median": 3.203793611620792,
+  "expected_max_abs_z_for_npos": 3.523230315129832,
+  "real_z2_mean": 1.5157444107839606,
+  "real_z2_mean_range": [
+   0.8093876925958969,
+   35.62407745567558
+  ],
+  "C1_rel_diff_mean": 0.00023833113033965922,
+  "C1_rel_diff_maxabs": 0.006392314990512428
+ },
+ "Q8_0|MMVQ|B8": {
+  "n_tensors": 113,
+  "n_positions": 28,
+  "orig_rel_diff_max": 0.03963075774416056,
+  "orig_rel_diff_mean": 0.0026782135156448532,
+  "corrected_identity_maxabs": 1.1102230246251565e-16,
+  "corrected_C2_multiset_maxabs": 1.1102230246251565e-16,
+  "rebuild_C2_maxabs": 0.0,
+  "rebuild_C1_maxabs": 0.0,
+  "C2_z2_mean": 1.0036288452698563,
+  "C2_z2_mean_range": [
+   0.4264699741035118,
+   1.9741257899778113
+  ],
+  "C2_zmax_median": 2.2294180551451674,
+  "expected_max_abs_z_for_npos": 2.5815516691227405,
+  "real_z2_mean": 1.3671958622100615,
+  "real_z2_mean_range": [
+   0.4523444268541384,
+   25.29078573093962
+  ],
+  "C1_rel_diff_mean": 0.00010551787086516268,
+  "C1_rel_diff_maxabs": 0.013760504201680608
+ }
+}
